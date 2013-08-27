@@ -1,0 +1,5 @@
+#labels Featured
+  * [UseTheDiagrams Use the generated diagrams]
+  * [NewStitches Create new stitches in the templates.]
+  * [InputFiles Tiles and the matrix in input files.]
+  * [UnderTheHood What happens under the hood.]

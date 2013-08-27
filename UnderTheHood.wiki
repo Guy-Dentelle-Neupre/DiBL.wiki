@@ -1,0 +1,9 @@
+#summary What happens under the hood.
+#labels Phase-Design
+#sidebar TableOfContents
+
+The big screenshot below illustrates the design of the generator and its templates. 
+The generator starts with reading a text file with a matrix that defines a pair traversal diagram. 
+Then the generator looks up the corresponding template from the `cfg` directory, replaces the `xlink:href` values of the base tile elements and writes the new diagram to another location.
+
+http://wiki.dibl.googlecode.com/git/UnderTheHood.png

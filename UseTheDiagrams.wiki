@@ -1,0 +1,24 @@
+#summary Use a generated diagram.
+#sidebar TableOfContents
+
+= Use the diagrams =
+
+Some hints to work with a generated diagram.
+
+==Smoothen the lines==
+
+Threads might not look very properly tensioned, that was the price to pay with this technique to make the ends of stiches meet. You can correct the line in the base tile at the bottom of the page.
+  * First make the background shape darker to reveal the dots that create the gaps in the lines in the background.
+  * Adjust the lines and move the dots to keep them at the intersections.
+
+Challenge: Connectors might simplify this task, but that would require redesign of the templates which in turn are based on NewStitches. `InkScape` has poor support of connectors, is [https://wiki.gnome.org/action/show/Apps/Dia?action=show&redirect=Dia Dia] still alive?
+
+==Pick out parts==
+
+Selecting a prtion from a diagram requires a little preparation:
+
+  * First delete the pale background of the base tile. This background complicates selecting individual components of the result and its sole purpose was to create tiles with proper dimensions. It is kept to create templates that match pair traversal diagrams with other dimensions.
+  * Then unlink clones, you might want to ungroup too. Smoothening all lines at once will no longer be possible. In InkScape you can select everything with CTRL-A and then repeat a mix of ALT-SHIFT-D (unlink) and CTRL-U (ungroup). Other SVG editors might have slightly diferent procedures. 
+
+==Color a thread==
+Challenge: is there any tool that allows to select a thread, not having to click segment by segment? Then it would become easy to color a thread and follow its paths through the pattern. 

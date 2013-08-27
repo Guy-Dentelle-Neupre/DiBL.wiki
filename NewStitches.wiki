@@ -1,0 +1,25 @@
+#summary Create new stitches in the templates.
+#labels Phase-Implementation
+#sidebar TableOfContents
+
+=Create new stitches in the templates.=
+
+At the bottom of the templates you'll find something tagged "base tile" and something weird called "pile" that has about the size of a stitch.
+This pile contains stitches collected from the SVG image shown below.
+This files contains 19 variants for each type of stitch on hexagonal backgrounds. The backgrounds help to design the stitches: they reveal the dots that create the gaps in the threads that go behind other threads.
+
+Create another set of stitches with the following steps
+
+  * [http://wiki.dibl.googlecode.com/git/NewStitches.svg Download] the file of the image below
+  * Create copies (not clones) of one group of 19 stitches, the empty stitch does not need a copy. 
+  * Change the new stitches but keep the endpoints unchanged. Zooming in and snapping can help to achieve that.
+  * Open the XML-editor and change the `inkscape:label` attributes of the new stitches, see UnderTheHood for more background information.
+  * Copy the new stitches without their backgrounds, move these copies on top one another, snapping the endpoints together. 
+
+Now add the new stitches to the templates in the cfg folder of the unzipped download
+
+  * First make a backup of the template.
+  * Copy the new pile of stitches into the pile of the template
+  * Save the new template and run the generator with just the new stitch. Some old stitches remain unchanged? You might have made a typo in the labels. None of the the stitches changed? Maybe you put the new stitches in a subgroup of the "pile", ungroup the subgroup.
+
+http://wiki.dibl.googlecode.com/git/NewStitches.svg
