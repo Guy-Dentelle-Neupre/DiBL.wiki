@@ -24,11 +24,11 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="1.0146561"
-     inkscape:cx="366.27922"
-     inkscape:cy="264.13125"
+     inkscape:zoom="1.5774326"
+     inkscape:cx="365.00724"
+     inkscape:cy="206.6912"
      inkscape:document-units="px"
-     inkscape:current-layer="g13218"
+     inkscape:current-layer="g7421"
      showgrid="true"
      inkscape:snap-bbox="false"
      inkscape:snap-grids="false"
@@ -478,39 +478,6 @@
       <g
          id="g7421"
          transform="matrix(1.4779361,0,0,1.4779361,-182.53992,-154.83673)">
-        <rect
-           style="fill:#000000;fill-opacity:0.01960784;stroke:#ff0000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
-           id="rect13219"
-           width="90.460709"
-           height="144.09692"
-           x="334.478"
-           y="-406.81747" />
-        <path
-           style="fill:none;stroke:#0000ff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.78306879;marker-end:url(#Arrow2Lend4)"
-           d="M 398.91721,77.952734 337.54533,113.3858"
-           id="path13297"
-           inkscape:connector-curvature="0"
-           transform="translate(-46.02889,-469.48819)" />
-        <path
-           inkscape:connector-curvature="0"
-           id="path14439"
-           d="m 490.97505,-311.81104 -61.37188,35.43306"
-           style="fill:none;stroke:#0000ff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.78306879;marker-end:url(#Arrow2Lend4)" />
-        <path
-           style="fill:none;stroke:#0000ff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.78306879;marker-end:url(#Arrow2Lend4)"
-           d="m 414.26021,-391.53546 61.37187,35.43307"
-           id="path14441"
-           inkscape:connector-curvature="0" />
-        <path
-           inkscape:connector-curvature="0"
-           id="path14443"
-           d="m 276.17348,-311.81105 61.37187,35.43307"
-           style="fill:none;stroke:#0000ff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.78306879;marker-end:url(#Arrow2Lend4)" />
-        <path
-           style="fill:none;stroke:#0000ff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.78306879;marker-end:url(#Arrow2Lend4)"
-           d="m 384.03819,-356.41342 0,70.86614"
-           id="path14445"
-           inkscape:connector-curvature="0" />
         <path
            sodipodi:nodetypes="ccccc"
            inkscape:label="tile background"
@@ -518,90 +485,54 @@
            id="path12957"
            d="m 383.57424,-373.81889 30.68594,53.1496 -30.68594,53.14961 -30.68595,-53.14961 z"
            style="fill:#008000;fill-opacity:0.21164021;stroke:none" />
-        <text
-           xml:space="preserve"
-           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
-           x="383.57428"
-           y="-373.81894"
-           id="text12919"
-           sodipodi:linespacing="0%"><tspan
-             sodipodi:role="line"
-             id="tspan12921"
-             x="383.57428"
-             y="-373.81894"
-             style="font-size:6px">A1</tspan></text>
-        <text
-           sodipodi:linespacing="0%"
-           id="text12923"
-           y="-347.24411"
-           x="368.23132"
-           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
-           xml:space="preserve"><tspan
-             style="font-size:6px"
-             y="-347.24411"
-             x="368.23132"
-             id="tspan12925"
-             sodipodi:role="line">A2</tspan></text>
-        <text
-           xml:space="preserve"
-           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
-           x="383.57428"
-           y="-320.66934"
-           id="text12927"
-           sodipodi:linespacing="0%"><tspan
-             sodipodi:role="line"
-             id="tspan12929"
-             x="383.57428"
-             y="-320.66934"
-             style="font-size:6px">B2</tspan></text>
-        <text
-           sodipodi:linespacing="0%"
-           id="text12931"
-           y="-347.24411"
-           x="398.91724"
-           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
-           xml:space="preserve"><tspan
-             style="font-size:6px"
-             y="-347.24411"
-             x="398.91724"
-             id="tspan12933"
-             sodipodi:role="line">B1</tspan></text>
-        <text
-           xml:space="preserve"
-           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
-           x="398.91724"
-           y="-294.09451"
-           id="text12935"
-           sodipodi:linespacing="0%"><tspan
-             sodipodi:role="line"
-             id="tspan12937"
-             x="398.91724"
-             y="-294.09451"
-             style="font-size:6px">C2</tspan></text>
-        <text
-           sodipodi:linespacing="0%"
-           id="text12939"
-           y="-294.09451"
-           x="368.23132"
-           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
-           xml:space="preserve"><tspan
-             style="font-size:6px"
-             y="-294.09451"
-             x="368.23132"
-             id="tspan12941"
-             sodipodi:role="line">B3</tspan></text>
-        <text
-           xml:space="preserve"
-           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
-           x="383.57428"
-           y="-267.51971"
-           id="text12943"
-           sodipodi:linespacing="0%"><tspan
-             sodipodi:role="line"
-             id="tspan12945"
-             x="383.57428"
-             y="-267.51971"
-             style="font-size:6px">C3</tspan></text>
+        <path
+           style="fill:#000000;fill-opacity:0.09803922;stroke:none"
+           d="m 260.83052,-320.66932 61.37187,-10e-6 30.68595,53.14961 -61.37189,1e-5 z"
+           id="path4389"
+           inkscape:connector-curvature="0"
+           inkscape:label="tile background"
+           sodipodi:nodetypes="ccccc" />
+        <path
+           sodipodi:nodetypes="ccccc"
+           inkscape:label="tile background"
+           inkscape:connector-curvature="0"
+           id="path13223"
+           d="m 414.2602,-267.51973 30.68594,-53.1496 61.37188,0 -30.68594,53.14962 z"
+           style="fill:#000000;fill-opacity:0.09803922;stroke:none" />
+        <path
+           sodipodi:nodetypes="ccccc"
+           inkscape:label="tile background"
+           inkscape:connector-curvature="0"
+           id="path13221"
+           d="m 398.91724,-400.39373 61.37187,-10e-6 30.68595,53.14961 -61.37189,10e-6 z"
+           style="fill:#000000;fill-opacity:0.09803922;stroke:none" />
+        <path
+           style="fill:#000000;fill-opacity:0.09803922;stroke:none"
+           d="m 276.17345,-347.24412 30.68594,-53.1496 61.37188,0 -30.68594,53.14962 z"
+           id="path4469"
+           inkscape:connector-curvature="0"
+           inkscape:label="tile background"
+           sodipodi:nodetypes="ccccc" />
+        <path
+           style="fill:none;stroke:#0000ff;stroke-width:0.75421578px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.78306879;marker-end:url(#Arrow2Lend4)"
+           d="m 308.48643,-396.49686 26.72418,46.28764"
+           id="path13297"
+           inkscape:connector-curvature="0" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path14439"
+           d="m 446.56312,-316.78248 26.01257,45.05512"
+           style="fill:none;stroke:#0000ff;stroke-width:0.73413283px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.78306879;marker-end:url(#Arrow2Lend4)" />
+        <path
+           style="fill:none;stroke:#0000ff;stroke-width:0.71859074px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.78306879;marker-end:url(#Arrow2Lend4)"
+           d="m 459.30965,-397.62138 -25.46187,44.10125"
+           id="path14441"
+           inkscape:connector-curvature="0" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path14443"
+           d="m 321.21718,-317.89123 -25.86886,44.80618"
+           style="fill:none;stroke:#0000ff;stroke-width:0.73007685px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.78306879;marker-end:url(#Arrow2Lend4)" />
         <text
            sodipodi:linespacing="0%"
            id="text12947"
@@ -615,32 +546,6 @@
              id="tspan12949"
              sodipodi:role="line">C1</tspan></text>
         <text
-           xml:space="preserve"
-           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
-           x="352.88831"
-           y="-320.66934"
-           id="text12951"
-           sodipodi:linespacing="0%"><tspan
-             sodipodi:role="line"
-             id="tspan12953"
-             x="352.88831"
-             y="-320.66934"
-             style="font-size:6px">A3</tspan></text>
-        <path
-           style="fill:#000000;fill-opacity:0.09803922;stroke:none"
-           d="m 260.83052,-320.66932 61.37187,-10e-6 30.68595,53.14961 -61.37189,1e-5 z"
-           id="path4389"
-           inkscape:connector-curvature="0"
-           inkscape:label="tile background"
-           sodipodi:nodetypes="ccccc" />
-        <path
-           style="fill:#000000;fill-opacity:0.09803922;stroke:none"
-           d="m 276.17345,-347.24412 30.68594,-53.1496 61.37188,0 -30.68594,53.14962 z"
-           id="path4469"
-           inkscape:connector-curvature="0"
-           inkscape:label="tile background"
-           sodipodi:nodetypes="ccccc" />
-        <text
            sodipodi:linespacing="0%"
            id="text4479"
            y="-400.39371"
@@ -652,18 +557,6 @@
              x="337.54535"
              id="tspan4481"
              sodipodi:role="line">B2</tspan></text>
-        <text
-           sodipodi:linespacing="0%"
-           id="text4487"
-           y="-373.81891"
-           x="352.88831"
-           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
-           xml:space="preserve"><tspan
-             style="font-size:6px"
-             y="-373.81891"
-             x="352.88831"
-             id="tspan4489"
-             sodipodi:role="line">C2</tspan></text>
         <text
            xml:space="preserve"
            style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
@@ -844,32 +737,6 @@
              x="322.20239"
              id="tspan7865"
              sodipodi:role="line">A2</tspan></text>
-        <text
-           sodipodi:linespacing="0%"
-           id="text7867"
-           y="-267.51968"
-           x="352.88831"
-           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
-           xml:space="preserve"><tspan
-             style="font-size:6px"
-             y="-267.51968"
-             x="352.88831"
-             id="tspan7869"
-             sodipodi:role="line">B1</tspan></text>
-        <path
-           sodipodi:nodetypes="ccccc"
-           inkscape:label="tile background"
-           inkscape:connector-curvature="0"
-           id="path13221"
-           d="m 398.91724,-400.39373 61.37187,-10e-6 30.68595,53.14961 -61.37189,10e-6 z"
-           style="fill:#000000;fill-opacity:0.09803922;stroke:none" />
-        <path
-           sodipodi:nodetypes="ccccc"
-           inkscape:label="tile background"
-           inkscape:connector-curvature="0"
-           id="path13223"
-           d="m 414.2602,-267.51973 30.68594,-53.1496 61.37188,0 -30.68594,53.14962 z"
-           style="fill:#000000;fill-opacity:0.09803922;stroke:none" />
         <text
            xml:space="preserve"
            style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
@@ -1086,6 +953,138 @@
              x="490.97504"
              y="-347.24411"
              style="font-size:6px">B1</tspan></text>
+        <path
+           style="fill:none;stroke:#0000ff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.78306879;marker-end:url(#Arrow2Lend4)"
+           d="m 384.03819,-356.41342 0,70.86614"
+           id="path14445"
+           inkscape:connector-curvature="0" />
+        <text
+           xml:space="preserve"
+           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+           x="383.57428"
+           y="-373.81894"
+           id="text12919"
+           sodipodi:linespacing="0%"><tspan
+             sodipodi:role="line"
+             id="tspan12921"
+             x="383.57428"
+             y="-373.81894"
+             style="font-size:6px">A1</tspan></text>
+        <text
+           sodipodi:linespacing="0%"
+           id="text12923"
+           y="-347.24411"
+           x="368.23132"
+           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+           xml:space="preserve"><tspan
+             style="font-size:6px"
+             y="-347.24411"
+             x="368.23132"
+             id="tspan12925"
+             sodipodi:role="line">A2</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+           x="383.57428"
+           y="-320.66934"
+           id="text12927"
+           sodipodi:linespacing="0%"><tspan
+             sodipodi:role="line"
+             id="tspan12929"
+             x="383.57428"
+             y="-320.66934"
+             style="font-size:6px">B2</tspan></text>
+        <text
+           sodipodi:linespacing="0%"
+           id="text12931"
+           y="-347.24411"
+           x="398.91724"
+           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+           xml:space="preserve"><tspan
+             style="font-size:6px"
+             y="-347.24411"
+             x="398.91724"
+             id="tspan12933"
+             sodipodi:role="line">B1</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+           x="398.91724"
+           y="-294.09451"
+           id="text12935"
+           sodipodi:linespacing="0%"><tspan
+             sodipodi:role="line"
+             id="tspan12937"
+             x="398.91724"
+             y="-294.09451"
+             style="font-size:6px">C2</tspan></text>
+        <text
+           sodipodi:linespacing="0%"
+           id="text12939"
+           y="-294.09451"
+           x="368.23132"
+           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+           xml:space="preserve"><tspan
+             style="font-size:6px"
+             y="-294.09451"
+             x="368.23132"
+             id="tspan12941"
+             sodipodi:role="line">B3</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+           x="383.57428"
+           y="-267.51971"
+           id="text12943"
+           sodipodi:linespacing="0%"><tspan
+             sodipodi:role="line"
+             id="tspan12945"
+             x="383.57428"
+             y="-267.51971"
+             style="font-size:6px">C3</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+           x="352.88831"
+           y="-320.66934"
+           id="text12951"
+           sodipodi:linespacing="0%"><tspan
+             sodipodi:role="line"
+             id="tspan12953"
+             x="352.88831"
+             y="-320.66934"
+             style="font-size:6px">A3</tspan></text>
+        <text
+           sodipodi:linespacing="0%"
+           id="text4487"
+           y="-373.81891"
+           x="352.88831"
+           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+           xml:space="preserve"><tspan
+             style="font-size:6px"
+             y="-373.81891"
+             x="352.88831"
+             id="tspan4489"
+             sodipodi:role="line">C2</tspan></text>
+        <text
+           sodipodi:linespacing="0%"
+           id="text7867"
+           y="-267.51968"
+           x="352.88831"
+           style="font-size:40px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+           xml:space="preserve"><tspan
+             style="font-size:6px"
+             y="-267.51968"
+             x="352.88831"
+             id="tspan7869"
+             sodipodi:role="line">B1</tspan></text>
+        <rect
+           style="fill:none;fill-opacity:0.01960784000000000;stroke:#ff0000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+           id="rect13219"
+           width="90.460709"
+           height="144.09692"
+           x="334.478"
+           y="-406.81747" />
       </g>
       <g
          transform="matrix(1.2849904,-1.546575,0.7301334,0.82108715,487.3294,303.23425)"
