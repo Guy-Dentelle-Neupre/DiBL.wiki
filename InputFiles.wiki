@@ -18,5 +18,6 @@ The templates for the basic pair traversals use shorter tuples: a3 and a7 are om
 
 The red rectangle below corresponds with the base tile of a [http://dibl.googlecode.com/git/src/main/assembly/cfg/3x3.svg template]. The green diamond corresponds with the tile of a pair traversal pattern, the green square is a distorted version making the matrix clearer.
 The grey diamonds show other tiles that could be selected from a repeating pattern. The blue arrows show the working orders for a lace maker, if such a tile could be worked at once. 
+Flip the undistorted green tile along the X or Y axis, means flip the matrix along a diagonal.
 
 http://wiki.dibl.googlecode.com/git/TileOrientations.svg
