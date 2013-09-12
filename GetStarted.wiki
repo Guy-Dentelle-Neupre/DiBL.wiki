@@ -1,4 +1,5 @@
 #summary Get Started: download and execute.
+#sidebar TableOfContents
 
 = Get Started: download and execute =
 
