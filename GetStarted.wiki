@@ -1,6 +1,6 @@
-#summary Get Started: download and run.
+#summary Get Started: download and execute.
 
-= Get Started: download and run =
+= Get Started: download and execute =
 
 Maybe another volunteer could add a nice graphical user interface, for now you have to follow the next steps:
   * Unzip the [https://www.dropbox.com/sh/m2o8o44vyuafd1j/z0cF-XchFA download]
