@@ -4,7 +4,7 @@
 = Get Started: download and execute =
 
 Maybe another volunteer could add a nice graphical user interface, for now you have to follow the next steps:
-  * Unzip the [https://www.dropbox.com/sh/m2o8o44vyuafd1j/z0cF-XchFA download]
+  * Unzip one of the [https://www.dropbox.com/sh/m2o8o44vyuafd1j/z0cF-XchFA downloads]
 
   * Open a command line window and go to the unzipped folder.<br>For example: `cd "my documents\dibl-0.1"`<br>The folder should contain the folders `cfg`, `input` and `lib`, a `.jar` file and more.
 
@@ -12,10 +12,10 @@ Maybe another volunteer could add a nice graphical user interface, for now you h
 
 Command examples (mac/unix users should replace '\' with '/'):
 
-  * `java -jar dibl-0.1.jar input\3x3_1.txt folder1 tcptc tc tc`
+  * `java -jar dibl-0.0.1.jar input\3x3_1.txt folder1 tcptc tc tc`
  The command generates thread diagrams in `folder1`: Mirrored and rotated versions from a pair traversal diagram repeating the specified stitches. 
 
-  * `java -jar dibl-0.1.jar folder1\000000001.svg folder2 tc tcptc`
+  * `java -jar dibl-0.0.1.jar folder1\1.svg folder2 tc tcptc`
  Each of the generated thread diagrams has the specified stitches applied to other positions in the pattern.<br>
  Beware of large numbers:<br>
  a 3x3 SVG with 3 different stitches generates 3^(3x3) = 19683 files,<br>
