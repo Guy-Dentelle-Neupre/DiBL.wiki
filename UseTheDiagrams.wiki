@@ -24,6 +24,9 @@ Selecting a portion from a diagram for reuse in another SVG-image requires a lit
   * First delete the pale background of the base tile. This background complicates selecting individual components of the result.
   * Then unlink clones, you might want to ungroup too.  You can select everything with CTRL-A and then repeat a mix of ALT-SHIFT-D (unlink) and CTRL-U (ungroup). Keep an eye on the notification region at the bottom. It tells when you have nothing selected to unlink or ungroup.
 
-==Color a thread==
-Challenge:<br>
-Is there any tool that allows to select a thread, not having to click segment by segment? Then it would become easy to color a thread and follow its paths through the pattern. 
+== Color a thread ==
+The main purpose of the thread diagrams is to examine how individual threads run through the lace. It would be great to have an SVG-editor that can select a complete line at once via a single segment. If not available, you might prefer traditional tracing above selection segments one by one as shown below.
+
+http://wiki.dibl.googlecode.com/git/SelectThread.png
+
+Hint for plug-in/extension developers: Many SVG-editors have some snapping function. So under the hood there must be some procedure to detect objects near an endpoint of a selected object. Such procedures could be used to extend the selection.
