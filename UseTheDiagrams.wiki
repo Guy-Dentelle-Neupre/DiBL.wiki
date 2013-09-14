@@ -19,7 +19,7 @@ Connectors might simplify this task, but that would require redesign of the temp
 
 ==Pick out parts==
 
-Selecting a portion from a diagram for reuse in another SVG-image requires a little preparation. Smoothing all lines at once via the base tile will not be possible after applying this procedure.
+Selecting a portion from a diagram for reuse in another SVG-image requires a little preparation. Adjusting all lines at once via the base tile will not be possible after applying this procedure.
 
   * First delete the pale background of the base tile. This background complicates selecting individual components of the result.
   * Then unlink clones, you might want to ungroup too.  You can select everything with CTRL-A and then repeat a mix of ALT-SHIFT-D (unlink) and CTRL-U (ungroup). Keep an eye on the notification region at the bottom. It tells when you have nothing selected to unlink or ungroup.
