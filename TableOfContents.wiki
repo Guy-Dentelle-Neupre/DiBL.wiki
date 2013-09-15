@@ -1,9 +1,7 @@
 #labels Featured
-  * -
-    * [GetStarted Get Started: Download and execute].
-    * [UseTheDiagrams Edit a generated diagram].
-  * -
-    * [NewStitches Create new stitches in the templates].
-    * [NoInterleaved Why no interleaved patterns]
-    * [InputFiles Tiles and the matrix in input files].
-    * [UnderTheHood What happens under the hood].
+  * [GetStarted Get Started: Download and execute].
+  * [UseTheDiagrams Edit a generated diagram].
+  * [NewStitches Create new stitches in the templates].
+  * [NoInterleaved Why no interleaved patterns]
+  * [InputFiles Tiles and the matrix in input files].
+  * [UnderTheHood What happens under the hood].
