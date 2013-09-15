@@ -1,7 +1,7 @@
 #labels Featured
   * [GetStarted Get Started: Download and execute].
   * [UseTheDiagrams Edit a generated diagram].
-
+<hr>
   * [NewStitches Create new stitches in the templates].
   * [NoInterleaved Why no interleaved patterns]
   * [InputFiles Tiles and the matrix in input files].
