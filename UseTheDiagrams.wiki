@@ -5,7 +5,7 @@
 
 Some hints to edit a generated diagram. In theory you could use any SVG editor but the details of the instructions below are written for `InkScape`. Other [#Tested_editors SVG editors] might have slightly different procedures.
 
-==Straighten the lines==
+== Straighten the lines ==
 
 Threads might not look very properly tensioned. That was the price to pay with the technique of composing a diagram with pre-drawn stitches: The ends need to meet at fixed points. 
 
@@ -14,15 +14,18 @@ You can correct the lines for the whole diagram by just adjusting the base tile 
   * Make the background shape darker to reveal the dots that create the gaps in the lines in the background.
   * Adjust the lines and move the dots to keep them at the shifted intersections. You can do most with the [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Anatomy.html tool] 'edit path by nodes (F2)'. Just to move the dots switch to 'Select and transform objects (F1)'. Snap to cusp nodes helps to make ends meet, otherwise snapping is contra-productive during this procedure.
 
-Challenge:<br>
-Connectors might simplify this task, but that would require redesign of the templates which in turn are based on NewStitches. `InkScape` has poor support of connectors, is the [https://wiki.gnome.org/action/show/Apps/Dia?action=show&redirect=Dia Dia] project still alive? The last release seems to be from December 2011. Other alternatives?
+See also this issue on [http://code.google.com/p/dibl/issues/detail?id=2 connectors]
 
-==Pick out parts==
+== Pick out parts ==
 
 Selecting a portion from a diagram for reuse in another SVG-image requires a little preparation. Adjusting all lines at once via the base tile will not be possible after applying this procedure.
 
   * First delete the pale background of the base tile. This background complicates selecting individual components of the result.
   * Then unlink clones, you might want to ungroup too.  You can select everything with CTRL-A and then repeat a mix of ALT-SHIFT-D (unlink) and CTRL-U (ungroup). Keep an eye on the notification region at the bottom. It tells when you have nothing selected to unlink or ungroup.
+
+== Change the angle ==
+
+To change the angle of the grid, just squeeze the diagram.
 
 == Color a thread ==
 The main purpose of the thread diagrams is to examine how individual threads run through the lace. It would be great to have an SVG-editor that can select a complete line at once via a single segment. If not available, you might prefer traditional tracing above selection segments one by one as shown below.
