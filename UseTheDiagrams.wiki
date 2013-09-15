@@ -3,16 +3,16 @@
 
 = Edit the diagrams =
 
-Some hints to edit a generated diagram. You could use any SVG editor but the details of the instructions below are written for `InkScape`. Other SVG editors might have slightly different procedures.
+Some hints to edit a generated diagram. In theory you could use any SVG editor but the details of the instructions below are written for `InkScape`. Other [#Tested_editors SVG editors] might have slightly different procedures.
 
-==Smoothen the lines==
+==Straighten the lines==
 
 Threads might not look very properly tensioned. That was the price to pay with the technique of composing a diagram with pre-drawn stitches: The ends need to meet at fixed points. 
 
 You can correct the lines for the whole diagram by just adjusting the base tile at the bottom of the page.
   * Unlink the cloned stitches in base tile: right-click the base tile to enter the group, select all with CTRL-A, unlink with ALT-SHIFT-D.
   * Make the background shape darker to reveal the dots that create the gaps in the lines in the background.
-  * Adjust the lines and move the dots to keep them at the shifted intersections. You can do most with the [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Anatomy.html tool] 'edit path by nodes (F2)', whether you properly entered the group or not. Just to move the dots switch to 'Select and transform objects (F1)'. Snap to cusp nodes helps to make ends meet, otherwise snapping is contra-productive during this procedure.
+  * Adjust the lines and move the dots to keep them at the shifted intersections. You can do most with the [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Anatomy.html tool] 'edit path by nodes (F2)'. Just to move the dots switch to 'Select and transform objects (F1)'. Snap to cusp nodes helps to make ends meet, otherwise snapping is contra-productive during this procedure.
 
 Challenge:<br>
 Connectors might simplify this task, but that would require redesign of the templates which in turn are based on NewStitches. `InkScape` has poor support of connectors, is the [https://wiki.gnome.org/action/show/Apps/Dia?action=show&redirect=Dia Dia] project still alive? The last release seems to be from December 2011. Other alternatives?
@@ -30,3 +30,7 @@ The main purpose of the thread diagrams is to examine how individual threads run
 http://wiki.dibl.googlecode.com/git/SelectThread.png
 
 Hint for plug-in/extension developers: Many SVG-editors have some snapping function. So under the hood there must be some procedure to detect objects near an endpoint of a selected object. Such procedures could be used to extend the selection.
+
+= Notes =
+== Tested editors ==
+[http://code.google.com/p/svg-edit/ SVG-edit]: the diagrams seem to big for demo version 2.6 
