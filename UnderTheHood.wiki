@@ -2,7 +2,10 @@
 #labels Phase-Design
 #sidebar TableOfContents
 
-The big screenshot below illustrates the design of the generator and its templates. 
+The design of the templates is based on a [http://verysimpledesigns.com/vectors/inkscape-tutorial-seamless-patterns.html tiling procedure]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png 
+The big screenshot below illustrates other details.
+
+ 
 The generator starts with reading a text file with a matrix that defines a pair traversal diagram. 
 Then the generator looks up the corresponding template from the `cfg` directory, replaces the `xlink:href` values of the base tile elements and writes the new diagram to another location.
 
