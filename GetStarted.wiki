@@ -15,10 +15,11 @@ Command examples (mac/unix users should replace '\' with '/'):
   * `java -jar dibl-0.0.1.jar input\3x3_1.txt folder1 tcptc tc tc`
  The command generates thread diagrams in `folder1`: Mirrored and rotated versions from a pair traversal diagram repeating the specified stitches. 
 
-  * `java -jar dibl-0.0.1.jar folder1\1.svg folder2 tc tcptc`
+  * `java -jar dibl-0.0.1.jar folder1\1.svg folder2 tc tcptc`<br>`java -jar dibl-0.0.1.jar input\flanders.svg folder3 tctc ctc tc`
  Each of the generated thread diagrams has the specified stitches applied to other positions in the pattern.<br>
  Beware of large numbers:<br>
  a 3x3 SVG with 3 different stitches generates 3^(3x3) = 19683 files,<br>
- a 4x4 SVG with 2 different stitches generates 2^(4x4) = 65536 files.
+ a 4x4 SVG with 2 different stitches generates 2^(4x4) = 65536 files,<br>
+ flanders.svg with 3 stitches generates 3^6 = 729 files.
 
 Another wiki-page has hints to [UseTheDiagrams edit generated diagrams].
