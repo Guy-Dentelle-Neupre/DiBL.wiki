@@ -1,9 +1,27 @@
 #summary Editing a generated diagram.
 #sidebar TableOfContents
 
-= Edit the diagrams =
+<h1> Edit the diagrams </h1>
+<wiki:toc max_depth="2" />
 
-Some hints to edit a generated diagram. In theory you could use any SVG editor but the details of the instructions below are written for `InkScape`. Other [#Tested_editors SVG editors] might have slightly different procedures.
+The details of the instructions below are written for `InkScape`. Other editors might have slightly different procedures.
+
+|| *Editor* || || *test results* ||
+|| [http://dia-installer.de/ DIA]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || - || shows rubbish ||
+|| [http://inkscape.org/ `InkScape`]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || X || ||
+|| [http://code.google.com/p/svg-edit/ SVG-edit]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png demo version 6 || - || too slow in `FireFox` 23.0.1  ||
+|| [http://en.wikipedia.org/wiki/Comparison_of_vector_graphics_editors#General_information others]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || ? || please let us now ||
+
+== Change the grid angle ==
+
+To change the angle of the grid, just squeeze the diagram.
+
+== Pick out parts ==
+
+Selecting a portion from a diagram for reuse in another SVG-image requires a little preparation. Adjusting all lines at once via the base tile will not be possible after applying this procedure.
+
+  * First delete the pale background of the base tile. This background complicates selecting individual components of the result.
+  * Then unlink clones, you might want to ungroup too.  You can select everything with CTRL-A and then repeat a mix of ALT-SHIFT-D (unlink) and CTRL-U (ungroup). Keep an eye on the notification region at the bottom. It tells when you had nothing selected to unlink or ungroup.
 
 == Straighten the lines ==
 
@@ -16,24 +34,9 @@ You can correct the lines for the whole diagram by just adjusting the base tile 
 
 See also this issue on [http://code.google.com/p/dibl/issues/detail?id=2 connectors]
 
-== Pick out parts ==
-
-Selecting a portion from a diagram for reuse in another SVG-image requires a little preparation. Adjusting all lines at once via the base tile will not be possible after applying this procedure.
-
-  * First delete the pale background of the base tile. This background complicates selecting individual components of the result.
-  * Then unlink clones, you might want to ungroup too.  You can select everything with CTRL-A and then repeat a mix of ALT-SHIFT-D (unlink) and CTRL-U (ungroup). Keep an eye on the notification region at the bottom. It tells when you have nothing selected to unlink or ungroup.
-
-== Change the angle ==
-
-To change the angle of the grid, just squeeze the diagram.
-
 == Color a thread ==
 The main purpose of the thread diagrams is to examine how individual threads run through the lace. It would be great to have an SVG-editor that can select a complete line at once via a single segment. If not available, you might prefer traditional tracing above selection segments one by one as shown below.
 
 http://wiki.dibl.googlecode.com/git/SelectThread.png
 
 Hint for plug-in/extension developers: Many SVG-editors have some snapping function. So under the hood there must be some procedure to detect objects near an endpoint of a selected object. Such procedures could be used to extend the selection.
-
-= Notes =
-== Tested editors ==
-[http://code.google.com/p/svg-edit/ SVG-edit]: the diagrams seem to big for demo version 2.6 
