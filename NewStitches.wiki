@@ -8,7 +8,7 @@
 
 == Custom diagrams ==
 
-<img align="right" src="https://dibl.googlecode.com/git/src/main/assembly/input/FlandersBackground.svg"/>
+<img align="right" src="http://wiki.dibl.googlecode.com/git/FlandersBackground.png"/>
 The [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg flanders]
 template is a custom diagram.
 At the bottom of these templates you'll find something tagged "base tile" and something weird called "pile".
