@@ -13,7 +13,7 @@ The [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg flande
 template is a custom diagram.
 At the bottom of these templates you'll find something tagged "base tile" and something weird called "pile".
 These components are important for the application: it replaces stitches in the base tile with stitches from the pile.
-The stitches in the pile are designed in a row of grey pair diagrams. As shown here on the right, these pair diagrams are divided in to shapes that match stitches. The nodes of the stitches provide snapping points for the thread versions of the stitches.
+The stitches in the pile are designed in a row of grey pair diagrams. As shown here on the right, these pair diagrams are divided in to shapes that match stitches. The nodes of the shapes provide snapping points for the thread versions of the stitches. The shapes also reveal the dots that create the gaps in the threads that go behind other threads. 
 
 When the new stitches are finished, 
   * Open the XML-editor and change the `inkscape:label` attributes of the new stitches, see UnderTheHood for more background information.
