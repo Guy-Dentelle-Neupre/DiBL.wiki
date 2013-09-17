@@ -2,11 +2,37 @@
 #labels Phase-Implementation
 #sidebar TableOfContents
 
-=Create new stitches in the templates.=
+<h1>Create new stitches in the templates.</h1>
 
-At the bottom of the templates you'll find something tagged "base tile" and something weird called "pile" that has about the size of a stitch.
-This pile contains stitches collected from the SVG image shown below.
-This files contains 19 variants for each type of stitch on hexagonal backgrounds. The backgrounds help to design the stitches: they reveal the dots that create the gaps in the threads that go behind other threads.
+<wiki:toc max_depth="2" />
+
+== Custom diagrams ==
+
+<img align="right" src="https://dibl.googlecode.com/git/src/main/assembly/input/FlandersBackground.svg"/>
+The [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg flanders]
+template is a custom diagram.
+At the bottom of these templates you'll find something tagged "base tile" and something weird called "pile".
+These components are important for the application: it replaces stitches in the base tile with stitches from the pile.
+The stitches in the pile are designed in a row of grey pair diagrams. As shown here on the right, these pair diagrams are divided in to shapes that match stitches. The nodes of the stitches provide snapping points for the thread versions of the stitches.
+
+When the new stitches are finished, 
+  * Open the XML-editor and change the `inkscape:label` attributes of the new stitches, see UnderTheHood for more background information.
+  * copy the new without the background, 
+  * right-click on the pile and enter the group,
+  * paste the new stitches
+  * move the stitches all at once such that the endpoints match, don't group or don't forget to ungroup when the stitches are in place.
+
+== Pair traversal diagrams ==
+
+The matrices for pair traversal digram are turned into thread diagrams with the 
+[https://dibl.googlecode.com/git/src/main/assembly/cfg/3x3.svg 3x3] 
+and 
+[https://dibl.googlecode.com/git/src/main/assembly/cfg/3x3.svg 4x4] 
+templates.
+At the bottom of these templates you'll find again something tagged "base tile" respective "pile".
+The piles contains 19 variants for each type of stitch on hexagonal backgrounds. 
+The stitches in the piles are collected from the SVG image shown below.
+The backgrounds help to design the stitches: they reveal the dots that create the gaps in the threads that go behind other threads.
 
 Create another set of stitches with the following steps
 
