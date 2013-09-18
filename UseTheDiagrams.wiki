@@ -8,7 +8,7 @@ The details of the instructions below are written for `InkScape`. Other editors 
 
 || *Editor* || || *test results* ||
 || [http://dia-installer.de/ DIA]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || - || shows rubbish ||
-|| [http://inkscape.org/ `InkScape`]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || X || ||
+|| [http://inkscape.org/ InkScape]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || X || ||
 || [http://code.google.com/p/svg-edit/ SVG-edit]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png demo version 6 || - || too slow in `FireFox` 23.0.1  ||
 || [http://en.wikipedia.org/wiki/Comparison_of_vector_graphics_editors#General_information others]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || ? || please let us now ||
 
