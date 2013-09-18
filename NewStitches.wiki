@@ -1,51 +1,63 @@
 #summary Create new stitches in the templates.
-#labels Phase-Implementation
 #sidebar TableOfContents
 
 <h1>Create new stitches in the templates.</h1>
 
 <wiki:toc max_depth="2" />
 
-== Custom diagrams ==
+The application clones labeled stitches from the "pile" into the "base tile" as explained UnderTheHood.
+So you have to add labeled stitches to the pile. 
+Designing them on the pile will be too confusing, so design them somewhere else.
+You can set the label with the XML-editor, add or change the attribute `inkscape:label`. 
+Without a typo in the attribute name, the label will appear in the tree.
+
+To adjust the lines you can use the 
+[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Anatomy.html tool]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png 
+'edit path by nodes (F2)'. 
+To move the dots switch to 'Select and transform objects (F1)'. 
+"Snap to cusp nodes" is useful to to make ends meet,
+otherwise snapping is contra-productive.
+
+The differences for different types of diagrams follow later. 
+Adding stitches to the pile is again the same for all types of diagrams:
+  * copy the new stitches without their background (don't clone)
+  * right-click on the pile and enter the group
+  * paste the new stitches
+  * make sure snap to cusp nodes is switched on
+  * move the stitches exactly in place
+  * Save the new template and run the generator with just the new stitch. Some old stitches remain unchanged? You might have made a typo in the labels. None of the the stitches changed? Maybe you put the new stitches in a subgroup of the "pile", ungroup the subgroup.
+
 
 <img align="right" src="http://wiki.dibl.googlecode.com/git/FlandersBackground.png"/>
-The [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg flanders]
+
+== Custom diagrams ==
+
+The [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg Flanders]
 template is a custom diagram.
-At the bottom of these templates you'll find something tagged "base tile" and something weird called "pile".
-These components are important for the application: it replaces stitches in the base tile with stitches from the pile.
-The stitches in the pile are designed in a row of grey pair diagrams. As shown here on the right, these pair diagrams are divided in to shapes that match stitches. The nodes of the shapes provide snapping points for the thread versions of the stitches. The shapes also reveal the dots that create the gaps in the threads that go behind other threads. 
 
-When the new stitches are finished, 
-  * Open the XML-editor and change the `inkscape:label` attributes of the new stitches, see UnderTheHood for more background information.
-  * copy the new without the background, 
-  * right-click on the pile and enter the group,
-  * paste the new stitches
-  * move the stitches all at once such that the endpoints match, don't group or don't forget to ungroup when the stitches are in place.
+The stitches are designed in grey pair diagrams. 
+As shown here on the right, these diagrams are divided into shapes per stitches. 
+The nodes of the shapes provide snapping points for the thread versions of the stitches. 
+The shapes also reveal the dots that create the gaps in the threads that go behind other threads. 
 
-== Pair traversal diagrams ==
 
-The matrices for pair traversal digram are turned into thread diagrams with the 
+<img align="left" src="http://wiki.dibl.googlecode.com/git/stitch.png"/>
+
+== Pair traversal patterns ==
+
+The matrices for pair traversal patterns are turned into thread diagrams with the 
 [https://dibl.googlecode.com/git/src/main/assembly/cfg/3x3.svg 3x3] 
 and 
 [https://dibl.googlecode.com/git/src/main/assembly/cfg/3x3.svg 4x4] 
 templates.
-At the bottom of these templates you'll find again something tagged "base tile" respective "pile".
-The piles contains 19 variants for each type of stitch on hexagonal backgrounds. 
-The stitches in the piles are collected from the SVG image shown below.
-The backgrounds help to design the stitches: they reveal the dots that create the gaps in the threads that go behind other threads.
+Both templates have the same stitches in the the pile, 
+so the stitches are not designed in one of the templates
+but in a separate diagram shown below; right click to save the image.
 
-Create another set of stitches with the following steps
-
-  * [http://wiki.dibl.googlecode.com/git/NewStitches.svg Download] the file of the image below
-  * Create copies (not clones) of one group of 19 stitches, the empty stitch does not need a copy. 
-  * Change the new stitches but keep the endpoints unchanged. Zooming in and snapping can help to achieve that.
-  * Open the XML-editor and change the `inkscape:label` attributes of the new stitches, see UnderTheHood for more background information.
-  * Copy the new stitches without their backgrounds, move these copies on top one another, snapping the endpoints together. 
-
-Now add the new stitches to the templates in the cfg folder of the unzipped download
-
-  * First make a backup of the template.
-  * Copy the new pile of stitches into the pile of the template
-  * Save the new template and run the generator with just the new stitch. Some old stitches remain unchanged? You might have made a typo in the labels. None of the the stitches changed? Maybe you put the new stitches in a subgroup of the "pile", ungroup the subgroup.
+The screenshot on the left zooms in on a single stitch.
+The backgrounds reveal the dots that create the gaps in the threads that go behind other threads.
+The grid provides snapping points for the end points of the threads: 
+outside the background for incoming threads, 
+inside the background for outgoing threads.
 
 http://wiki.dibl.googlecode.com/git/NewStitches.svg
