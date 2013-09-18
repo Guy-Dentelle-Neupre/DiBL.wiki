@@ -1,12 +1,34 @@
 #summary What happens under the hood.
-#labels Phase-Design
 #sidebar TableOfContents
 
-The design of the templates is based on a [http://verysimpledesigns.com/vectors/inkscape-tutorial-seamless-patterns.html tiling procedure]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png 
-The big screenshot below illustrates other details.
+The main diagram in the templates is created with 
+[http://verysimpledesigns.com/vectors/inkscape-tutorial-seamless-patterns.html tiled clones]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png 
 
- 
-The generator starts with reading a text file with a matrix that defines a pair traversal diagram. 
-Then the generator looks up the corresponding template from the `cfg` directory, replaces the `xlink:href` values of the base tile elements and writes the new diagram to another location.
+The application relies on two groups of object labeled "base tile" and "pile". 
+The pile contains labeled groups of objects, one group per stitch variant. 
+The base tile contains labeled clones ("use" elements in the XML tree) of the stitch variants. 
+Labeled stitches must be direct members of the group called pile, 
+labeled clones must be direct members of the group labeled "base tile". 
+
+Labels of clones indicate the location of the stitch in the pattern. 
+For pair traversal pattern the location corresponds to a cell in the matrix of the text file. 
+Hence a capital letter for the columns (like the common practice for spreadsheets) and a digit for the row. 
+Though other templates are not related to matrices, 
+the application needs the same notation of one capital digit followed by one digit.
+
+Labels of stitches contain of two parts. 
+The first part is an identifier for the type of stitch, 
+such as tc, tcptc, ctc and tctc. 
+Note that not all of these stitches are available in all templates. 
+The second part indicates the exact direction were the pairs come from and go to, 
+they match the [http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples] in the matrix of a text file.
+
+The application replaces the `xlink:href` values of the labeled clones in the base tile 
+with ids of other labeled stitches in the pile. 
+
+The application uses two matrices to construct a diagram from a pair traversal pattern: 
+one with tuples from text file, the other with stitch identifiers from the command line.
+When the input is an SVG file, the text file tuples are deduced via the base tile: 
+the second part of the label of a cloned stitch.
 
 http://wiki.dibl.googlecode.com/git/UnderTheHood.png

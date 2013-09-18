@@ -1,20 +1,19 @@
 #summary The content of the input files.
-#labels Phase-Design
 #sidebar TableOfContents
 
-=Text version of pair traversal diagrams=
+= Text version of pair traversal diagrams =
 
 The input files are text versions of the [http://web.uvic.ca/~vmi/papers/diagonalpatterns.html pair traversal diagrams]. The first line specifies the dimensions of a matrix, the next lines are rows of a matrix. Each matrix element represents a node in a diagram.
 
 <img src="http://wiki.dibl.googlecode.com/git/tuple.png" align="right"></img>
 
-==Nodes==
+== Nodes / Tuples ==
 
 The code calls the matrix elements tuples. Each element in a tuple corresponds with a neighboring node. A positive number means something  incoming, a negative number something outgoing, a zero means no connection. A one is just a pair, two a plait; see [http://laceioli.ning.com/forum/topics/designing-new-bobbin-lace-stitches?groupUrl=contemporary-bobbin-lace&page=4#comments this discussion]. The tuple for the red dot in the image is (1,0,0,1,0,0,-1,-1) 
 
 The templates for the basic pair traversals use shorter tuples: a3 and a7 are omitted. With only six adjacent nodes, a2-a4 not negative and a6-a8 not positive and omitting plaits, we can identify 20 possible tuples for the basic diagrams. With a tuple of 8 positions and plaits there are 163 possibilities.
 
-==Matrix==
+== Matrix ==
 
 The red rectangle below corresponds with the base tile of a [http://dibl.googlecode.com/git/src/main/assembly/cfg/3x3.svg template]. The green diamond corresponds with the tile of a pair traversal pattern, the green square is a distorted version making the matrix clearer.
 The grey diamonds show other tiles that could be selected from a repeating pattern. The blue arrows show the working orders for a lace maker, if such a tile could be worked at once. 
