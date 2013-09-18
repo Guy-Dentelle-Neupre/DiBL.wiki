@@ -4,5 +4,5 @@
   * [NoInterleaved Why no interleaved patterns?]
   * [NewStitches Create new stitches]
   * [NewTemplates Create new templates]
-  * [InputFiles Tiles and the matrix in input files]
   * [UnderTheHood What happens under the hood]
+  * [InputFiles Tiles and the matrix in input files]
