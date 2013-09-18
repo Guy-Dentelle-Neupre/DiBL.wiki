@@ -22,4 +22,4 @@ Command examples (mac/unix users should replace '\' with '/'):
  a 4x4 SVG with 2 different stitches generates 2^(4x4) = 65536 files,<br>
  flanders.svg with 3 stitches generates 3^6 = 729 files.
 
-Another wiki-page has hints to [UseTheDiagrams edit generated diagrams].
+Another wiki-page has hints to [EditDiagrams edit generated diagrams].

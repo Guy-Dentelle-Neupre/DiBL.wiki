@@ -1,7 +1,8 @@
 #labels Featured
-  * [GetStarted Install and execute].
-  * [UseTheDiagrams Edit a diagram].
-  * [NoInterleaved Why no interleaved patterns]?
-  * [NewStitches Create new stitches].
-  * [InputFiles Tiles and the matrix in input files].
-  * [UnderTheHood What happens under the hood].
+  * [GetStarted Install and execute]
+  * [EditDiagrams Edit a diagram]
+  * [NoInterleaved Why no interleaved patterns?]
+  * [NewStitches Create new stitches]
+  * [NewTemplates Create new templates]
+  * [InputFiles Tiles and the matrix in input files]
+  * [UnderTheHood What happens under the hood]
