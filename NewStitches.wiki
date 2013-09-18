@@ -3,22 +3,23 @@
 
 <h1>Create new stitches in the templates.</h1>
 
-<wiki:toc max_depth="2" />
-
 The application clones labeled stitches from the "pile" into the "base tile" as explained UnderTheHood.
 So you have to add labeled stitches to the pile. 
 Designing them on the pile will be too confusing, so design them somewhere else.
-You can set the label with the XML-editor, add or change the attribute `inkscape:label`. 
-Without a typo in the attribute name, the label will appear in the tree.
 
 To adjust the lines you can use the 
 [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Anatomy.html tool]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png 
-'edit path by nodes (F2)'. 
-To move the dots switch to 'Select and transform objects (F1)'. 
+"edit path by nodes (F2)". 
+To move the dots switch to "Select and transform objects (F1)". 
 "Snap to cusp nodes" is useful to to make ends meet,
 otherwise snapping is contra-productive.
+You can set the label with the XML-editor: 
+add or change the attribute `inkscape:label`. 
+Without a typo in the attribute name, the label will appear in the tree.
 
-The differences for different types of diagrams follow later. 
+Some details vary per type of diagram:
+<wiki:toc max_depth="2" />
+
 Adding stitches to the pile is again the same for all types of diagrams:
   * copy the new stitches without their background (don't clone)
   * right-click on the pile and enter the group
@@ -45,11 +46,11 @@ The shapes also reveal the dots that create the gaps in the threads that go behi
 
 == Pair traversal patterns ==
 
-The matrices for pair traversal patterns are turned into thread diagrams with the 
+The 
 [https://dibl.googlecode.com/git/src/main/assembly/cfg/3x3.svg 3x3] 
 and 
 [https://dibl.googlecode.com/git/src/main/assembly/cfg/3x3.svg 4x4] 
-templates.
+templates are for pair traversal patterns.
 Both templates have the same stitches in the the pile, 
 so the stitches are not designed in one of the templates
 but in a separate diagram shown below; right click to save the image.
