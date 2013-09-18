@@ -10,8 +10,7 @@ Creating a template is not particularly recommended for new users of InkScape. I
 == Structure of the template ==
 
 <img align="right" src="http://wiki.dibl.googlecode.com/git/TiledClones.png"/>
-The blue circle in the screenshot contains clones of stitches from the pile,
-as explained in the procedure to create [NewStitches new stitches].
+The blue circle in the screenshot contains clones of stitches from the pile, as explained UnderTheHood.
 These clones are cloned again in the three groups at the bottom.
 These three groups in turn are cloned into the main diagram.
 
