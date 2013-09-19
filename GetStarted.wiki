@@ -6,9 +6,9 @@
 Maybe another volunteer could add a nice graphical user interface, for now you have to follow the next steps:
   * Unzip one of the [https://www.dropbox.com/sh/m2o8o44vyuafd1j/z0cF-XchFA downloads]
 
-  * Open a command line window and go to the unzipped folder.<br>For example: `cd "my documents\dibl-0.1"`<br>The folder should contain the folders `cfg`, `input` and `lib`, a `.jar` file and more.
+  * Open a command line window and go to the unzipped folder.<br>For example: `cd "my documents\dibl-0.0.1"`<br>The folder should contain the folders `cfg`, `input` and `lib`, a `.jar` file and more.
 
-  * Execute a command with the following structure: `java -jar dibl-0.1.jar <TXT|SVG> <folder> <stitch>...`<br>
+  * Execute a command with the following structure: `java -jar dibl-0.0.1.jar <TXT|SVG> <folder> <stitch>...`<br>
 
 Command examples (mac/unix users should replace '\' with '/'):
 
@@ -23,3 +23,10 @@ Command examples (mac/unix users should replace '\' with '/'):
  flanders.svg with 3 stitches generates 3^6 = 729 files.
 
 Another wiki-page has hints to [EditDiagrams edit generated diagrams].
+== Release notes ==
+
+0.0.2 sep 19 2013
+  * changed meta data and initial zoom factor of existing temples
+  * added the first custom template: Flanders
+0.0.1 sep 12 2013
+  * initial release
