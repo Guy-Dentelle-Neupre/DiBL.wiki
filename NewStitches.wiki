@@ -7,10 +7,12 @@ The application clones labeled stitches from the "pile" into the "base tile" as 
 So you have to add labeled stitches to the pile. 
 Designing them on the pile will be too confusing, so design them somewhere else.
 
+Each cross and twist consists of three objects: two lines and a circle between them. The circle creates a gap in the line that lies in the background. These three objects are grouped. The groups give logical folding opportunities in the XML tree view, it might become a technical requirement in the future.
+
 To adjust the lines you can use the 
 [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Anatomy.html tool]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png 
 "edit path by nodes (F2)". 
-To move the dots switch to "Select and transform objects (F1)". 
+To move a dot to a new intersection select it with "edit path by nodes (F2)" but move it with "Select and transform objects (F1)". 
 "Snap to cusp nodes" is useful to to make ends meet,
 otherwise snapping is contra-productive.
 You can set the label with the XML-editor: 
