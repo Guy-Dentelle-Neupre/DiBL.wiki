@@ -1,9 +1,6 @@
 #summary What happens under the hood.
 #sidebar TableOfContents
 
-The main diagram in the templates is created with 
-[http://verysimpledesigns.com/vectors/inkscape-tutorial-seamless-patterns.html tiled clones]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png 
-
 The application relies on two groups of object labeled "base tile" and "pile". 
 The pile contains labeled groups of objects, one group per stitch variant. 
 The base tile contains labeled clones ("use" elements in the XML tree) of the stitch variants. 
@@ -11,12 +8,12 @@ Labeled stitches must be direct members of the group called pile,
 labeled clones must be direct members of the group labeled "base tile". 
 
 Labels of clones indicate the location of the stitch in the pattern. 
-For pair traversal pattern the location corresponds to a cell in the matrix of the text file. 
+For pair traversal patterns the location corresponds to a cell in the matrix of the text file. 
 Hence a capital letter for the columns (like the common practice for spreadsheets) and a digit for the row. 
 Though other templates are not related to matrices, 
-the application needs the same notation of one capital digit followed by one digit.
+the application needs the same notation of one capital followed by one digit.
 
-Labels of stitches contain of two parts. 
+Labels of stitches contains two parts. 
 The first part is an identifier for the type of stitch, 
 such as tc, tcptc, ctc and tctc. 
 Note that not all of these stitches are available in all templates. 
@@ -27,7 +24,7 @@ The application replaces the `xlink:href` values of the labeled clones in the ba
 with ids of other labeled stitches in the pile. 
 
 The application uses two matrices to construct a diagram from a pair traversal pattern: 
-one with tuples from text file, the other with stitch identifiers from the command line.
+one with tuples from the text file, the other with stitch identifiers from the command line.
 When the input is an SVG file, the text file tuples are deduced via the base tile: 
 the second part of the label of a cloned stitch.
 
