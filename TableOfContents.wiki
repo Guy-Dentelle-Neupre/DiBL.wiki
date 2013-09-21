@@ -6,3 +6,4 @@
   * [NewTemplates Create new templates]
   * [UnderTheHood What happens under the hood]
   * [InputFiles Tiles and the matrix in input files]
+  * [ComparedWithBobbinwork Compared with Bobbinwork]
