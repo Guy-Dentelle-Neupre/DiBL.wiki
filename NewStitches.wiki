@@ -3,8 +3,8 @@
 
 <h1>Create new stitches in the templates.</h1>
 
-The application clones labeled stitches from the "pile" into the "base tile" as explained UnderTheHood.
-So you have to add labeled stitches to the pile. 
+The application clones annotated stitches from the "pile" into the "base tile" as explained UnderTheHood.
+So you have to add annotated stitches to the pile. 
 Designing them on the pile will be too confusing, so design them somewhere else.
 
 Each cross and twist consists of three objects: two lines and a circle between them. The circle creates a gap in the line that lies in the background. These three objects are grouped. The groups give logical folding opportunities in the XML tree view, it might become a technical requirement in the future.
@@ -15,9 +15,9 @@ To adjust the lines you can use the
 To move a dot to a new intersection select it with "edit path by nodes (F2)" but move it with "Select and transform objects (F1)". 
 "Snap to cusp nodes" is useful to to make ends meet,
 otherwise snapping is contra-productive.
-You can set the label with the XML-editor: 
+You can set the annotation with the XML-editor: 
 add or change the attribute `inkscape:label`. 
-Without a typo in the attribute name, the label will appear in the tree.
+Without a typo in the attribute name, the annotation will appear in the tree.
 
 Some details vary per type of diagram:
 <wiki:toc max_depth="2" />
@@ -28,7 +28,7 @@ Adding stitches to the pile is again the same for all types of diagrams:
   * paste the new stitches
   * make sure snap to cusp nodes is switched on
   * move the stitches exactly in place
-  * Save the new template and run the generator with just the new stitch. Some old stitches remain unchanged? You might have made a typo in the labels. None of the the stitches changed? Maybe you put the new stitches in a subgroup of the "pile", ungroup the subgroup.
+  * Save the new template and run the generator with just the new stitch. Some old stitches remain unchanged? You might have made a typo in the annotations. None of the the stitches changed? Maybe you put the new stitches in a subgroup of the "pile", ungroup the subgroup.
 
 
 <img align="right" src="http://wiki.dibl.googlecode.com/git/FlandersBackground.png"/>
