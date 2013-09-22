@@ -3,7 +3,9 @@
 
 = Text version of pair traversal diagrams =
 
-The input files are text versions of the [http://web.uvic.ca/~vmi/papers/diagonalpatterns.html pair traversal diagrams]. The first line specifies the dimensions of a matrix, the next lines are rows of a matrix. Each matrix element represents a node in a diagram.
+The text input files are machine-friendly versions of the basic 
+[http://web.uvic.ca/~vmi/papers/diagonalpatterns.html pair traversal diagrams]. 
+This article discusses some rather technical properties.
 
 <img src="http://wiki.dibl.googlecode.com/git/tuple.png" align="right"></img>
 
@@ -15,6 +17,7 @@ The templates for the basic pair traversals use shorter tuples: a3 and a7 are om
 
 == Matrix ==
 
+The first line specifies the dimensions of a matrix, the next lines are rows of a matrix. Each matrix element represents a node in a diagram.
 The red rectangle below corresponds with the base tile of a [http://dibl.googlecode.com/git/src/main/assembly/cfg/3x3.svg template]. The green diamond corresponds with the tile of a pair traversal pattern, the green square is a distorted version making the matrix clearer.
 The grey diamonds show other tiles that could be selected from a repeating pattern. The blue arrows show the working orders for a lace maker, if such a tile could be worked at once. 
 Flip the undistorted green tile along the X or Y axis, means flip the matrix along a diagonal.

@@ -8,12 +8,12 @@
 || 	Stitches available for permutations	 || 	[NewStitches Max 3 yet]	 || 	Many (such as ctctc, turning stitch, or twist just left or right etc.)	 ||
 || 	Delete stitches	 || 	Threads must be reconnected manually	 || 	Threads reconnect automatically	 ||
 || 	Choose colors for threads	 || 	-	 || 	+	 ||
-|| 	One pattern multilingual labels	 || 	-	 || 	+	 ||
 || 	Pair traversal patterns	 || 	+	 || 	-	 ||
 || 	Flanders	 || 	+	 || 	+	 ||
 || 	Spiders / Binche snowballs<br> [http://bobbinwork.wikispaces.com/quick+start+for+diagrams#A%20quick%20tour%20through%20the%20BobbinWork%20Viewer-Examples Vierge / bias]	 || 	[NewStitches Not yet]	 || 	+	 ||
 || 	Maintainability	 || 	High	 || 	Low	 ||
 || 	Views	 || 	Thread, tree^2^	 || 	Thread, pair, tree ([http://bobbinwork.googlecode.com/svn/wiki/diagrams/snake-cloth-footside.jpg example])	 ||
+|| 	Multilingual labels<br>in the tree view	 || 	-	 || 	+	 ||
 
 1: A diagram needs some [UnderTheHood conventions and annotations] to allow DiBL to create variants by replacing Stitches. The [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg Flanders] template is an example of such a diagram.
 

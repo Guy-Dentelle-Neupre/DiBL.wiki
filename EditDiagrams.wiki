@@ -35,8 +35,11 @@ You can correct the lines for the whole diagram by just adjusting the base tile 
 See also this issue 2 on connectors
 
 == Color a thread ==
-The main purpose of the thread diagrams is to examine how individual threads run through the lace. It would be great to have an SVG-editor that can select a complete line at once via a single segment. If not available, you might prefer traditional tracing above selection segments one by one as shown below.
+The main purpose of the thread diagrams is to examine how individual threads run through the lace. 
+It would be great to have an SVG-editor that can select a complete line at once via a single segment 
+or apply the style of the selected element to the rest of the thread. 
+If not available, you might prefer traditional tracing above selection segments one by one as shown below.
 
 http://wiki.dibl.googlecode.com/git/SelectThread.png
 
-Hint for plug-in/extension developers: Many SVG-editors have some snapping function. So under the hood there must be some procedure to detect objects near an endpoint of a selected object. Such procedures could be used to extend the selection.
+Hint for plug-in/extension developers: Many SVG-editors have some snapping function. So under the hood there must be some procedure to detect objects near an endpoint of a selected object. Such procedures could be used for the desired functionality.

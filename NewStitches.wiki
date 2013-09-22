@@ -36,7 +36,7 @@ Adding stitches to the pile is again the same for all types of diagrams:
 == Custom diagrams ==
 
 The [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg Flanders]
-template is a custom diagram.
+template is an example of a custom diagram.
 
 The stitches are designed in grey pair diagrams. 
 As shown here on the right, these diagrams are divided into shapes per stitches. 

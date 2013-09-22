@@ -5,18 +5,20 @@
 
 <wiki:toc max_depth="2" />
 
-Creating a template is not particularly recommended for new users of InkScape. It needed some trial and error to assemble the template, a detailed step by step guide might take more effort than actually creating another diagram. 
+Templates may take many shapes and also constructed in many ways. 
+The Flanders diagram is just an example. 
 
 == Structure of the template ==
 
 <img align="right" src="http://wiki.dibl.googlecode.com/git/TiledClones.png"/>
-The blue circle in the screenshot contains clones of stitches from the pile, as explained UnderTheHood.
+The blue circle in the screeanshot contains clones of stitches from the pile, 
+as explained on [Annotations Conventions and Annotations].
 These clones are cloned again in the three groups at the bottom.
 These three groups in turn are cloned into the main diagram.
 
 The head and foot side are drawn as pairs with fat grey dotted lines.
 As with the ground itself, a lace maker has many choices here too. 
-A classical dense edge, or a loos modern one, picots or not, 
+A classical dense edge, or a sparse modern one, picots or not, 
 special stitches to control how colored threads re-enter the ground.
 
 == Tiled clones for the main diagram ==
@@ -25,7 +27,7 @@ This
 [http://verysimpledesigns.com/vectors/inkscape-tutorial-seamless-patterns.html tiling procedure]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png 
 up to and including step 4: "decorate the tile" is applied three times  
 to construct the main diagram from the groups at the bottom of the screenshot.
-The faint backgrounds in the bottom groups serve as prototiles in the article. 
+The faint backgrounds in the bottom groups serve as prototiles in the linked article. 
 These prototiles set the tile sizes. 
 
 A trial-and-error method:
@@ -35,3 +37,7 @@ A trial-and-error method:
   * apply the tiling
   * restore the decoration
   * not Ok? cut again, re-size the prototile and repeat the cycle
+
+But you can also clone once, move the clone into a desired positiion, 
+then duplicate the clone multiple times and use snapping to position the duplicates.
+Or correct tiling result by moving the clones, or...
