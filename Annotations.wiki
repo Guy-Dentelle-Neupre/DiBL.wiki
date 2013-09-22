@@ -47,4 +47,4 @@ the second part of the annotation of a cloned stitch.
 == Screenshot ==
 
 In the following screenshot the blue elipses highlight the annotation conventions. The red elipses illustrate the replacement mechanism.
-http://wiki.dibl.googlecode.com/git/UnderTheHood.png
+http://wiki.dibl.googlecode.com/git/Annotations.png

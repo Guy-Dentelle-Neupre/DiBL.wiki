@@ -4,6 +4,6 @@
   * [NoInterleaved Why no interleaved patterns?]
   * [NewStitches Create new stitches]
   * [NewTemplates Create new templates]
-  * [UnderTheHood What happens under the hood]
+  * [Annotations Conventions and Annotations]
   * [InputFiles Tiles and the matrix in input files]
   * [ComparedWithBobbinwork Compared with Bobbinwork]
