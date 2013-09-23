@@ -23,3 +23,10 @@ The grey diamonds show other tiles that could be selected from a repeating patte
 Flip the undistorted green tile along the X or Y axis, means flip the matrix along a diagonal.
 
 http://wiki.dibl.googlecode.com/git/TileOrientations.svg
+
+== Flanders ==
+
+The [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg Flanders] template is introduced as a custom diagram. In fact it is an interleaved pattern. In the diagram below the dashed rectangle matches a matrix. The annotations however don't yet follow the conventions. See issue 5.
+
+<img src="http://wiki.dibl.googlecode.com/git/tuple.png" align="right"></img>
+
