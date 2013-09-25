@@ -3,7 +3,7 @@
 
 <h1>Create new stitches in the templates.</h1>
 
-The application clones annotated stitches from the "pile" into the "base tile" as explained UnderTheHood.
+The application clones annotated stitches from the "pile" into the "base tile" as explained [Annotations here].
 So you have to add annotated stitches to the pile. 
 Designing them on the pile will be too confusing, so design them somewhere else.
 
@@ -14,10 +14,9 @@ To adjust the lines you can use the
 "edit path by nodes (F2)". 
 To move a dot to a new intersection select it with "edit path by nodes (F2)" but move it with "Select and transform objects (F1)". 
 "Snap to cusp nodes" is useful to to make ends meet,
-otherwise snapping is contra-productive.
+otherwise snapping is contra-productive: hold down the shift key while dragging to temporarily disable snapping.
 You can set the annotation with the XML-editor: 
-add or change the attribute `inkscape:label`. 
-Without a typo in the attribute name, the annotation will appear in the tree.
+add or change the attribute `inkscape:label`, the annotation will appear in the tree.
 
 Some details vary per type of diagram:
 <wiki:toc max_depth="2" />
