@@ -6,9 +6,9 @@
 Maybe another volunteer could add a nice graphical user interface, for now you have to follow the next steps:
   * Unzip a [https://www.dropbox.com/sh/m2o8o44vyuafd1j/z0cF-XchFA download] compatible with your system.
 
-  * Open a command line window and go to the unzipped folder.<br>For example: `cd "my documents\dibl-0.0.1"`<br>The folder should contain the folders `cfg`, `input` and `lib`, a `.jar` file and more.
+  * Open a command line window and go to the unzipped folder. For example:<br> `cd "my documents\dibl-0.0.1"`
 
-  * Execute a command with the following structure: `java -jar dibl-0.0.1.jar <TXT|SVG> <folder> <stitch>...`<br>
+  * Execute a command with the following structure:<br> `java -jar dibl-0.0.1.jar <TXT|SVG> <folder> <stitch>...`<br>
 
 Command examples (mac/unix users should replace '\' with '/'):
 

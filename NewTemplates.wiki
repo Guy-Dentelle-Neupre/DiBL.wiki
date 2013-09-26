@@ -38,6 +38,6 @@ A trial-and-error method:
   * restore the decoration
   * not Ok? cut again, re-size the prototile and repeat the cycle
 
-But you can also clone once, move the clone into a desired positiion, 
+But you can also clone once, move the clone into a desired position, 
 then duplicate the clone multiple times and use snapping to position the duplicates.
 Or correct tiling result by moving the clones, or...

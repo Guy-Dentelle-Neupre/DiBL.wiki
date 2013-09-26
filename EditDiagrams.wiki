@@ -25,7 +25,7 @@ Selecting a portion from a diagram for reuse in another SVG-image requires a lit
 
 == Straighten the lines ==
 
-Threads might not look very properly tensioned. That was the price to pay with the technique of composing a diagram with pre-drawn stitches: The ends need to meet at fixed points. 
+Threads might not look very properly tensioned. That was the price to pay for the technique of composing a diagram with pre-drawn stitches: The ends need to meet at fixed points. 
 
 You can correct the lines for the whole diagram by just adjusting the base tile at the bottom of the page.
   * Unlink the cloned stitches in base tile: right-click the base tile to enter the group, select all with CTRL-A, unlink with ALT-SHIFT-D.
