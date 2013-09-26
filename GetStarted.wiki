@@ -25,8 +25,10 @@ Command examples (mac/unix users should replace '\' with '/'):
 Another wiki-page has hints to [EditDiagrams edit generated diagrams].
 == Release notes ==
 
+0.0.3 sep 26 2013
+  * added flanders template to the zip
 0.0.2 sep 19 2013
   * changed meta data and initial zoom factor of existing temples
-  * added the first custom template: Flanders
+  * prepared the code for the new flanders template
 0.0.1 sep 12 2013
   * initial release
