@@ -25,6 +25,8 @@ Command examples (mac/unix users should replace '\' with '/'):
 Another wiki-page has hints to [EditDiagrams edit generated diagrams].
 == Release notes ==
 
+0.0.6 sep 27 2013
+  * A safeguard limits the number of generated files, so far hard coded at most 500
 0.0.3 sep 26 2013
   * added flanders template to the zip
 0.0.2 sep 19 2013
