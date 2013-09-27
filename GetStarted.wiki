@@ -27,6 +27,7 @@ Another wiki-page has hints to [EditDiagrams edit generated diagrams].
 
 0.0.6 sep 27 2013
   * A safeguard limits the number of generated files, so far hard coded at most 500
+  * Flanders template is corrupt, please replace with [http://dibl.googlecode.com/git-history/f1fd9f500bd1bbdcf3a0749994a4519eac47086d/src/main/assembly/input/flanders.svg this one]
 0.0.3 sep 26 2013
   * added flanders template to the zip
 0.0.2 sep 19 2013
