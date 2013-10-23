@@ -24,7 +24,7 @@ The red rectangle below corresponds with the base tile of a [http://dibl.googlec
 The green diamond corresponds with the tile of a pair traversal pattern alias the matrix of a text file, the green square is a distorted version making the matrix clearer.
 The grey diamonds show other tiles that could be selected from a repeating pattern. The blue arrows show the working orders for a lace maker, if such a tile could be worked at once. 
 Flip the undistorted green tile along the X or Y axis, means flip the matrix along a diagonal.
-
+<br>_Note that the discussed text files are from the 2012 revision, the [http://web.uvic.ca/~vmi/papers/diagonalpatterns.html oct 2013] revision uses another tiling pattern_
 http://wiki.dibl.googlecode.com/git/TileOrientations.svg
 
 == Flanders ==
