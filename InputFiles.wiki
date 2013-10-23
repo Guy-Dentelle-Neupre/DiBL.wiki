@@ -29,7 +29,7 @@ http://wiki.dibl.googlecode.com/git/TileOrientations.svg
 
 == Flanders ==
 
-The [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg Flanders] template is introduced as a custom diagram. There is also a Flanders alias Torchon rose ground between the [NoIterleaved interleaved] patterns: figure 8 of Veronika Irvine's [http://web.uvic.ca/~vmi/papers/veronika_bridges2012.pdf paper]. 
+The [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg Flanders] template is introduced as a custom diagram. There is also a Flanders alias Torchon rose ground between the [NoInterleaved interleaved] patterns: figure 8 of Veronika Irvine's [http://web.uvic.ca/~vmi/papers/veronika_bridges2012.pdf paper]. 
 
 This time the tile of the thread diagram is smaller and tile of the pair traversal larger.
 The diagram below shows the pair traversal tiles in green and the tiles of the thread diagram in red. The cloned stitches are numbered in working order from A1 to B3, mimicking but not really matching the cells of a matrix. The cells of the matrix run from A1 to D4.
