@@ -1,14 +1,21 @@
 #summary hints and guidelines for developers
 #labels Phase-Implementation,Featured
 
-= Hints for eclipse users new to git and/or maven =
+= Hints for eclipse users new to git and/or _maven_ =
+
+Sorry for currently borrowing images everywhere for these quick-and-dirty steps. Please update while you stumble along. Maven related steps are in bold-italics.
 
   * Logon to the project and create a server side [https://code.google.com/p/dibl/source/checkout clone] follow "learn more" and subsequently FAQ.
   * add the eGit plugin to eclipse
   * go to the repository perspective
-  * [http://wiki.eclipse.org/EGit/User_Guide#Cloning_a_Repository_2 clone] your remote repository to your local system. Do not clone via [http://wiki.eclipse.org/EGit/User_Guide#Cloning_Remote_Repositories import]! 
+  * [http://wiki.eclipse.org/EGit/User_Guide#Cloning_a_Repository_2 clone] your remote repository to your local system. _*Do not clone via [http://wiki.eclipse.org/EGit/User_Guide#Cloning_Remote_Repositories import]!*_ 
+  * your server side clone should be avalaible as [http://wiki.eclipse.org/images/2/23/Git_screen.png origin]
+  * add the primary project as [http://git-scm.com/book/ch5-1.html blessed] remote (code.google.com/p/dibl/)
+
+Now you should have a local folder containing `.git` `src` and `pom.xml`
+
   * go to the [http://phoenix.eclipse.org/screenshots/images/full/JavaPerspective-WinXP.png java perspective]
-  * import as an [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project] 
+  * _*import the local folder as an [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project]*_
   * The [http://wiki.eclipse.org/EGit/User_Guide#Committing_with_the_Staging_View staging view] is your friend to commit changes to your local clone and push the commits to your sever side clone
 
-Stay posted on changes in the primary project, fetch/pull/merge these changes before issuing a request to pull your changes back into the primary project.
+[https://code.google.com/p/dibl/feeds Stay posted] on changes in the primary project, fetch/pull/merge these changes before issuing a request to pull your changes back into the primary project.
