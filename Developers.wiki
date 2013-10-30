@@ -1,29 +1,37 @@
 #summary hints and guidelines for developers
 #labels Phase-Implementation,Featured
+<wiki:toc/>
 
-Below just one scenario to get, build and run the code, use whatever you feel comfortable with but you might have to add some IDE specific files to the file `.gitignore`.
+Below just one scenario to get, build and run the code. You can use other clients for `git` or `maven` or another IDE. Use whatever you feel comfortable with but you might have to add some IDE specific files to the file `.gitignore`.
 
-= Getting started for eclipse users new to git and/or _maven_ =
+= Eclipse =
 
-Sorry for currently borrowing images everywhere for these quick-and-dirty steps. Please update while you stumble along. Maven related steps are in bold-italics.
+Sorry for currently borrowing images everywhere for these quick-and-dirty steps. Please update while you stumble along. 
 
-  * Logon to the project and create a server side [https://code.google.com/p/dibl/source/checkout clone] follow "learn more" and subsequently FAQ.
-  * add the eGit plugin to eclipse
+The scenarios assume an eGit and maven plugin.
+
+== Git ==
+
+  * Logon to the project website and create a server side [https://code.google.com/p/dibl/source/checkout clone] follow "learn more" and subsequently FAQ.
   * go to the repository perspective
-  * [http://wiki.eclipse.org/EGit/User_Guide#Cloning_a_Repository_2 clone] your remote repository to your local system. _*Do not clone via [http://wiki.eclipse.org/EGit/User_Guide#Cloning_Remote_Repositories import]!*_ 
+  * [http://wiki.eclipse.org/EGit/User_Guide#Cloning_a_Repository_2 clone] your remote repository to your local system. _*Do not clone via [http://wiki.eclipse.org/EGit/User_Guide#Cloning_Remote_Repositories import]*_, you need a maven import! 
   * your server side clone should be avalaible as [http://wiki.eclipse.org/images/2/23/Git_screen.png origin]
   * add the primary project as [http://git-scm.com/book/ch5-1.html blessed] remote (code.google.com/p/dibl/)
-
-Now you should have a local folder `dibl` containing the folders `.git` and `src` and the files `.gitignore` and `pom.xml`
-
-  * go to the [http://phoenix.eclipse.org/screenshots/images/full/JavaPerspective-WinXP.png java perspective]
-  * _*import the local folder as an [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project]*_
   * The [http://wiki.eclipse.org/EGit/User_Guide#Committing_with_the_Staging_View staging view] is your friend to commit changes to your local clone and push the commits to your sever side clone
 
-Now you should be ready to launch the main class and JUnit tests from eclipse. To create the zip file in the target folder:
-  * _*right click the project
-  * run as
-  * [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-menu.png maven build...]
-  * fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install".*_ 
 
 [https://code.google.com/p/dibl/feeds Stay posted] on changes in the project, fetch/pull/merge these changes from "blessed/master" before issuing a request to pull your changes back into the project.
+
+== Maven ==
+
+The git scenario describes how to obtain a local folder `dibl` containing the folders `.git` and `src` and the files `.gitignore` and `pom.xml`
+
+  * go to the [http://phoenix.eclipse.org/screenshots/images/full/JavaPerspective-WinXP.png java perspective]
+  * import the local folder as an [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project]
+
+
+Now you should be ready to launch the main class and JUnit tests from eclipse. To create the zip file in the target folder:
+  * right click the project
+  * run as
+  * [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-menu.png maven build...]
+  * fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install".
