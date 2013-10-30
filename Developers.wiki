@@ -3,7 +3,7 @@
 
 Below just one scenario to get, build and run the code, use whatever you feel comfortable with but you might have to add some IDE specific files to the file `.gitignore`.
 
-= Eclipse users new to git and/or _maven_ =
+= Getting started for eclipse users new to git and/or _maven_ =
 
 Sorry for currently borrowing images everywhere for these quick-and-dirty steps. Please update while you stumble along. Maven related steps are in bold-italics.
 
@@ -21,9 +21,9 @@ Now you should have a local folder `dibl` containing the folders `.git` and `src
   * The [http://wiki.eclipse.org/EGit/User_Guide#Committing_with_the_Staging_View staging view] is your friend to commit changes to your local clone and push the commits to your sever side clone
 
 Now you should be ready to launch the main class and JUnit tests from eclipse. To create the zip file in the target folder:
-  * right click the project
+  * _*right click the project
   * run as
   * [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-menu.png maven build...]
-  * fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install". 
+  * fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install".*_ 
 
 [https://code.google.com/p/dibl/feeds Stay posted] on changes in the project, fetch/pull/merge these changes from "blessed/master" before issuing a request to pull your changes back into the project.
