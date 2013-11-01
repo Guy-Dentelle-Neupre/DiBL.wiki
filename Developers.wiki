@@ -42,6 +42,6 @@ Now you should be ready to launch the main class and JUnit tests from eclipse. T
 == Desired results ==
 
 The screenshot below shows the desired result. 
-`.classpath`, `.project` and `.setting` are created by the maven import, `.git` is your local repository.
+`.classpath`, `.project`, `.settings` and `target` are created by the maven import, `.git` is your local repository.
 
 http://wiki.dibl.googlecode.com/git/git-repo-view.png
