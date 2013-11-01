@@ -24,11 +24,12 @@ The scenarios assume an eGit and maven plugin.
 
 == Maven ==
 
-The git scenario describes how to obtain a local folder `dibl` containing the folders `.git` and `src` and the files `.gitignore` and `pom.xml`
+The git scenario describes how to obtain a local folder `dibl` containing the folders `.git` and `src` and the files `.gitignore` and `pom.xml`. The dibl project sould not be in the project explorer. If it got there as a side effect of cloning, you might have to remove it and import it properly:
 
-  * go to the [http://phoenix.eclipse.org/screenshots/images/full/JavaPerspective-WinXP.png java perspective]
-  * import the local folder as an [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project]
-
+  * from the file menu
+  * maven
+  * [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project]
+  * browse to the local dibl folder 
 
 Now you should be ready to launch the main class and JUnit tests from eclipse. To create the zip file in the target folder:
   * right click the project
