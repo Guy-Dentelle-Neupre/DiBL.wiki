@@ -4,29 +4,31 @@
 
 Below just one scenario to get, build and run the code. You can use other clients for `git` or `maven` or another IDE. Use whatever you feel comfortable with but you might have to add some IDE specific files to the file `.gitignore`.
 
+= Requirements =
+
+A Git and Maven client, standalone and/or integrated in an IDE.
+
+DiBL uses the [http://git-scm.com/book/ch5-1.html#Integration-Manager-Workflow integration manager workflow], you can create your public clone [https://code.google.com/p/dibl/source/clones here] or [https://code.google.com/p/dibl/source/checkout somewhere else].
+
 = Eclipse =
 
-Sorry for currently borrowing images everywhere for these quick-and-dirty steps. Please update while you stumble along. 
-
-The scenarios assume an eGit and maven plugin.
+Scenarios to get started for Eclipse users new to git and/or maven.
 
 == Git ==
 
-  * Logon to the project website and create a server side [https://code.google.com/p/dibl/source/checkout clone] follow "learn more" and subsequently FAQ.
-  * go to the repository perspective
-  * [http://wiki.eclipse.org/EGit/User_Guide#Cloning_a_Repository_2 clone] your remote repository to your local system. _*Do not clone via [http://wiki.eclipse.org/EGit/User_Guide#Cloning_Remote_Repositories import]*_, you need a maven import! 
-  * your server side clone should be avalaible as [http://wiki.eclipse.org/images/2/23/Git_screen.png origin]
-  * add the primary project as [http://git-scm.com/book/ch5-1.html blessed] remote (code.google.com/p/dibl/)
-  * The [http://wiki.eclipse.org/EGit/User_Guide#Committing_with_the_Staging_View staging view] is your friend to commit changes to your local clone and push the commits to your sever side clone
-
+  * right click in the "git repositories" view and [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Repository_using_Copy_and_Paste paste] the URL of your public clone
+  * it will show up as the "origin" repository
+  * [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration add] the primary project with remote name "blessed" and URL https://code.google.com/p/dibl/
+  * you might want to add a password to the repositories
+  * The [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration staging view] is your friend to commit changes to your local clone and push the commits to your sever side clone.
 
 [https://code.google.com/p/dibl/feeds Stay posted] on changes in the project, fetch/pull/merge these changes from "blessed/master" before issuing a request to pull your changes back into the project.
 
 == Maven ==
 
-The git scenario describes how to obtain a local folder `dibl` containing the folders `.git` and `src` and the files `.gitignore` and `pom.xml`. The dibl project sould not be in the project explorer. If it got there as a side effect of cloning, you might have to remove it and import it properly:
+The git scenario describes how to obtain a local folder `dibl` containing the folders `.git` and `src` and the files `.gitignore` and `pom.xml`. The dibl project should not yet be in the project explorer. If it got there as a side effect of another cloning scenario, you might have to remove from the project explorer it and import it properly:
 
-  * from the file menu
+  * file menu
   * maven
   * [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project]
   * browse to the local dibl folder 
@@ -36,3 +38,10 @@ Now you should be ready to launch the main class and JUnit tests from eclipse. T
   * run as
   * [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-menu.png maven build...]
   * fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install".
+
+== Desired results ==
+
+The screenshot below shows the desired result. 
+`.classpath`, `.project` and `.setting` are created by the maven import, `.git` is your local repository.
+
+http://wiki.dibl.googlecode.com/git/git-repo-view.png
