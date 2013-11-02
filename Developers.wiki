@@ -2,8 +2,6 @@
 #labels Phase-Implementation,Featured
 <wiki:toc/>
 
-Below just one scenario to get, build and run the code. You can use other clients for `git` or `maven` or another IDE. Use whatever you feel comfortable with but you might have to add some IDE specific files to the file `.gitignore`.
-
 = Requirements =
 
 A Git and Maven client, standalone and/or integrated in an IDE.
@@ -12,7 +10,7 @@ DiBL uses the [http://git-scm.com/book/ch5-1.html#Integration-Manager-Workflow i
 
 = Eclipse =
 
-Scenarios to get started for Eclipse users new to git and/or maven.
+Eclipse is just one of the IDE's you can use. The following scenarios are intended for Eclipse users new to git and/or maven.
 
 == Git ==
 
@@ -20,7 +18,7 @@ Scenarios to get started for Eclipse users new to git and/or maven.
   * it will show up as the "origin" repository
   * [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration add] the primary project with remote name "blessed" and URL https://code.google.com/p/dibl/
   * you might want to add a password to the repositories
-  * The [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration staging view] is your friend to commit changes to your local clone and push the commits to your sever side clone.
+  * The [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration staging view] is your friend to manage your commits.
 
 [https://code.google.com/p/dibl/feeds Stay posted] on changes in the project, fetch/pull/merge these changes from "blessed/master" before issuing a request to pull your changes back into the project.
 
