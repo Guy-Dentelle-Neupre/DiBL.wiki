@@ -1,50 +1,45 @@
-#summary Conventions and Annotations.
+#summary hints and guidelines for developers
 #labels Phase-Implementation,Featured
-#sidebar TableOfContents
-= Conventions and annotations =
+<wiki:toc/>
 
-DiBL relies on conventions and annotations in a diagram to replace stitches.
+= Requirements =
 
-First of all a stitch can only be replaced with one that has endpoints at the same position. 
-So a cloth stitch (ctc) oriented as an X can't be replaced with a cloth stitch oriented as a K or with a tctc that is larger.
+A Git and Maven client, standalone and/or integrated in an IDE.
 
-== Annotations ==
+DiBL uses the [http://git-scm.com/book/ch5-1.html#Integration-Manager-Workflow integration manager workflow], you can create your public clone [https://code.google.com/p/dibl/source/clones here] or [https://code.google.com/p/dibl/source/checkout somewhere else].
 
-Annotations define which stitches can be replaced with which. 
-Currently annotations are implemented as XML-attributes `inkscape:label`. 
-These labels appear in the tree view of the XML editor. 
-When selecting an element from the tree, 
-the corresponding element is selected on the canvas and the other way around. 
+= Eclipse =
 
-Stitches to be replaced are direct members of a group annotated with "base tile". 
-Possible replacements are direct members of a group annotated with "pile". 
-The stitches in turn are also annotated. 
+Eclipse is just one of the IDE's you can use. The following scenarios are intended for Eclipse users new to git and/or maven.
 
-=== Stitch Annotations ===
+== Git ==
 
-Stitches in the base tile are clones in inkscape terminology or use-elements in SVG terminology. 
-Annotations of these  clones correspond to a cell in the matrix of the text file of a pair traversal pattern. 
-Hence a capital letter for the columns (like the common practice for spreadsheets) and a digit for the row. 
-Though other templates are not related to matrices, 
-the application needs the same notation of one capital followed by one digit.
+  * right click in the "git repositories" view and [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Repository_using_Copy_and_Paste paste] the URL of your public clone
+  * it will show up as the "origin" repository
+  * [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration add] the primary project with remote name "blessed" and URL https://code.google.com/p/dibl/
+  * you might want to add a password to the repositories
+  * The [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration staging view] is your friend to manage your commits.
 
-Stitches in the pile have annotations with two parts. 
-The first part is an identifier for the type of stitch, 
-such as tc, tcptc, ctc and tctc. 
-Note that not all of these stitches are available in all templates. 
-The second part matches the orientation, 
-they match the [http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples] in the matrix of a text file.
+[https://code.google.com/p/dibl/feeds Stay posted] on changes in the project, fetch/pull/merge these changes from "blessed/master" before issuing a request to pull your changes back into the project.
 
+== Maven ==
 
-== Replacing ==
+The git scenario describes how to obtain a local folder `dibl` containing the folders `.git` and `src` and the files `.gitignore` and `pom.xml`. The dibl project should not yet be in the project explorer. If it got there as a side effect of another cloning scenario, you might have to remove from the project explorer it and import it properly:
 
-Stitches are replaced by changing the "`xlink:href`" values of the clones in the "`base tile`"  
-with ids of other annotated stitches in the "`pile`". 
-DiBL uses two matrices to construct a diagram from a pair traversal pattern: 
-one with tuples from the text version of a pair traversal pattern, 
-the other with stitch identifiers.
+  * file menu
+  * maven
+  * [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project]
+  * browse to the local dibl folder 
 
-== Screenshot ==
+Now you should be ready to launch the main class and JUnit tests from eclipse. To create the zip file in the target folder:
+  * right click the project
+  * run as
+  * [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-menu.png maven build...]
+  * fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install".
 
-In the following screenshot the blue elipses highlight the annotation conventions. The red elipses illustrate the replacement mechanism.
-http://wiki.dibl.googlecode.com/git/Annotations.png
+== Desired results ==
+
+The screenshot below shows the desired result. 
+`.classpath`, `.project`, `.settings` and `target` are created by the maven import, `.git` is your local repository.
+
+http://wiki.dibl.googlecode.com/git/git-repo-view.png
