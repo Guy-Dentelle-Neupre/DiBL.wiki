@@ -37,12 +37,11 @@ they match the [http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tup
 
 == Replacing ==
 
-Stitches are replaced by changing the `xlink:href` values of the annotated clones  
-with ids of other annotated stitches in the pile. 
+Stitches are replaced by changing the "`xlink:href`" values of the clones in the "`base tile`"  
+with ids of other annotated stitches in the "`pile`". 
 DiBL uses two matrices to construct a diagram from a pair traversal pattern: 
-one with tuples from the text file, the other with stitch identifiers from the command line.
-When the input is an SVG file, the tuples are deduced via the base tile: 
-the second part of the annotation of a cloned stitch.
+one with tuples from the text version of a pair traversal pattern, 
+the other with stitch identifiers.
 
 == Screenshot ==
 
