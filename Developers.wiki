@@ -7,12 +7,14 @@
 The API is demonstrated with 
 [https://code.google.com/p/dibl/source/browse/src/test/java/dibl/p2t/TemplateDocTest.java tests],
 these methods are not yet packaged in a download. The idea is:
-  * load an SVG template
-  * apply matrices to replace [http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples] or stitches
-  * write an SVG
+{{{
+new TemplateDoc(inputStream).replaceBoth(stitches, tuples).write(outputStream);
+}}}
+But you can also replace just the stitches or 
+[http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples].
 A node in a diagram is only 
 [https://code.google.com/p/dibl/wiki/Annotations?ts=1383847690&updated=Annotations#Replacing replaced] 
-if the stitch/tuple combination exists as a 
+if the resulting stitch/tuple combination exists as a 
 [https://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#955 label]
 in the 
 [https://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#947 pile] 
