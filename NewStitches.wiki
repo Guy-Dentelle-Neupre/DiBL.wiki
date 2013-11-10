@@ -9,7 +9,9 @@ Designing them on the pile will be too confusing, so design one by one somewhere
 
 <wiki:toc max_depth="2" />
 
-= Anatomy of stitches =
+`*`: detailed instructions are written for `InkScape` users, other SVG editors might have similar functionality.
+
+= Anatomy of stitches`*` =
 Each cross and twist consists of three objects: two lines and a circle between them. The circle creates a gap in the line that lies in the background. These three objects are grouped. The groups give logical folding opportunities in the XML tree view, it might become a technical requirement in the future.
 
 To adjust the lines you can use the 
@@ -55,12 +57,13 @@ This gives a better pleasing result.
 
 All templates for pair traversal patterns share the same pile of stitches. 
 These stitches are designed in a separate SVG file, shown below. 
+
 Note that the stitches are annotated with shortened tuples.
 Add the missing nodes in the piles of templates with long tuples.
 For example: (0,1,1,0,-1,-1) becomes (0,1*,0*,1,0,-1*,0*,-1)
 
 http://wiki.dibl.googlecode.com/git/NewStitches.svg
-= Add stitches to a pile =
+= Add stitches to a pile`*` =
   * copy the new stitches without their background (don't clone)
   * right-click on the pile and enter the group
   * paste the new stitches
