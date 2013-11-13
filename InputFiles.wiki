@@ -14,9 +14,17 @@ Each matrix element represents a node in a pair traversal diagram.
 
 == Nodes / Tuples ==
 
-The code calls the matrix elements tuples. Each element in a tuple corresponds with a neighboring node. A positive number means something  incoming, a negative number something outgoing, a zero means no connection. A one is just a pair, two a plait; see [http://laceioli.ning.com/forum/topics/designing-new-bobbin-lace-stitches?groupUrl=contemporary-bobbin-lace&page=4#comments this discussion]. The tuple for the red dot in the image is (1,0,0,1,0,0,-1,-1) 
+The code calls the matrix elements tuples. 
+Each element in a tuple corresponds with a neighboring node. 
+A positive number means something  incoming, a negative number something outgoing, a zero means no connection. 
+A one is just a pair, two a plait; see 
+[http://laceioli.ning.com/forum/topics/designing-new-bobbin-lace-stitches?groupUrl=contemporary-bobbin-lace&page=4#comments this discussion]. 
+The tuple for the red dot in the image is (1,0,0,1,0,0,-1,-1) 
 
-The templates for the basic pair traversals use shorter tuples: a3 and a7 are omitted. With only six adjacent nodes, a2-a4 not negative and a6-a8 not positive and omitting plaits, we can identify 20 possible tuples for the basic diagrams. With a tuple of 8 positions and plaits there are [NoInterleaved 163] possibilities.
+The templates for the basic pair traversals used to have shorter tuples: a3 and a7 were omitted. 
+With only six adjacent nodes, a2-a4 not negative and a6-a8 not positive and omitting plaits, 
+we can identify 20 possible tuples for the basic diagrams. 
+With a tuple of 8 positions and plaits there are [NoInterleaved 163] possibilities.
 
 == Matrix and Tiles ==
 
