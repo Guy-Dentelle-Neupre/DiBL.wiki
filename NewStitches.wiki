@@ -30,8 +30,8 @@ add or change the attribute `inkscape:label`, the annotation will appear in the 
 
   * custom: [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg Flanders]
   * Pair traversal patterns
-    * diamond style tiles with short [https://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]. Available [https://code.google.com/p/dibl/source/browse/#git%2Fsrc%2Fmain%2Fassembly%2Fcfg here], download the raw files. 
-    * brick style tiles with long tuples ([https://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg 3x3] and [https://code.google.com/p/dibl/source/browse/src/test/resources/4x4.svg 4x4])
+    * diamond style tiles with short [https://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]. Delivered with the download and available [https://code.google.com/p/dibl/source/browse/#git%2Fsrc%2Fmain%2Fassembly%2Fcfg here], download the raw files. 
+    * brick style tiles with long tuples ([https://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg 3x3] and [https://code.google.com/p/dibl/source/browse/src/test/resources/4x4.svg 4x4], flipping and rotating not yet supported)
 
 == Custom diagrams ==
 
@@ -60,10 +60,10 @@ In this case the backgrounds provide snapping points for the start points and en
 
 All templates for pair traversal patterns share the same pile of stitches. 
 These stitches are designed in a separate SVG file, shown below. 
+For thread diagrams currently less stitches are available than for color coded diagrams.
 
-Note that the stitches are annotated with long tuples.
-Add the missing nodes in the piles of templates with long tuples.
-For example: (0,1*,0*,1,0,-1*,0*,-1) used to be (0,1,1,0,-1,-1)
+Note that the stitches are annotated with long tuples,
+for example: (0,1*,0*,1,0,-1*,0*,-1) used to be (0,1,1,0,-1,-1)
 
 http://wiki.dibl.googlecode.com/git/NewStitches.svg
 = Add stitches to a pile`*` =
