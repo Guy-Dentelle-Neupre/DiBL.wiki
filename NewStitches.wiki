@@ -45,16 +45,17 @@ The shapes also reveal the dots that create the gaps in the threads that go behi
 
 == Pair traversal patterns ==
 
-The screenshot on the right zooms in on a single stitch.
-The backgrounds reveal the dots that create the gaps in the threads that go behind other threads.
+The screenshot on the right zooms in on a single stitch:
+A color coded version and a thread version.
 
+The background for the thread version reveals the dots that create the gaps in the threads that go behind other threads.
 The grid provides snapping points for the end points of the threads: 
-outside the background for incoming threads, 
+outside the background for the (usually twisted) incoming threads, 
 inside the background for outgoing threads.
-This gives a better pleasing result.
+This gives a better pleasing result than keeping the stitch boundaries at the tile boundaries.
 
+The background for a color coded stitch provides snapping points for the start points and end point of the pairs.
 The labels of stitches for color coded diagrams are prefixed with a "-".
-In this case the backgrounds provide snapping points for the start points and end point.
 
 = Stitches for pair traversal templates =
 
@@ -63,7 +64,7 @@ These stitches are designed in a separate SVG file, shown below.
 For thread diagrams currently less stitches are available than for color coded diagrams.
 
 Note that the stitches are annotated with long tuples,
-for example: (0,1*,0*,1,0,-1*,0*,-1) used to be (0,1,1,0,-1,-1)
+for example: (1,1,*0,*0,-1,-1,*0,*0) used to be (1,1,0,-1,-1,0)
 
 http://wiki.dibl.googlecode.com/git/NewStitches.svg
 = Add stitches to a pile`*` =
