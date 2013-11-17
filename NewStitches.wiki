@@ -3,9 +3,14 @@
 
 <h1>Add new stitches to a template.</h1>
 
-The application clones annotated stitches from the "pile" into the "base tile" as explained [Annotations here].
-So you have to add annotated stitches to the pile. 
-Designing them on the pile will be too confusing, so design one by one somewhere else.
+A [http://mathartfun.com/shopsite_sc/store/html/FractalKnots/KnoTiles.html KnoTiles] 
+like approach is used to generate lace diagrams from templates. 
+Each tile depicts one stitch. 
+Each template has a "pile" of tiles. 
+The application uses the text files of pair traversal patterns
+to put the proper tiles from the pile together.
+
+To proof the concept, the tiles are created manually for a limited set of stitches. 
 
 <wiki:toc max_depth="2" />
 
@@ -78,3 +83,27 @@ http://wiki.dibl.googlecode.com/git/NewStitches.svg
   * make sure snap to cusp nodes is switched on
   * move the stitches exactly in place
   * Save the new template and run the generator with just the new stitch. Some old stitches remain unchanged? You might have made a typo in the annotations. None of the the stitches changed? Maybe you put the new stitches in a subgroup of the "pile", ungroup the subgroup.
+
+<a href="http://wiki.dibl.googlecode.com/git/automated.svg"><img align="right" src="http://wiki.dibl.googlecode.com/git/automated.png"/></a>
+= Interleaved pair traversal patterns =
+
+For the interleaved patterns, the "limbs" of stitches can choose from 
+eight positions in stead of six. That increases the number of required tiles exponentialy.
+So the manual approach for the proof of concept asks for automated generation of the tiles in the pile.
+
+== Color coded diagrams ==
+
+Generating tiles for tc, tct and tctc are quite simple:
+draw two lines starting at grid nodes a1-a5 and ending at nodes a5-a1,
+the black star provides snapping points for the control points of the bezier curves. (fig A)
+
+For torchon grounds like tcptc it becomes more complicated, the lines should go arround the pin.
+On way would be to just move the existing control point slightly beyond the pin (fig B).
+The tiles may look nice but it causes sharp bends at the edges of the tiles.
+It looks better to add a node in the middle of the line and move it beyond the pin.
+When adding the node, the original control points will move towards the ends of the curve. 
+Move them back to the original position (fig C).
+
+== Thread diagrams ==
+
+To be figured out.
