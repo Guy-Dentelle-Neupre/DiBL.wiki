@@ -20,6 +20,10 @@ To adjust the lines you can use the
 To move a dot to a new intersection select it with "edit path by nodes (F2)" but move it with "Select and transform objects (F1)". 
 "Snap to cusp nodes" is useful to to make ends meet,
 otherwise snapping is contra-productive: hold down the shift key while dragging to temporarily disable snapping.
+
+Stitches are annotated with the type of stitch, for example tcptc for "twist cross pin twist cross" 
+and with a tuple [https://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuple],
+for example (1,1,0,0,-1,-1,0,0). together that makes "tcptc (1,1,0,0,-1,-1,0,0)"
 You can set the annotation with the XML-editor: 
 add or change the attribute `inkscape:label`, the annotation will appear in the tree.
 
