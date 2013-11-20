@@ -10,17 +10,16 @@ these methods are not yet packaged in a download. The idea is:
 {{{
 new TemplateDoc(inputStream).replaceBoth(stitches, tuples).write(outputStream);
 }}}
-But you can also replace just the stitches, replacing just the 
+But you can also replace just the stitches, replacing just  
 [http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]
-does not work correctly if there are emty nodes in the new pair traversal.
+is not implemented.
 A node in a diagram is only 
 [https://code.google.com/p/dibl/wiki/Annotations?ts=1383847690&updated=Annotations#Replacing replaced] 
 if the resulting stitch/tuple combination exists as a 
 [https://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#955 label]
 in the 
 [https://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#947 pile] 
-of stitches.
-Note that proper code should close the streams. 
+of stitches. This pile is more or less an equivalent of a stack of transparent cards of [http://mathartfun.com/shopsite_sc/store/html/FractalKnots/KnoTiles.html KnoTiles].
 
 = Requirements =
 
@@ -63,3 +62,7 @@ The screenshot below shows the desired result.
 `.classpath`, `.project`, `.settings` and `target` are created by the maven import, `.git` is your local repository.
 
 http://wiki.dibl.googlecode.com/git/git-repo-view.png
+
+= JUnit tests =
+
+Many test are not much more than smoke tests if just executed. Visually examine the diagrams produced in the target folders. If they are different from the template, still look like a diagram and don't have internal loose ends, they are usually OK.
