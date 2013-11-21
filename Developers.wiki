@@ -2,34 +2,20 @@
 #labels Phase-Implementation,Featured
 <wiki:toc/>
 
-= API =
-
-The API is demonstrated with 
-[https://code.google.com/p/dibl/source/browse/src/test/java/dibl/ApiTest.java tests],
-these methods are not yet packaged in a download. The idea is:
-{{{
-new TemplateDoc(inputStream).replaceBoth(stitches, tuples).write(outputStream);
-}}}
-But you can also replace just the stitches, replacing just  
-[http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]
-is not implemented.
-A node in a diagram is only 
-[https://code.google.com/p/dibl/wiki/Annotations?ts=1383847690&updated=Annotations#Replacing replaced] 
-if the resulting stitch/tuple combination exists as a 
-[https://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#955 label]
-in the 
-[https://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#947 pile] 
-of stitches. This pile is more or less an equivalent of a stack of transparent cards of [http://mathartfun.com/shopsite_sc/store/html/FractalKnots/KnoTiles.html KnoTiles].
-
 = Requirements =
 
-A Git and Maven client, standalone and/or integrated in an IDE.
+A development environment requires Java-6^+^, a Git client and a Maven client, standalone and/or integrated in an IDE.
 
 DiBL uses the [http://git-scm.com/book/ch5-1.html#Integration-Manager-Workflow integration manager workflow], you can create your public clone [https://code.google.com/p/dibl/source/clones here] or [https://code.google.com/p/dibl/source/checkout somewhere else].
 
 = Eclipse =
 
-Eclipse is just one of the IDE's you can use. The following scenarios are intended for Eclipse users new to git and/or maven.
+Eclipse is just one of the IDE's you can use. 
+
+Recommended plugin:
+  * [http://www.objectaid.com/ ObjectAid] to keep the [https://jo3pol-dibl.googlecode.com/git/doc/classes.png class diagram] up to date and use it for navigation.
+
+The following scenarios are intended for Eclipse users new to Git and/or Maven.
 
 == Git ==
 
@@ -62,6 +48,27 @@ The screenshot below shows the desired result.
 `.classpath`, `.project`, `.settings` and `target` are created by the maven import, `.git` is your local repository.
 
 http://wiki.dibl.googlecode.com/git/git-repo-view.png
+
+
+= API =
+
+The API is demonstrated with 
+[https://code.google.com/p/dibl/source/browse/src/test/java/dibl/ApiTest.java tests],
+these methods are not yet packaged in a download. The idea is:
+{{{
+new TemplateDoc(inputStream).replaceBoth(stitches, tuples).write(outputStream);
+}}}
+But you can also replace just the stitches, replacing just  
+[http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]
+is not implemented.
+A node in a diagram is only 
+[https://code.google.com/p/dibl/wiki/Annotations?ts=1383847690&updated=Annotations#Replacing replaced] 
+if the resulting stitch/tuple combination exists as a 
+[https://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#955 label]
+in the 
+[https://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#947 pile] 
+of stitches. This pile is more or less an equivalent of a stack of transparent cards of [http://mathartfun.com/shopsite_sc/store/html/FractalKnots/KnoTiles.html KnoTiles].
+
 
 = JUnit tests =
 
