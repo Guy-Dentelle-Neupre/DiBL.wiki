@@ -1,9 +1,19 @@
 #summary Get Started: download and execute.
 #sidebar TableOfContents
 
-= Get Started: download and execute =
+= Get Started =
 
-Maybe another volunteer could add a nice graphical user interface, for now you have to follow the next steps:
+Maybe another volunteer could add a nice user interface.
+For example a web page that lets you browse through pair traversal patterns (like 
+[http://web.uvic.ca/~vmi/papers/diagonalpatterns.html here]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png)
+and lets you choose stitches (like [http://falkink.home.xs4all.nl/lace/grond-EN.html here]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png). 
+Send selected pattern and stitches to some service that calls the 
+[https://code.google.com/p/dibl/wiki/Developers#API java API] 
+which returns a thread diagram.
+
+== download and execute ==
+
+For now you have to follow the next steps:
   * Unzip the latest [http://download.dibl.googlecode.com/git/ download] compatible with your system.
 
   * Open a command line window and go to the unzipped folder. For example:<br> `cd "my documents\dibl-0.0.1"`
@@ -23,6 +33,7 @@ Command examples (mac/unix users should replace '\' with '/'):
  flanders.svg with 3 stitches generates 3^6 = 729 files.
 
 Another wiki-page has hints to [EditDiagrams edit generated diagrams].
+
 == Release notes ==
 
 0.0.6 sep 27 2013
