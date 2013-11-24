@@ -6,7 +6,7 @@
 
 A development environment requires Java-6^+^, a Git client and a Maven client, standalone and/or integrated in an IDE.
 
-DiBL uses the [http://git-scm.com/book/ch5-1.html#Integration-Manager-Workflow integration manager workflow], you can create your public clone [https://code.google.com/p/dibl/source/clones here] or [https://code.google.com/p/dibl/source/checkout somewhere else].
+DiBL uses the [http://git-scm.com/book/ch5-1.html#Integration-Manager-Workflow integration manager workflow] for version control, you can create your public clone [https://code.google.com/p/dibl/source/clones here] or [https://code.google.com/p/dibl/source/checkout somewhere else].
 
 = Eclipse =
 
@@ -54,7 +54,7 @@ http://wiki.dibl.googlecode.com/git/git-repo-view.png
 
 The API is demonstrated with 
 [https://code.google.com/p/dibl/source/browse/src/test/java/dibl/ApiTest.java tests],
-these methods are not yet packaged in a download. The idea is:
+these methods are not yet packaged in a download. The idea in short is:
 {{{
 new TemplateDoc(inputStream).replaceBoth(stitches, tuples).write(outputStream);
 }}}
