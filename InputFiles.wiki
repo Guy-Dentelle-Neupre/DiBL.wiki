@@ -1,7 +1,8 @@
 #summary The content of the input files.
 #sidebar TableOfContents
+<wiki:toc/>
 
-= Text version of pair traversal diagrams =
+<h1> Text version of pair traversal diagrams </h1>
 
 This article discusses some rather technical properties of pair traversal diagrams diagrams as well as thread diagrams.
 
@@ -36,7 +37,7 @@ The 2012 versions of pair traversals were diamond tiles.
 The [http://web.uvic.ca/~vmi/papers/diagonalpatterns.html oct 2013]
 version use brick tiles.
 
-== Matrix for diamond Tiles ==
+== Matrix for a diamond tiles mapped on a checkerboard ==
 
 The red rectangle below corresponds with the base tile of a [http://dibl.googlecode.com/git/src/main/assembly/cfg/3x3.svg thread diagram]. 
 The green diamond corresponds with the tile of a pair traversal pattern alias the matrix of a text file, the green square is a distorted version making the matrix clearer.
@@ -53,9 +54,10 @@ template is introduced as a custom diagram.
 There is also a Flanders alias Torchon rose ground between the [NoInterleaved interleaved] patterns: 
 figure 8 of Veronika Irvine's [http://web.uvic.ca/~vmi/papers/veronika_bridges2012.pdf paper]. 
 
-The green grid shows the checkerboard tiles as shown in the paper. 
-The red rectangle a possible diamond tile.
-The tile in the template has the size of four black squares containing two repeats of the red diamond.
+The green grid shows the checkerboard tiles as shown in the paper.
+The tile in the template has the same size. 
+The red rectangle is a possible diamond tile, 
+it is repeated twice in the tile of the template.
 The stitches in the red diamond are numbered in working order from A1 to B3, 
 mimicking but not really matching the cells of a matrix.
 
