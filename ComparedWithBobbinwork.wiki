@@ -5,7 +5,7 @@
 || 		 || 	DiBL	 || 	[http://bobbinwork.googlecode.com BobbinWork]	 ||
 || 	Draw new diagrams	 || 	Drag and drop^1^ with widely available<br> and supported applications	 || 	Manually code XML with requiring calculations of coordinates and angles	 ||
 || 	Permutations of a pattern	 || 	All at once	 || 	One by one	 ||
-|| 	Stitches available for permutations	 || 	[NewStitches Max 3 yet]	 || 	Many (such as ctctc, turning stitch, or twist just left or right etc.)	 ||
+|| 	Stitches available for permutations	 || 	[NewStitches 2 to 6] depending on type of template 	 || 	Many (such as ctctc, turning stitch, or twist just left or right etc.)	 ||
 || 	Delete stitches	 || 	Threads must be reconnected manually	 || 	Threads reconnect automatically	 ||
 || 	Choose colors for threads	 || 	-	 || 	+	 ||
 || 	Pair traversal patterns	 || 	+	 || 	-	 ||
