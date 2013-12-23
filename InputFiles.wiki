@@ -39,7 +39,7 @@ version use brick tiles.
 
 == Matrix for a diamond tiles mapped on a checkerboard ==
 
-The red rectangle below corresponds with the base tile of a [http://dibl.googlecode.com/git/src/main/assembly/cfg/3x3.svg thread diagram]. 
+The red rectangle below corresponds with the base tile of a [http://dibl.googlecode.com/git/src/main/assembly/input/PairTraversal/diamond/3x3.svg thread diagram]. 
 The green diamond corresponds with the tile of a pair traversal pattern alias the matrix of a text file, the green square is a distorted version making the matrix clearer.
 The grey diamonds show other tiles that could be selected from a repeating pattern. 
 The blue arrows show the working orders a lace maker can choose. 
