@@ -15,6 +15,6 @@
 || 	Views	 || 	Thread, pair, tree^2^	 || 	Thread, pair, tree ([http://bobbinwork.googlecode.com/svn/wiki/diagrams/snake-cloth-footside.jpg example])	 ||
 || 	Multilingual labels<br>in the tree view	 || 	-	 || 	+	 ||
 
-1: A diagram needs some [UnderTheHood conventions and annotations] to allow DiBL to create variants by replacing Stitches. The [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg Flanders] template is an example of such a diagram.
+1: A diagram needs some [UnderTheHood conventions and annotations] to allow DiBL to create variants by replacing Stitches. The [http://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg Flanders] template is an example of such a diagram.
 
 2: You either have a thread diagram with a tree or a pair diagram with a tree, not the three in one. The tree view needs annotations to show instructions for lace makers. Diagrams generated from pair traversal won't have these annotations, the stitches usually won't be in any working order anyway. Currently the annotations for pair traversals conflict with the requirements to generate variations. When ungrouping and unlinking clones, the annotations are not adjusted automatically, or not properly adjusted.
