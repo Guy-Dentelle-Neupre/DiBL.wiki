@@ -7,35 +7,26 @@ Maybe another volunteer could add a nice user interface.
 For example a web page that lets you browse through pair traversal patterns (like 
 [http://web.uvic.ca/~vmi/papers/diagonalpatterns.html here]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png)
 and lets you choose stitches (like [http://falkink.home.xs4all.nl/lace/grond-EN.html here]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png). 
-Send selected pattern and stitches to some service that calls the 
-[https://code.google.com/p/dibl/wiki/Developers#API java API] 
-which returns a thread diagram.
 
-== download and execute ==
+== Download and execute ==
 
 For now you have to follow the next steps:
   * Unzip the latest [http://download.dibl.googlecode.com/git/ download] compatible with your system.
 
-  * Open a command line window and go to the unzipped folder. For example:<br> `cd "my documents\dibl-0.0.1"`
+  * Go to the unzipped folder. For example: "`my documents\dibl-0.1.0-bin\dibl-0.1.0`"
 
-  * Execute a command with the following structure:<br> `java -jar dibl-0.0.1.jar <TXT|SVG> <folder> <stitch>...`<br>
+  * Launch `example.bat` (Windows) or `example.sh` (Mac and Unix like systems). It should produce the file `output.svg`
 
-Command examples (mac/unix users should replace '\' with '/'):
+  * Other command line examples are given in [https://code.google.com/p/dibl/source/browse/src/main/assembly/README.txt README.txt], also try the help option.<br>Create your own `.bat` or `.sh` file with a plain text editor to suit your needs or use a command line window. The more complex initial example is intended for scripts like for example PHP web pages, though you might prefer a file name for the tuples.
 
-  * `java -jar dibl-0.0.1.jar input\3x3_1.txt folder1 tcptc tc tc`
- The command generates thread diagrams in `folder1`: Mirrored and rotated versions from a pair traversal diagram repeating the specified stitches. 
-
-  * `java -jar dibl-0.0.1.jar folder1\1.svg folder2 tc tcptc`<br>`java -jar dibl-0.0.1.jar input\flanders.svg folder2 tctc ctc tc`
- The thread diagrams generated in folder2 have the specified stitches applied to each possible position in the pattern.<br>
- Beware of large numbers:<br>
- a 3x3 SVG with 3 different stitches generates 3^(3x3) = 19683 files,<br>
- a 4x4 SVG with 2 different stitches generates 2^(4x4) = 65536 files,<br>
- flanders.svg with 3 stitches generates 3^6 = 729 files.
-
-Another wiki-page has hints to [EditDiagrams edit generated diagrams].
+Another wiki-page has hints to [EditDiagrams edit generated diagrams] that were saved in SVG format.
 
 == Release notes ==
-
+0.1.0 dec 23 2013
+  * new command line interface
+  * support for PNG/JPG/TIFF output
+  * new templates for pair traversal diagrams based on brick tiles (diamond types still available, flipping and rotating only supported for diamond types)
+  * brick tile based templates support color coded pair diagrams (tc, ctc, tctc, tcptc, ctcpctc, tctcptctc)
 0.0.6 sep 27 2013
   * A safeguard limits the number of generated files, so far hard coded at most 500
   * Flanders template is corrupt, please replace with [http://dibl.googlecode.com/git-history/f1fd9f500bd1bbdcf3a0749994a4519eac47086d/src/main/assembly/input/flanders.svg this one]
