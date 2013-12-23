@@ -38,9 +38,9 @@ add or change the attribute `inkscape:label`, the annotation will appear in the 
 = Types of patterns =
 
   * custom: [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg Flanders]
-  * Pair traversal patterns
-    * diamond style tiles with short [https://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]. Delivered with the download and available [https://code.google.com/p/dibl/source/browse/#git%2Fsrc%2Fmain%2Fassembly%2Fcfg here], download the raw files. 
-    * brick style tiles with long tuples ([http://jo3pol-dibl.googlecode.com/git/src/main/assembly/input/PairTraversal/brick/3x3.svg 3x3] and [http://jo3pol-dibl.googlecode.com/git/src/main/assembly/input/PairTraversal/brick/4x4.svg 4x4], flipping and rotating not yet supported)
+  * Pair traversal patterns (Delivered with the download and also available [https://code.google.com/r/jo3pol-dibl/source/browse#git%2Fsrc%2Fmain%2Fassembly%2Finput%2FPairTraversal here], download the raw files.)
+    * diamond style tiles with short [https://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]. 
+    * brick style tiles with long tuples (flipping and rotating not yet supported)
 
 == Custom diagrams ==
 
