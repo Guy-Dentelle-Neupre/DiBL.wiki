@@ -3,10 +3,9 @@
 
 = Get Started =
 
-Maybe another volunteer could add a nice user interface.
-For example a web page that lets you browse through pair traversal patterns (like 
-[http://web.uvic.ca/~vmi/papers/diagonalpatterns.html here]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png)
-and lets you choose stitches (like [http://falkink.home.xs4all.nl/lace/grond-EN.html here]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png). 
+Maybe another volunteer could bring the [http://dibl.googlecode.com/git/src/main/assembly/example.html pattern browser]
+to life. 
+Perhaps with [https://code.google.com/p/dibl/source/browse/src/main/assembly/example.html#18 PHP instructions]?
 
 == Download and execute ==
 
