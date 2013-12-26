@@ -99,10 +99,12 @@ the black star provides snapping points for the control points of the bezier cur
 
 For torchon grounds like tcptc it becomes more complicated, the lines should go arround the pin.
 On way would be to just move the existing control point slightly beyond the pin (fig B).
-The tiles may look nice but it causes sharp bends at the edges of the tiles.
+The individual tiles may look nice but it causes sharp bends at the edges of the tiles.
 It looks better to add a node in the middle of the line and move it beyond the pin.
 When adding the node, the original control points will move towards the ends of the curve. 
-Move them back to the original position (fig C).
+Move them back to the original position (fig C). 
+How to get the additional node is illustrated with figure D, it sits on a circle around the pin
+on a line through the pin perpendicular to the line through the endpoints
 
 == Thread diagrams ==
 

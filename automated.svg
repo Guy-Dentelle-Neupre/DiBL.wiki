@@ -13,7 +13,7 @@
    height="1052.3622047"
    id="svg2"
    version="1.1"
-   inkscape:version="0.48.4 r9939"
+   inkscape:version="0.48.2 r9819"
    sodipodi:docname="automated.svg">
   <defs
      id="defs4" />
@@ -24,23 +24,23 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="2.5508244"
-     inkscape:cx="450.50734"
-     inkscape:cy="569.57348"
+     inkscape:zoom="5.2526701"
+     inkscape:cx="433.72594"
+     inkscape:cy="449.76547"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="true"
      inkscape:snap-grids="true"
      inkscape:snap-to-guides="false"
      inkscape:snap-object-midpoints="false"
-     inkscape:object-nodes="false"
+     inkscape:object-nodes="true"
      inkscape:snap-global="false"
      inkscape:snap-center="true"
-     inkscape:window-width="1280"
-     inkscape:window-height="972"
-     inkscape:window-x="-8"
-     inkscape:window-y="-8"
-     inkscape:window-maximized="1">
+     inkscape:window-width="840"
+     inkscape:window-height="982"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0">
     <inkscape:grid
        type="xygrid"
        id="grid2985"
@@ -58,7 +58,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -449,5 +449,57 @@
          id="tspan12696"
          x="412.80774"
          y="539.19476">C</tspan></text>
+    <path
+       transform="matrix(0.25,0,0,0.25,353.75,490.52164)"
+       sodipodi:open="true"
+       sodipodi:end="6.2505032"
+       sodipodi:start="0"
+       d="m 390,447.36218 a 5,5 0 1 1 -0.003,-0.16338"
+       sodipodi:ry="5"
+       sodipodi:rx="5"
+       sodipodi:cy="447.36218"
+       sodipodi:cx="385"
+       id="path3822"
+       style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       sodipodi:type="arc" />
+    <path
+       sodipodi:nodetypes="csc"
+       inkscape:connector-curvature="0"
+       id="path3826"
+       d="m 438,602.36218 c 6.44724,-0.0785 10.90093,-6.83866 14.46256,-4.97064 3.56163,1.86802 4.53243,11.89217 9.53744,16.97064"
+       style="fill:none;stroke:#00ff00;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       d="m 462,614.36218 -24,-12"
+       id="path3866"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path3884"
+       d="m 452.48944,597.32425 -4.97888,9.95775"
+       style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       d="m 445.57541,605.60607 0.84703,-1.81177 1.81177,0.84703"
+       id="path3886"
+       inkscape:connector-curvature="0" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path3888"
+       d="m 454.42155,598.79684 -0.84703,1.81177 -1.81177,-0.84703"
+       style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+    <text
+       sodipodi:linespacing="0%"
+       id="text3890"
+       y="602.21033"
+       x="413.37888"
+       style="font-size:6px;font-style:normal;font-weight:normal;line-height:0%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       xml:space="preserve"><tspan
+         y="602.21033"
+         x="413.37888"
+         id="tspan3892"
+         sodipodi:role="line">D</tspan></text>
   </g>
 </svg>
