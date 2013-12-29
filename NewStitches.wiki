@@ -114,7 +114,7 @@ in an appropriate editor.
 The approach has some sloppy results, more 
 [https://dibl.googlecode.com/git/src/test/resources/tiles.svg examples here].
 
-http://wiki.dibl.googlecode.com/git/automated.png
+http://wiki.dibl.googlecode.com/git/automated-skecth.png
 
 == Thread diagrams ==
 
