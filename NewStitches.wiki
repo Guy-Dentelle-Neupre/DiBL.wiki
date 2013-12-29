@@ -103,8 +103,18 @@ The individual tiles may look nice but it causes sharp bends at the edges of the
 It looks better to add a node in the middle of the line and move it beyond the pin.
 When adding the node, the original control points will move towards the ends of the curve. 
 Move them back to the original position (fig C). 
-How to get the additional node is illustrated with figure D, it sits on a circle around the pin
-on a line through the pin perpendicular to the line through the endpoints
+The additional node sits on a circle around the pin
+on a line through the pin perpendicular to the line through the endpoints (fig D).
+
+The pragmatic approach of the 
+[https://code.google.com/p/dibl/source/browse/src/main/java/dibl/diagrams/ColorCodedTile.java ColorCodedTile] 
+class is sketched below, you can examine the control points with the 
+[http://wiki.dibl.googlecode.com/git/automated.svg svg variant] 
+in an appropriate editor. 
+The approach has some sloppy results, more 
+[https://dibl.googlecode.com/git/src/test/resources/tiles.svg examples here].
+
+http://wiki.dibl.googlecode.com/git/automated.png
 
 == Thread diagrams ==
 
