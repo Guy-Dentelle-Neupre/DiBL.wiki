@@ -106,12 +106,12 @@ Move them back to the original position (fig C).
 The additional node sits on a circle around the pin
 on a line through the pin perpendicular to the line through the endpoints (fig D).
 
-The pragmatic approach of the 
+The pragmatic approach to generate the stitches with the class  
 [https://code.google.com/p/dibl/source/browse/src/main/java/dibl/diagrams/ColorCodedTile.java ColorCodedTile] 
-class is sketched below, you can examine the control points with the 
+is sketched below, you can compare the control points with the specified coordinates with the 
 [http://wiki.dibl.googlecode.com/git/automated.svg svg variant] 
 in an appropriate editor. 
-The approach has some sloppy results, more 
+The algorithm has some sloppy results, with threads along the wrong side of the pin, going through the pin respectively too much crossings. All 
 [https://dibl.googlecode.com/git/src/test/resources/tiles.svg examples here].
 
 http://wiki.dibl.googlecode.com/git/automated-skecth.png
