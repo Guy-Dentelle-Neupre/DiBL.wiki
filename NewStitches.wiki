@@ -119,3 +119,9 @@ http://wiki.dibl.googlecode.com/git/automated-skecth.png
 == Thread diagrams ==
 
 To be figured out.
+
+
+The figure below is an attempt to derive a thread representation of a tctctc (common in Milanese or freehand lace) from a fat thread representation.
+Control points seem to lie on the edge or center of the line representing the pair.
+
+http://wiki.dibl.googlecode.com/git/threadFromPair.png
