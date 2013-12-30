@@ -108,7 +108,7 @@ The additional node sits on a circle around the pin
 on a line through the pin perpendicular to the line through the endpoints (fig D).
 
 The pragmatic approach to generate the stitches with the class  
-[https://code.google.com/p/dibl/source/browse/src/main/java/dibl/diagrams/ColorCodedTile.java ColorCodedTile] 
+[https://code.google.com/p/dibl/source/browse/src/main/java/dibl/tools/ColorCodedTile.java ColorCodedTile] 
 is sketched below, you can compare the control points with the specified coordinates with the 
 [http://wiki.dibl.googlecode.com/git/automated.svg svg variant] 
 in an appropriate editor. 
