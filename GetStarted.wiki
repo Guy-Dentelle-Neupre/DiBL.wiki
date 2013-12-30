@@ -21,11 +21,16 @@ For now you have to follow the next steps:
 Another wiki-page has hints to [EditDiagrams edit generated diagrams] that were saved in SVG format.
 
 == Release notes ==
+
+0.1.1 dec 30 2013
+  * added templates for color coded diagrams from interleaved/brick patterns with proper flips and rotations
+  * added flipping of the diagonal/brick patterns, though still buggy 
+  * a text element with XML attribute `inkscape:label="trace"` displays the applied [https://code.google.com/p/dibl/wiki/Annotations#Screenshot labels], this might help to debug experimental templates
 0.1.0 dec 23 2013
   * new command line interface
   * support for PNG/JPG/TIFF output
   * new templates for pair traversal diagrams based on brick tiles (diamond types still available, flipping and rotating only supported for diamond types)
-  * brick tile based templates support color coded pair diagrams (tc, ctc, tctc, tcptc, ctcpctc, tctcptctc)
+  * brick tile based templates support (buggy) color coded pair diagrams (tc, ctc, tctc, tcptc, ctcpctc, tctcptctc)
 0.0.6 sep 27 2013
   * A safeguard limits the number of generated files, so far hard coded at most 500
   * Flanders template is corrupt, please replace with [http://dibl.googlecode.com/git-history/f1fd9f500bd1bbdcf3a0749994a4519eac47086d/src/main/assembly/input/flanders.svg this one]
