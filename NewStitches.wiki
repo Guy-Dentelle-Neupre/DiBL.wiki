@@ -131,7 +131,7 @@ http://wiki.dibl.googlecode.com/git/threadFromPair.png
 == Ad generated stitches to a template ==
 
 First verify how the new versions look like.
-  * open an empty svg file with a plan text editor
+  * open an empty svg file with a plain text editor
   * paste the generated HTML code just before "`</g></svg>`" at the end of the document.
   * save, close, reopen with `InkScape`
   * select all objects
