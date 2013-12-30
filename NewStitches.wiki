@@ -40,7 +40,9 @@ add or change the attribute `inkscape:label`, the annotation will appear in the 
   * custom: [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg Flanders]
   * Pair traversal patterns (Delivered with the download and also available [https://code.google.com/r/jo3pol-dibl/source/browse#git%2Fsrc%2Fmain%2Fassembly%2Finput%2FPairTraversal here], download the raw files.)
     * diamond style tiles with short [https://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]. 
-    * brick style tiles with long tuples (flipping and rotating not yet supported)
+    * brick style tiles with long tuples 
+      * diagonal patterns (flipping, rotating and color coded tiles are buggy)
+      * interleaved patterns (currently only composed with color coded tiles)
 
 == Custom diagrams ==
 
@@ -68,8 +70,11 @@ The labels of stitches for color coded diagrams are prefixed with a "-".
 
 = Stitches for pair traversal templates =
 
-All templates for pair traversal patterns share the same pile of stitches. 
-These stitches are designed in a separate SVG file, shown below. 
+Templates for pair traversal patterns share piles of stitches.
+Stitches for interleaved patterns are generated as explained below.
+Currently only the color coded type, no thread versions yet. 
+
+Stitches for diagonal patterns are designed in a separate SVG file, shown below and copy-pasted into the templates. 
 For thread diagrams currently less stitches are available than for color coded diagrams.
 
 Note that the stitches are annotated with long tuples,
@@ -84,13 +89,13 @@ http://wiki.dibl.googlecode.com/git/NewStitches.svg
   * move the stitches exactly in place
   * Save the new template and run the generator with just the new stitch. Some old stitches remain unchanged? You might have made a typo in the annotations. None of the the stitches changed? Maybe you put the new stitches in a subgroup of the "pile", ungroup the subgroup.
 
-<a href="http://wiki.dibl.googlecode.com/git/automated.svg"><img align="right" src="http://wiki.dibl.googlecode.com/git/automated.png"/></a>
 = Interleaved pair traversal patterns =
 
 For the interleaved patterns, the "limbs" of stitches can choose from 
 eight positions in stead of six. That increases the number of required tiles exponentialy.
 So the manual approach for the proof of concept asks for automated generation of the tiles in the pile.
 
+<a href="http://wiki.dibl.googlecode.com/git/automated.svg"><img align="right" src="http://wiki.dibl.googlecode.com/git/automated.png"/></a>
 == Color coded diagrams ==
 
 Generating tiles for tc, tct and tctc are quite simple:
@@ -111,7 +116,7 @@ The pragmatic approach to generate the stitches with the class
 is sketched below, you can compare the control points with the specified coordinates with the 
 [http://wiki.dibl.googlecode.com/git/automated.svg svg variant] 
 in an appropriate editor. 
-The algorithm has some sloppy results, with threads along the wrong side of the pin, going through the pin respectively too much crossings. All 
+The algorithm has some sloppy results for tochon stitches: threads along the wrong side of the pin, threads going through the pin respectively too much crossings. All 
 [https://dibl.googlecode.com/git/src/test/resources/tiles.svg examples here].
 
 http://wiki.dibl.googlecode.com/git/automated-skecth.png
