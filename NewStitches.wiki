@@ -1,4 +1,4 @@
-#summary Add new stitches to a template.
+g#summary Add new stitches to a template.
 #sidebar TableOfContents
 
 <h1>Add new stitches to a template.</h1>
@@ -88,8 +88,8 @@ http://wiki.dibl.googlecode.com/git/NewStitches.svg
 = Stitches for interleaved pair traversal patterns =
 
 For the interleaved patterns, the "limbs" of stitches can choose from 
-eight positions in stead of six. That increases the number of required tiles exponentialy.
-Creating the stitches manualy prooved to be quite error prone. 
+eight positions in stead of six. That increases the number of required tiles exponentially.
+Creating the stitches manually proofed to be quite error prone. 
 So let us try to generate them.
 
 <a href="http://wiki.dibl.googlecode.com/git/automated.svg"><img align="right" src="http://wiki.dibl.googlecode.com/git/automated.png"/></a>
@@ -100,7 +100,7 @@ Generating tiles for tc, tct and tctc are quite simple:
 draw two lines starting at grid nodes a1-a5 and ending at nodes a5-a1,
 the black star provides snapping points for the control points of the bezier curves. (fig A)
 
-For torchon grounds like tcptc it becomes more complicated, the lines should go arround the pin.
+For torchon grounds like tcptc it becomes more complicated, the lines should go around the pin.
 On way would be to just move the existing control point slightly beyond the pin (fig B).
 The individual tiles may look nice but it causes sharp bends at the edges of the tiles.
 It looks better to add a node in the middle of the line and move it beyond the pin.
