@@ -77,7 +77,7 @@ Note that the stitches are annotated with long tuples,
 for example: (1,1,*0,*0,-1,-1,*0,*0) used to be (1,1,0,-1,-1,0)
 
 http://wiki.dibl.googlecode.com/git/NewStitches.svg
-== Add stitches to a pile`*` ==
+== Add stitches to a template`*` ==
   * copy the new stitches without their background (don't clone)
   * right-click on the pile and enter the group
   * paste the new stitches
@@ -89,9 +89,11 @@ http://wiki.dibl.googlecode.com/git/NewStitches.svg
 
 For the interleaved patterns, the "limbs" of stitches can choose from 
 eight positions in stead of six. That increases the number of required tiles exponentialy.
-So the manual approach for the proof of concept asks for automated generation of the tiles in the pile.
+Creating the stitches manualy prooved to be quite error prone. 
+So let us try to generate them.
 
 <a href="http://wiki.dibl.googlecode.com/git/automated.svg"><img align="right" src="http://wiki.dibl.googlecode.com/git/automated.png"/></a>
+
 == Color coded diagrams ==
 
 Generating tiles for tc, tct and tctc are quite simple:
@@ -112,7 +114,7 @@ The pragmatic approach to generate the stitches with the class
 is sketched below, you can compare the control points with the specified coordinates with the 
 [http://wiki.dibl.googlecode.com/git/automated.svg svg variant] 
 in an appropriate editor. 
-The algorithm has some sloppy results for tochon stitches: threads along the wrong side of the pin, threads going through the pin respectively too much crossings. All 
+The algorithm has some sloppy results for torchon stitches: threads along the wrong side of the pin, threads going through the pin respectively too much crossings. All 
 [https://dibl.googlecode.com/git/src/test/resources/tiles.svg examples here].
 
 http://wiki.dibl.googlecode.com/git/automated-skecth.png
@@ -121,8 +123,33 @@ http://wiki.dibl.googlecode.com/git/automated-skecth.png
 
 To be figured out.
 
-
 The figure below is an attempt to derive a thread representation of a tctctc (common in Milanese or freehand lace) from a fat thread representation.
 Control points seem to lie on the edge or center of the line representing the pair.
 
 http://wiki.dibl.googlecode.com/git/threadFromPair.png
+
+== Ad generated stitches to a template ==
+
+First verify how the new versions look like.
+  * open an empty svg file with a plan text editor
+  * paste the generated HTML code just before "`</g></svg>`" at the end of the document.
+  * save, close, reopen with `InkScape`
+  * select all objects
+  * menu: object - rows and columns... - button: arrange
+Everything ok?
+  * remove the old versions
+    * open the template with `InkScape`
+    * richt click the the group with the stitches to enter it
+    * menu: edit - select all
+    * unselect the grey background square (shift click)
+    * note that the number of selected objects in the status line now becomes one less
+    * delete the remaining selection
+    * save, close
+  * add the new version
+    * open the template with a plan text editor
+    * look up the element "`<g ... inkscape:label="pile">`"
+    * paste the generated XML after the "`<rect ... />`" element in the otherwise empty group
+    * save, close 
+    * open the template with `InkScape`
+    * make an insignificant change (for example to one of the lines that indicate the brick boundaries)
+    * save and close, the generated objects now have IDs
