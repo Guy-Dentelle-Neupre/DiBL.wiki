@@ -68,11 +68,7 @@ This gives a better pleasing result than keeping the stitch boundaries at the ti
 The background for a color coded stitch provides snapping points for the start points and end point of the pairs.
 The labels of stitches for color coded diagrams are prefixed with a "-".
 
-= Stitches for pair traversal templates =
-
-Templates for pair traversal patterns share piles of stitches.
-Stitches for interleaved patterns are generated as explained below.
-Currently only the color coded type, no thread versions yet. 
+= Stitches for diagonal pair traversal templates =
 
 Stitches for diagonal patterns are designed in a separate SVG file, shown below and copy-pasted into the templates. 
 For thread diagrams currently less stitches are available than for color coded diagrams.
@@ -81,7 +77,7 @@ Note that the stitches are annotated with long tuples,
 for example: (1,1,*0,*0,-1,-1,*0,*0) used to be (1,1,0,-1,-1,0)
 
 http://wiki.dibl.googlecode.com/git/NewStitches.svg
-= Add stitches to a pile`*` =
+== Add stitches to a pile`*` ==
   * copy the new stitches without their background (don't clone)
   * right-click on the pile and enter the group
   * paste the new stitches
@@ -89,7 +85,7 @@ http://wiki.dibl.googlecode.com/git/NewStitches.svg
   * move the stitches exactly in place
   * Save the new template and run the generator with just the new stitch. Some old stitches remain unchanged? You might have made a typo in the annotations. None of the the stitches changed? Maybe you put the new stitches in a subgroup of the "pile", ungroup the subgroup.
 
-= Interleaved pair traversal patterns =
+= Stitches for interleaved pair traversal patterns =
 
 For the interleaved patterns, the "limbs" of stitches can choose from 
 eight positions in stead of six. That increases the number of required tiles exponentialy.
