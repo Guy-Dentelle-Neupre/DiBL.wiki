@@ -35,26 +35,25 @@ The git scenario describes how to obtain a local folder `dibl` containing the fo
   * maven
   * [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project]
   * browse to the local dibl folder 
-
-Now you should be ready to launch the main class and JUnit tests from eclipse. To create the zip file in the target folder:
-  * right click the project
+  * check the maven project dibl-cmd and complete the import
+  * right click the imported project
   * run as
   * [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-menu.png maven build...]
   * fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install".
+  * repeat the procedure for dibl-tools
 
 == Desired results ==
 
 The screenshot below shows the desired result. 
-`.classpath`, `.project`, `.settings` and `target` are created by the maven import, `.git` is your local repository.
 
 http://wiki.dibl.googlecode.com/git/git-repo-view.png
 
 
 = API =
 
-The API is demonstrated with 
-[https://code.google.com/p/dibl/source/browse/dibl-cmd/src/test/java/dibl/ApiTest.java tests],
-these methods are not yet packaged in a download. The idea in short is:
+The API is the heart of the main class in the sub project dibl-cmd. It is also demonstrated with 
+[https://code.google.com/p/dibl/source/browse/dibl-cmd/src/test/java/dibl/ApiTest.java tests]. 
+The idea in short is:
 {{{
 new TemplateDoc(inputStream).replaceBoth(stitches, tuples).write(outputStream);
 }}}
@@ -72,4 +71,4 @@ of stitches. This pile is more or less an equivalent of a stack of transparent c
 
 = JUnit tests =
 
-Many test are not much more than smoke tests if just executed. Visually examine the diagrams produced in the target folders. If they are different from the template, still look like a diagram and don't have internal loose ends, they are usually OK.
+Many test are not much more than smoke tests if just executed. Visually examine the diagrams produced in the target folders. If they are different from the template, look like a diagram and don't have internal loose ends, they are usually OK.
