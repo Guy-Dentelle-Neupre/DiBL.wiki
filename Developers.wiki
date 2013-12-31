@@ -53,7 +53,7 @@ http://wiki.dibl.googlecode.com/git/git-repo-view.png
 = API =
 
 The API is demonstrated with 
-[https://code.google.com/p/dibl/source/browse/src/test/java/dibl/ApiTest.java tests],
+[https://code.google.com/p/dibl/source/browse/dibl-cmd/src/test/java/dibl/ApiTest.java tests],
 these methods are not yet packaged in a download. The idea in short is:
 {{{
 new TemplateDoc(inputStream).replaceBoth(stitches, tuples).write(outputStream);

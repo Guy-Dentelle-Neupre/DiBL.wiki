@@ -3,9 +3,9 @@
 
 = Get Started =
 
-Maybe another volunteer could bring the [http://dibl.googlecode.com/git/src/main/assembly/example.html pattern browser]
+Maybe another volunteer could bring the [http://dibl.googlecode.com/git/dibl-cmd/src/main/assembly/example.html pattern browser]
 to life. 
-Perhaps with [https://code.google.com/p/dibl/source/browse/src/main/assembly/example.html#18 PHP instructions]?
+Perhaps with [https://code.google.com/p/dibl/source/browse/dibl-cmd/src/main/assembly/example.html#18 PHP instructions]?
 
 == Download and execute ==
 
@@ -16,7 +16,7 @@ For now you have to follow the next steps:
 
   * Launch `example.bat` (Windows) or `example.sh` (Mac and Unix like systems). It should produce the file `output.svg`
 
-  * Other command line examples are given in [https://code.google.com/p/dibl/source/browse/src/main/assembly/README.txt README.txt], also try the help option.<br>Create your own `.bat` or `.sh` file with a plain text editor to suit your needs or use a command line window. The more complex initial example is intended for scripts like for example PHP web pages, though you might prefer a file name for the tuples.
+  * Other command line examples are given in [https://code.google.com/p/dibl/source/browse/dibl-cmd/src/main/assembly/README.txt README.txt], also try the help option.<br>Create your own `.bat` or `.sh` file with a plain text editor to suit your needs or use a command line window. The more complex initial example is intended for scripts like for example PHP web pages, though you might prefer a file name for the tuples.
 
 Another wiki-page has hints to [EditDiagrams edit generated diagrams] that were saved in SVG format.
 

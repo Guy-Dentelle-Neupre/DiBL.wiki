@@ -49,7 +49,7 @@ http://wiki.dibl.googlecode.com/git/TileOrientations.svg
 
 == Flanders ==
 
-The [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg Flanders] 
+The [https://dibl.googlecode.com/git/dibl-cmd/src/main/assembly/input/flanders.svg Flanders] 
 template is introduced as a custom diagram. 
 There is also a Flanders alias Torchon rose ground between the [NoInterleaved interleaved] patterns: 
 figure 8 of Veronika Irvine's [http://web.uvic.ca/~vmi/papers/veronika_bridges2012.pdf paper]. 

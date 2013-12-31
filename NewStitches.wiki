@@ -37,7 +37,7 @@ add or change the attribute `inkscape:label`, the annotation will appear in the 
 
 = Types of patterns =
 
-  * custom: [https://dibl.googlecode.com/git/src/main/assembly/input/flanders.svg Flanders]
+  * custom: [https://dibl.googlecode.com/git/dibl-cmd/src/main/assembly/input/flanders.svg Flanders]
   * Pair traversal patterns (Delivered with the download and also available [https://code.google.com/r/jo3pol-dibl/source/browse#git%2Fsrc%2Fmain%2Fassembly%2Finput%2FPairTraversal here], download the raw files.)
     * diamond style tiles with short [https://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]. 
     * brick style tiles with long tuples 
@@ -110,12 +110,12 @@ The additional node sits on a circle around the pin
 on a line through the pin perpendicular to the line through the endpoints (fig D).
 
 The pragmatic approach to generate the stitches with the class  
-[https://code.google.com/p/dibl/source/browse/src/main/java/dibl/tools/ColorCodedTile.java ColorCodedTile] 
+[https://code.google.com/p/dibl/source/browse/dibl-tool/src/main/java/dibl/tools/ColorCodedTile.java ColorCodedTile] 
 is sketched below, you can compare the control points with the specified coordinates with the 
 [http://wiki.dibl.googlecode.com/git/automated.svg svg variant] 
 in an appropriate editor. 
 The algorithm has some sloppy results for torchon stitches: threads along the wrong side of the pin, threads going through the pin respectively too much crossings. All 
-[https://dibl.googlecode.com/git/src/test/resources/tiles.svg examples here].
+[https://dibl.googlecode.com/git/dibl-cmd/src/test/resources/tiles.svg examples here].
 
 http://wiki.dibl.googlecode.com/git/automated-skecth.png
 
