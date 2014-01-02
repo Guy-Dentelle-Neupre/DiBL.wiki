@@ -1,4 +1,4 @@
-g#summary Add new stitches to a template.
+#summary Add new stitches to a template.
 #sidebar TableOfContents
 
 <h1>Add new stitches to a template.</h1>
