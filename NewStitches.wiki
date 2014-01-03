@@ -27,7 +27,7 @@ To move a dot to a new intersection select it with "edit path by nodes (F2)" but
 otherwise snapping is contra-productive: hold down the shift key while dragging to temporarily disable snapping.
 
 Stitches are annotated with the type of stitch, for example tcptc for "twist cross pin twist cross" 
-and with a tuple [https://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuple],
+and with a tuple [http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuple],
 for example (1,1,0,0,-1,-1,0,0). together that makes "tcptc (1,1,0,0,-1,-1,0,0)"
 You can set the annotation with the XML-editor: 
 add or change the attribute `inkscape:label`, the annotation will appear in the tree.
@@ -37,9 +37,9 @@ add or change the attribute `inkscape:label`, the annotation will appear in the 
 
 = Types of patterns =
 
-  * custom: [https://dibl.googlecode.com/git/dibl-cmd/src/main/assembly/input/flanders.svg Flanders]
-  * Pair traversal patterns (Delivered with the download and also available [https://code.google.com/r/jo3pol-dibl/source/browse#git%2Fsrc%2Fmain%2Fassembly%2Finput%2FPairTraversal here], download the raw files.)
-    * diamond style tiles with short [https://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]. 
+  * custom: [http://dibl.googlecode.com/git/dibl-cmd/src/main/assembly/input/flanders.svg Flanders]
+  * Pair traversal patterns (Delivered with the download and also available [http://code.google.com/r/jo3pol-dibl/source/browse#git%2Fsrc%2Fmain%2Fassembly%2Finput%2FPairTraversal here], download the raw files.)
+    * diamond style tiles with short [http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]. 
     * brick style tiles with long tuples 
       * diagonal patterns (flipping, rotating and color coded tiles are buggy)
       * interleaved patterns (currently only composed with color coded tiles)
@@ -110,12 +110,12 @@ The additional node sits on a circle around the pin
 on a line through the pin perpendicular to the line through the endpoints (fig D).
 
 The pragmatic approach to generate the stitches with the class  
-[https://code.google.com/p/dibl/source/browse/dibl-tool/src/main/java/dibl/tools/ColorCodedTile.java ColorCodedTile] 
+[http://code.google.com/p/dibl/source/browse/dibl-tool/src/main/java/dibl/tools/ColorCodedTile.java ColorCodedTile] 
 is sketched below, you can compare the control points with the specified coordinates with the 
 [http://wiki.dibl.googlecode.com/git/automated.svg svg variant] 
 in an appropriate editor. 
 The algorithm has some sloppy results for torchon stitches: threads along the wrong side of the pin, threads going through the pin respectively too much crossings. All 
-[https://dibl.googlecode.com/git/dibl-cmd/src/test/resources/tiles.svg examples here].
+[http://dibl.googlecode.com/git/dibl-cmd/src/test/resources/tiles.svg examples here].
 
 http://wiki.dibl.googlecode.com/git/automated-skecth.png
 
