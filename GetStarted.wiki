@@ -1,4 +1,5 @@
 #summary Get Started: download and execute.
+#labels Featured
 #sidebar TableOfContents
 
 = Get Started =
@@ -12,7 +13,7 @@ Perhaps with [https://code.google.com/p/dibl/source/browse/dibl-cmd/src/main/ass
 For now you have to follow the next steps:
   * Unzip the latest [http://download.dibl.googlecode.com/git/ download] compatible with your system.
 
-  * Go to the unzipped folder. For example: "`my documents\dibl-0.1.0-bin\dibl-0.1.0`"
+  * Go to the unzipped folder. For example: "`my documents\dibl-cmd-0.1.2-bin\dibl-cmd-0.1.2`"
 
   * Launch `example.bat` (Windows) or `example.sh` (Mac and Unix like systems). It should produce the file `output.svg`
 
@@ -22,6 +23,9 @@ Another wiki-page has hints to [EditDiagrams edit generated diagrams] that were 
 
 == Release notes ==
 
+0.1.2 jan 3 2014
+  * fixed flip and rotation issues
+  * enabled color coded diagrams for diagonal patterns too
 0.1.1 dec 30 2013
   * added templates for color coded diagrams from interleaved/brick patterns with proper flips and rotations
   * added flipping of the diagonal/brick patterns, though still buggy 
