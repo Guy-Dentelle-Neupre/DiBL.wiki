@@ -146,7 +146,7 @@ Everything ok?
     * delete the remaining selection
     * save, close
   * add the new version
-    * open the template with a plan text editor
+    * open the template with a plain text editor
     * look up the element "`<g ... inkscape:label="pile">`"
     * paste the generated XML after the "`<rect ... />`" element in the otherwise empty group
     * save, close 
