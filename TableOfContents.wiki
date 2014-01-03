@@ -1,5 +1,5 @@
 #labels Featured
-  * [GetStarted Install and execute]
+  * [Install Install and execute]
   * [EditDiagrams Edit a diagram]
   * [NoInterleaved Why no interleaved patterns?]
   * [NewStitches Create new stitches]
