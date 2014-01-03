@@ -110,12 +110,12 @@ The additional node sits on a circle around the pin
 on a line through the pin perpendicular to the line through the endpoints (fig D).
 
 The pragmatic approach to generate the stitches with the class  
-[http://code.google.com/p/dibl/source/browse/dibl-tool/src/main/java/dibl/tools/ColorCodedTile.java ColorCodedTile] 
+[http://code.google.com/p/dibl/source/browse/dibl-tools/src/main/java/dibl/tools/ColorCodedTile.java ColorCodedTile] 
 is sketched below, you can compare the control points with the specified coordinates with the 
 [http://wiki.dibl.googlecode.com/git/automated.svg svg variant] 
 in an appropriate editor. 
 The algorithm has some sloppy results for torchon stitches: threads along the wrong side of the pin, threads going through the pin respectively too much crossings. All 
-[http://dibl.googlecode.com/git/dibl-cmd/src/test/resources/tiles.svg examples here].
+[http://dibl.googlecode.com/git-history/2e72f2bf7f522f5ec253e85fa814072f0ca6b068/dibl-cmd/src/test/resources/tiles.svg examples here].
 
 http://wiki.dibl.googlecode.com/git/automated-skecth.png
 
