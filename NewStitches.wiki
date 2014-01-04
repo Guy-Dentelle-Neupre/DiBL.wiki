@@ -124,7 +124,9 @@ http://wiki.dibl.googlecode.com/git/automated-skecth.png
 The figures below illustrate an approach to generate thread diagrams of stitches: 
 divide two fat lines into sections for each twist and cross.
 Though usually stitches are symmetrical, 
-the algorithm should allow different number of twists on each side.
+the algorithm should allow different number of twists on each side. 
+The fat lines could be generated in a similar way as the color coded stitches.
+See also this [http://pomax.github.io/bezierinfo/#reordering Primer on Bézier Curves]
 
 http://wiki.dibl.googlecode.com/git/DisectZip.png
 
