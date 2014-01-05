@@ -130,7 +130,7 @@ See also this [http://pomax.github.io/bezierinfo/#reordering Primer on Bézier C
 
 http://wiki.dibl.googlecode.com/git/DisectZip.png
 
-== Ad generated stitches to a template ==
+== Add generated stitches to a template ==
 
 First verify how the new versions look like.
   * open an empty svg file with a plain text editor
