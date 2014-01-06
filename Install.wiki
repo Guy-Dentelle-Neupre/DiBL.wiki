@@ -6,7 +6,7 @@
 
 Maybe another volunteer could bring the [http://dibl.googlecode.com/git/dibl-cmd/src/main/assembly/example.html pattern browser]
 to life. 
-Perhaps with [https://code.google.com/p/dibl/source/browse/dibl-cmd/src/main/assembly/example.html#18 PHP instructions]?
+Perhaps with [http://nl1.php.net/manual/en/function.passthru.php PHP passthru] or related functions. See the [https://code.google.com/p/dibl/source/browse/dibl-cmd/src/main/assembly/example.html#96 comment blocks].
 
 == Download and execute ==
 
