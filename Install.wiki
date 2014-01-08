@@ -11,11 +11,11 @@ Perhaps with [http://nl1.php.net/manual/en/function.passthru.php PHP passthru] o
 == Download and execute ==
 
 For now you have to follow the next steps:
-  * Unzip the latest [http://download.dibl.googlecode.com/git/ download] compatible with your system.
+  * [http://download.dibl.googlecode.com/git/ Download] and unpack the latest zip (Windows) or tar.gz (roughly 10% smaller but Mac/Unix only).
 
   * Go to the unzipped folder. For example: "`my documents\dibl-cmd-0.1.2-bin\dibl-cmd-0.1.2`"
 
-  * Launch `example.bat` (Windows) or `example.sh` (Mac and Unix like systems). It should produce the file `output.svg`
+  * Launch `example.bat` (Windows) or `example.sh` (Mac/Unix). It should produce the file `output.svg`
 
   * Other command line examples are given in [https://code.google.com/p/dibl/source/browse/dibl-cmd/src/main/assembly/README.txt README.txt], also try the help option.<br>Create your own `.bat` or `.sh` file with a plain text editor to suit your needs or use a command line window. The more complex initial example is intended for scripts like for example PHP web pages, though you might prefer a file name for the tuples.
 
