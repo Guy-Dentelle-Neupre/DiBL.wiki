@@ -4,6 +4,15 @@
 <h1> Edit the diagrams </h1>
 <wiki:toc max_depth="2" />
 
+== SVG format ==
+
+This pages discusses editing diagrams saved in SVG format. You can view this format with most modern browsers. 
+General overview of [http://caniuse.com/#search=svg SVG support in browsers][http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png]. Some observations from tests:
+  * Safari 6.0.5 omits the interesting part of the diagram. It looks like it does not support clones of clones ('clone' is `InkScape` termonology for 'use' elements in SVG)
+  * Occasionally not all stitches are rendered by `FireFox`, refresh the page to try again.
+
+== Editors ==
+
 The details of the instructions below are written for `InkScape`. Other editors might have slightly different procedures.
 
 || *Editor* || || *test results* ||
