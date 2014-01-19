@@ -109,9 +109,10 @@ Move them back to the original position (fig C).
 The additional node sits on a circle around the pin
 on a line through the pin perpendicular to the line through the endpoints (fig D).
 
-The pragmatic approach to generate the stitches with the class  
-[http://code.google.com/p/dibl/source/browse/dibl-tools/src/main/java/dibl/tools/ColorCodedTile.java ColorCodedTile] 
-is sketched below, you can compare the control points with the specified coordinates with the 
+The pragmatic approach to generate the stitches with the classes
+[http://code.google.com/r/jo3pol-dibl/source/browse/dibl-tools/src/main/java/dibl/tools/DiagonalColorCodedTile.java DiagonalColorCodedTile] and 
+[http://code.google.com/r/jo3pol-dibl/source/browse/dibl-tools/src/main/java/dibl/tools/InterleavedColorCodedTile.java InterleavedColorCodedTile] 
+is sketched below, you can examine the control points with the specified coordinates with the 
 [http://wiki.dibl.googlecode.com/git/automated.svg svg variant] 
 in an appropriate editor. 
 The algorithm has some sloppy results for torchon stitches: threads along the wrong side of the pin, threads going through the pin respectively too much crossings. All 
@@ -125,7 +126,7 @@ The figures below illustrate an approach to generate thread diagrams of stitches
 divide two fat lines into sections for each twist and cross.
 Though usually stitches are symmetrical, 
 the algorithm should allow different number of twists on each side. 
-The fat lines could be generated in a similar way as the color coded stitches.
+The class [http://code.google.com/r/jo3pol-dibl/source/browse/dibl-tools/src/main/java/dibl/tools/FrameForThreadTile.java FrameForThreadTile] tries to generate the fat lines.
 See also this [http://pomax.github.io/bezierinfo/#reordering Primer on Bézier Curves]
 
 http://wiki.dibl.googlecode.com/git/DisectZip.png
