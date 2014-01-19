@@ -152,6 +152,7 @@ Everything ok?
     * look up the element "`<g ... inkscape:label="pile">`"
     * paste the generated XML after the "`<rect ... />`" element in the otherwise empty group
     * save, close 
-    * open the template with `InkScape`
-    * make an insignificant change (for example to one of the lines that indicate the brick boundaries)
-    * save and close, the generated objects now have IDs
+    * create ID's for the new objects
+      * open the template with `InkScape`
+      * make an insignificant change (for example to one of the lines that indicate the brick boundaries)
+      * save and close
