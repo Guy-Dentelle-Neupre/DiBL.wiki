@@ -1,5 +1,21 @@
 #summary DiBL compared with BobbinWork
 
+= Historical notes =
+
+Everything started with a template for Flanders meshes published in the Kantbrief of 
+[http://www.lokk.nl/kantarchief/KB12004/KB12004.php 2004-1].
+It appeared possible to cut rectangular tiles from the irregular shapes containing the stitches. 
+Combining these tiles with a JavaScript lead to an 
+[http://wiki.dibl.googlecode.com/git/history/original.html online generator].
+
+For hands-on training on OO development in theory and Java in practice, 
+lace diagrams served as a use case.
+This ran a bit out of hand with the `BobbinWork` project.
+Limited to core java and a custom XML for various reasons,
+the project finally ran into dead ends. 
+[http://wiki.dibl.googlecode.com/git/history/BobbinLaceDiagramTemplates.pdf This  pdf document] 
+explored some approaches to use existing technology.
+
 = DiBL compared with `BobbinWork` =
 
 || 		 || 	DiBL	 || 	[http://bobbinwork.googlecode.com BobbinWork]	 ||
