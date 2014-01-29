@@ -140,20 +140,13 @@ First verify how the new versions look like.
   * select all objects
   * menu: object - rows and columns... - button: arrange
 Everything ok?
+  * undo to get everything on the generated position
+  * copy
+  * open the template with `InkScape`
+  * right click the the group with the stitches to enter it
   * remove the old versions
-    * open the template with `InkScape`
-    * richt click the the group with the stitches to enter it
     * menu: edit - select all
     * unselect the grey background square (shift click)
     * note that the number of selected objects in the status line now becomes one less
     * delete the remaining selection
-    * save, close
-  * add the new version
-    * open the template with a plain text editor
-    * look up the element "`<g ... inkscape:label="pile">`"
-    * paste the generated XML after the "`<rect ... />`" element in the otherwise empty group
-    * save, close 
-    * create ID's for the new objects
-      * open the template with `InkScape`
-      * make an insignificant change (for example to one of the lines that indicate the brick boundaries)
-      * save and close
+  * paste the generated stitches into the cleared group
