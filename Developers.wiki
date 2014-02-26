@@ -35,12 +35,12 @@ The git scenario describes how to obtain a local folder `dibl` containing the fo
   * maven
   * [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project]
   * browse to the local dibl folder 
-  * check the maven project dibl-cmd and complete the import
+  * check the maven project standalone/tiles/dibl-cmd and complete the import
   * right click the imported project
   * run as
   * [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-menu.png maven build...]
   * fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install".
-  * repeat the procedure for dibl-tools
+  * repeat the procedure for standalone/tiles/dibl-tools and standalone/grids/dibl-polar
 
 == Desired results ==
 
