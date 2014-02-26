@@ -6,7 +6,7 @@ Everything started with a template for Flanders meshes published in the Kantbrie
 [http://www.lokk.nl/kantarchief/KB12004/KB12004.php 2004-1].
 It appeared possible to cut rectangular tiles from the irregular shapes containing the stitches. 
 Combining these tiles with a `JavaScript` lead to an 
-[http://wiki.dibl.googlecode.com/git/history/original.html online generator].
+[https://dibl.googlecode.com/git/web/flanders/original.html online generator].
 
 For hands-on training on OO development in theory and Java in practice, 
 lace diagrams served as a use case.

@@ -52,7 +52,7 @@ http://wiki.dibl.googlecode.com/git/git-repo-view.png
 = API =
 
 The API is the heart of the main class in the sub project dibl-cmd. It is also demonstrated with 
-[https://code.google.com/p/dibl/source/browse/dibl-cmd/src/test/java/dibl/ApiTest.java tests]. 
+[https://code.google.com/p/dibl/source/browse/stand-alone/tiles/dibl-cmd/src/test/java/dibl/ApiTest.java tests]. 
 The idea in short is:
 {{{
 new TemplateDoc(inputStream).replaceBoth(stitches, tuples).write(outputStream);
