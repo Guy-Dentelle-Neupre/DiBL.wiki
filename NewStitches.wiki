@@ -126,7 +126,7 @@ The figures below illustrate an approach to generate thread diagrams of stitches
 divide two fat lines into sections for each twist and cross.
 Though usually stitches are symmetrical, 
 the algorithm should allow different number of twists on each side. 
-The class [http://code.google.com/r/jo3pol-dibl/source/browse/dibl-tools/src/main/java/dibl/tools/FrameForThreadTile.java FrameForThreadTile] tries to generate the fat lines.
+The test method [http://code.google.com/r/jo3pol-dibl/source/browse/dibl-tools/src/test/java/dibl/tools/TileTest.java preProtoTiles] tries to generate the fat lines.
 See also this [http://pomax.github.io/bezierinfo/#reordering Primer on Bézier Curves]
 
 http://wiki.dibl.googlecode.com/git/DisectZip.png
