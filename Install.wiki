@@ -4,9 +4,11 @@
 
 = Get Started =
 
-Maybe another volunteer could bring the [http://dibl.googlecode.com/git/stand-alone/tiles/dibl-cmd/src/main/assembly/example.html pattern browser]
+Maybe another volunteer could bring the pattern browsers [http://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/web/diagonal.html diagonal]
+and 
+[http://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/web/interleaved.html interleaved]
 to life. 
-Perhaps with [http://nl1.php.net/manual/en/function.passthru.php PHP passthru] or related functions. See the [https://code.google.com/p/dibl/source/browse/dibl-cmd/src/main/assembly/example.html#96 comment blocks].
+Perhaps with [http://nl1.php.net/manual/en/function.passthru.php PHP passthru] or related functions. See the comment blocks in the source code of the pages.
 
 == Download and execute ==
 
@@ -15,7 +17,7 @@ For now you have to follow the next steps:
 
   * Go to the unzipped folder. For example: "`my documents\dibl-cmd-0.1.2-bin\dibl-cmd-0.1.2`"
 
-  * The pages in the unzipped [https://dibl.googlecode.com/git/stand-alone/tiles/dibl-cmd/src/main/assembly/web/ web folder] show how to proceed, see also the README for a detailed help command. 
+  * The pages in the unzipped [http://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/web/ web folder] show how to proceed, see also the README for a detailed help command. 
 
 == Release notes ==
 
