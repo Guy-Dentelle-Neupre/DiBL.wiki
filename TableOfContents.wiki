@@ -12,4 +12,5 @@
   * Historical
     * An online ground [https://dibl.googlecode.com/git/web/flanders/original.html generator] for Flanders
     * General [https://wiki.dibl.googlecode.com/git/BobbinLaceDiagramTemplates.pdf design thougths]
-    * Tiled templates [ComparedWithBobbinwork compared] with Bobbinwork  
+    * Tiled templates [ComparedWithBobbinwork compared] with Bobbinwork 
+  * Guidelines for [https://code.google.com/p/dibl/wiki/Developers developers] 
