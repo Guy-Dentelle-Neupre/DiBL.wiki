@@ -1,5 +1,5 @@
 #summary hints and guidelines for developers
-#labels Phase-Implementation,Featured
+#labels Phase-Implementation
 <wiki:toc/>
 
 = Requirements =
