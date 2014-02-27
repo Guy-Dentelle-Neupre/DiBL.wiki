@@ -1,5 +1,4 @@
 #summary Get Started: download and execute.
-#labels Featured
 #sidebar TableOfContents
 
 = Get Started =
