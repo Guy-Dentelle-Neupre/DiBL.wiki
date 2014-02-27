@@ -1,0 +1,57 @@
+#summary SVG templates based on tiles per stitch.
+
+= SVG templates based on tiles per stitch =
+
+
+Color coded pair diagrams contain all information required to reproduce a piece of lace. 
+But only thread diagrams or the real lace reveal how individual threads run through a section. 
+Subtle changes in stitches may have a minor impact on the texture 
+when working with a single type of thread, but may have a mayor impact when working with color or variable thread sizes. To facilitate the study of those effects, 
+dibl-tiles can replace stitches in diagrams or templates that apply certain [Annotations conventions and annotations]. 
+
+dibl-tiles can also turn text versions of pair traversal patterns into diagrams with stitches of your choice. 
+The concept of pair traversal patterns is introduced by
+  [http://web.uvic.ca/~vmi/ Veronika Irvine].[http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png] Broadening the Palette for Bobbin Lace: A Combinatorial Approach. _[http://www.bridgesmathart.org/ Bridges 2012]:[http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png] Mathematics, Music, Art, Architecture, Culture, pages 191-198. Tessellations Publishing, 2012._ 
+
+
+== Preview ==
+
+The pages in the delivered web folder demonstrate the possibilities of the currently implemented templates:
+[https://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/web/diagonal.html diagonal]
+/
+[https://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/web/interleaved.html interleaved] 
+traversal patterns and 
+[https://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/web/flanders.html Flanders] 
+grounds. 
+Your fantasy is the limit of possible templates.
+
+== Project status ==
+
+Below the two mayor ones of the 
+[https://code.google.com/p/dibl/issues/list issues] 
+to be implemented. 
+Mayor at least in the  effectiveness of the application, 
+but probably also in the complexity of the code.
+
+*Palette of Stitches*<br>
+Each template requires a set of tiles with all subtle variations of stitches.
+Creating them by hand is quite error prone, 
+so only a limited set is available yet.
+For Flanders grounds only the three traditional stitches for thread diagrams are available,
+for diagonal traversal patterns six color coded stitches and two thread stitches are available and for interleaved patterns only color coded stitches are available.
+More stitches would allow more variations of paths for individual threads through a ground.<br>
+Implementation of automatically 
+[https://code.google.com/p/dibl/wiki/NewStitches#Thread_diagrams generated stitches] 
+can complete the palette of stitches to choose from. In theory this code needs to run just once. Therefore a perfect algorithm is not required, once the bulk of the error prone work is done, manual adjustment can improve the aesthetic aspects and correct a few exceptions to the rules.
+
+*Thread color and size*<br>
+In black-and-white diagrams, it is hard to follow individual paths of threads. 
+Different colors for individual threads solves that.
+Simplifying the process of [https://code.google.com/p/dibl/wiki/EditDiagrams#Color_a_thread changing the color] would be an asset. 
+As this function might have its use outside the lace-world too,  
+it might be a candidate for a plugin for a SVG editors.
+Implementation within the stand-alone DiBL application you would also require unlinking clones. 
+An editor like `InkScape` already has an unlink function.
+ 
+== Feedback and volunteers ==
+Feedback and questions are much appreciated: it helps to make everything easier to read and use. Volunteers to review, improve and extend the wiki-pages and code are welcome too.
