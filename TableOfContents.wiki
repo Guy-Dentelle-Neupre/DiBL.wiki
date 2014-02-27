@@ -1,5 +1,5 @@
 #labels Featured
-  * [TiledTemplates]
+  * [TilesTemplates Tiled templates]
     * [Install Install and execute]
     * [EditDiagrams Edit a diagram]
     * [NoInterleaved Why no interleaved patterns?]
