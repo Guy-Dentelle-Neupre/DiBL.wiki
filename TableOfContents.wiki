@@ -1,4 +1,6 @@
 #labels Featured
+  * Grids
+    * [PolarGrids polar]
   * [TilesTemplates Tiled templates]
     * [Install Install and execute]
     * [EditDiagrams Edit a diagram]
@@ -7,8 +9,6 @@
     * [NewTemplates Create new templates]
     * [Annotations Conventions and Annotations]
     * [InputFiles Tiles and the matrix in input files]
-  * Grids
-    * [https://code.google.com/p/dibl/source/browse?repo=default#git%2Fstandalone%2Fgrids%2Fdibl-polar polar] a proof of concept
   * Historical
     * An online ground [https://dibl.googlecode.com/git/web/flanders/original.html generator] for Flanders
     * General [https://wiki.dibl.googlecode.com/git/BobbinLaceDiagramTemplates.pdf design thougths]
