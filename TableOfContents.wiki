@@ -7,7 +7,9 @@
     * [NewTemplates Create new templates]
     * [Annotations Conventions and Annotations]
     * [InputFiles Tiles and the matrix in input files]
+  * Grids
+    * [https://code.google.com/p/dibl/source/browse?repo=default#git%2Fstandalone%2Fgrids%2Fdibl-polar polar] a proof of concept
   * Historical
-    * [https://dibl.googlecode.com/git/web/flanders/original.html An online ground generator for Flanders]
-    * [https://wiki.dibl.googlecode.com/git/BobbinLaceDiagramTemplates.pdf General design thougths]
-    * [ComparedWithBobbinwork Tiled templates compared with Bobbinwork]  
+    * An online ground [https://dibl.googlecode.com/git/web/flanders/original.html generator] for Flanders
+    * General [https://wiki.dibl.googlecode.com/git/BobbinLaceDiagramTemplates.pdf design thougths]
+    * Tiled templates [ComparedWithBobbinwork compared] with Bobbinwork  
