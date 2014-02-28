@@ -37,8 +37,8 @@ add or change the attribute `inkscape:label`, the annotation will appear in the 
 
 = Types of patterns =
 
-  * custom: [http://dibl.googlecode.com/git/stand-alone/tiles/dibl-cmd/src/main/assembly/input/flanders.svg Flanders]
-  * Pair traversal patterns (Delivered with the download and also available [http://code.google.com/r/jo3pol-dibl/source/browse#git%2Fsrc%2Fmain%2Fassembly%2Finput%2FPairTraversal here], download the raw files.)
+  * custom: [http://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/input/flanders.svg Flanders]
+  * Pair traversal patterns (Delivered with the download and also available [http://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/input/PairTraversal here], download the raw files.)
     * diamond style tiles with short [http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]. 
     * brick style tiles with long tuples 
       * diagonal patterns (flipping, rotating and color coded tiles are buggy)
@@ -110,8 +110,8 @@ The additional node sits on a circle around the pin
 on a line through the pin perpendicular to the line through the endpoints (fig D).
 
 The pragmatic approach to generate the stitches with the classes
-[http://code.google.com/r/jo3pol-dibl/source/browse/stand-alone/tiles/dibl-tools/src/main/java/dibl/tools/DiagonalColorCodedTile.java DiagonalColorCodedTile] and 
-[http://code.google.com/r/jo3pol-dibl/source/browse/stand-alone/tiles/dibl-tools/src/main/java/dibl/tools/InterleavedColorCodedTile.java InterleavedColorCodedTile] 
+[http://dibl.googlecode.com/git/standalone/tiles/dibl-tools/src/main/java/dibl/tools/DiagonalColorCodedTile.java DiagonalColorCodedTile] and 
+[http://dibl.googlecode.com/git/standalone/tiles/dibl-tools/src/main/java/dibl/tools/InterleavedColorCodedTile.java InterleavedColorCodedTile] 
 is sketched below, you can examine the control points with the specified coordinates with the 
 [http://wiki.dibl.googlecode.com/git/automated.svg svg variant] 
 in an appropriate editor. 
