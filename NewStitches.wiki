@@ -38,7 +38,7 @@ add or change the attribute `inkscape:label`, the annotation will appear in the 
 = Types of patterns =
 
   * custom: [http://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/input/flanders.svg Flanders]
-  * Pair traversal patterns (Delivered with the download and also available [http://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/input/PairTraversal here], download the raw files.)
+  * Pair traversal patterns (Delivered with the download and also available [http://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/input/PairTraversal here])
     * diamond style tiles with short [http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]. 
     * brick style tiles with long tuples 
       * diagonal patterns (flipping, rotating and color coded tiles are buggy)
@@ -126,7 +126,7 @@ The figures below illustrate an approach to generate thread diagrams of stitches
 divide two fat lines into sections for each twist and cross.
 Though usually stitches are symmetrical, 
 the algorithm should allow different number of twists on each side. 
-The test method [http://dibl.googlecode.com/git/standalone/tiles/dibl-tools/src/test/java/dibl/tools/TileTest.java preProtoTiles] tries to generate the fat lines.
+The test method [https://code.google.com/p/dibl/source/browse/standalone/tiles/dibl-tools/src/test/java/dibl/tools/TileTest.java preProtoTiles] tries to generate the fat lines.
 See also this [http://pomax.github.io/bezierinfo/#reordering Primer on Bézier Curves]
 
 http://wiki.dibl.googlecode.com/git/DisectZip.png
