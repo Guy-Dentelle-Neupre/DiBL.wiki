@@ -9,7 +9,7 @@
     * [NewTemplates Create new templates]
     * [Annotations Conventions and Annotations]
     * [InputFiles Tiles and the matrix in input files]
-  * Historical
+  * [HistoricalNotes Historical]
     * An online ground [http://dibl.googlecode.com/git/web/flanders/original.html generator] for Flanders
     * General [http://wiki.dibl.googlecode.com/git/BobbinLaceDiagramTemplates.pdf design thougths]
     * Tiled templates [ComparedWithBobbinwork compared] with Bobbinwork 
