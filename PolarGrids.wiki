@@ -1,7 +1,25 @@
 #summary Math of the polar grids
-= Polar Grids =
+
+<h1> Polar Grids </h1><wiki:toc />
 
 Most polar grids generate areas that are high on the inside and wide on the outside. This [https://code.google.com/p/dibl/source/browse?repo=default#git%2Fstandalone%2Fgrids%2Fdibl-polar proof of concept] generates a polar grid where the areas have all the same shape, only the size changes. It is a stripped version of the [https://code.google.com/p/bobbinwork/downloads/list BobbinWork] grid generator, ready to be ported as a py script for an `InkScape` extension.
+
+= Example =
+
+The example is generated with the following specifications:
+|| angle (degrees) || 45 || 60 ||
+|| dots per circle || 180 || 120 ||
+|| diameter (mm) || 160 || 103.026774 ||
+|| minimal diameter (mm) || 100 || 50 ||
+|| color || #FF9999 || #99FF99 ||
+|| dot size || 0.2 || 0.2 ||
+
+The generated dots are grouped per circle. When a circle of dots is selected, the number of objects in the status bar equals the number of dots on the circle. The properties of the group shows the diameter of the circle and the distance between the dots on the circle.
+Think outside in. The actual diameter of an inner red circle of dots is used for the diameter for the green sets of circles. 
+
+http://wiki.dibl.googlecode.com/git/polar-example.png
+
+The ratio of dots between green and red is 2:3 that difference could for example be bridged with asymmetrical spiders: four legs on the inside, six on the outside.   
 
 = Math =
 
