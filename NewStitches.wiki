@@ -3,12 +3,11 @@
 
 <h1>Add new stitches to a template.</h1>
 
-A [http://mathartfun.com/shopsite_sc/store/html/FractalKnots/KnoTiles.html KnoTiles] 
-like approach is used to generate lace diagrams from templates. 
+The logo illustrates how templates create diagrams from tiles. 
 Each tile depicts one stitch. 
 Each template has a "pile" of tiles. 
 The application uses the text files of pair traversal patterns
-to put the proper tiles from the pile together.
+to put a proper set of tiles together.
 
 To proof the concept, the tiles are created manually for a limited set of stitches. 
 
