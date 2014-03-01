@@ -37,8 +37,8 @@ add or change the attribute `inkscape:label`, the annotation will appear in the 
 
 = Types of patterns =
 
-  * custom: [http://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/input/flanders.svg Flanders]
-  * Pair traversal patterns (Delivered with the download and also available [http://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/input/PairTraversal here])
+  * custom: [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/input/flanders.svg Flanders]
+  * Pair traversal patterns (Delivered with the download and also available [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/input/PairTraversal here])
     * diamond style tiles with short [http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]. 
     * brick style tiles with long tuples 
       * diagonal patterns (flipping, rotating and color coded tiles are buggy)

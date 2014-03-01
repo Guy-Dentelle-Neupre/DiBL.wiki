@@ -17,11 +17,11 @@ The concept of pair traversal patterns is introduced by
 == Preview ==
 
 The pages in the delivered web folder demonstrate the possibilities of the currently implemented templates:
-[https://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/web/diagonal.html diagonal]
+[https://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html diagonal]
 /
-[https://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/web/interleaved.html interleaved] 
+[https://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html interleaved] 
 traversal patterns and 
-[https://dibl.googlecode.com/git/standalone/tiles/dibl-cmd/src/main/assembly/web/flanders.html Flanders] 
+[https://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html Flanders] 
 grounds. 
 Your fantasy is the limit of possible templates.
 
