@@ -3,12 +3,6 @@
 
 = Get Started =
 
-Maybe another volunteer could bring the pattern browsers [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html diagonal]
-and 
-[http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html interleaved]
-to life. 
-Perhaps with [http://nl1.php.net/manual/en/function.passthru.php PHP passthru] or related functions. See the comment blocks in the source code of the pages.
-
 == Download and execute ==
 
 For now you have to follow the next steps:
