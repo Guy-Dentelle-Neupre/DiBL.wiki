@@ -18,7 +18,7 @@ Connecting the end nodes does not only mean moving them visually together, but a
 
 =  The tiled templates =
 
-The tiled templates add braid words (expressed as for example "tct") to stitches in pair traversal diagrams to turn thread diagrams into pair diagrams. 
+The tiled templates apply braid words (expressed as for example "tct") to stitches in pair traversal diagrams to turn thread diagrams into pair diagrams. 
 
 In the [http://web.uvic.ca/~vmi/papers/bridges2012.html old format] the stitches are obvious.  
 In the text files a tuple (a1,…, a8) with the values (1, 0,0,1,0,0,-1,-1) defines the diagram on the left, the value one is an incoming thread, minus one an outgoing thread. The position of a tuple in the matrix corresponds with the position of a tile in [https://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html template]. 
