@@ -2,13 +2,13 @@
 
 = Bobbin Lace Concepts =
 
-The most important concepts in the domain of bobbin lace making that spring to mind at first sight are: bobbins, pins, threads, pairs and stitches expressed in terms of cross and twist. Bobbins are related to threads, but only during the creation process. Pairs are not strictly a couple of two threads: they may stick together but also change partners.
+The most important concepts in the domain of bobbin lace making that spring to mind at first sight are: bobbins, pins, threads, pairs and stitches expressed in terms of cross and twist. Bobbins are related to threads, but only during the creation process. Pairs are not strictly a couple of two threads: the threads may stick together but also change partners.
 
-The essence of the process is making certain stitches with certain pairs/bobbins. Each cross and twist in his process is a term in a [http://mathworld.wolfram.com/BraidWord.html braid word] and thus the process implicitly defines the topology of a piece of lace. The geometry follows from the topology and the size+tolerance of each cross or twist. Pins control the tolerance. 
+The essence of the process is making certain stitches with certain pairs/bobbins. Each cross and twist in these stitches is a term in a [http://mathworld.wolfram.com/BraidWord.html braid word] and thus the process implicitly defines the topology of a piece of lace. The geometry follows from the topology and the size+tolerance of each cross or twist. Pins control the tolerance. 
 
 = The `BobbinWork` practice  =
 
-Without much knowledge about the braid theory at the time of implementation, some aspects are more or less applied in the [http://bobbinwork.googlecode.com BobbinWork] project. It builds a diagram by cloning stitches (and groups of stitches) in working order at specified spots/orientations with specified pairs. The objects  know about the start nodes and end nodes of the lines to render. While constructing the drawing a list keeps track of the end nodes (~ bobbins with a virtual zero length leash in case of a thread diagram, pairs in case of a pair diagram), when another stitch or group is added, the old end nodes and new start nodes are connected, and the new end nodes are placed back into the list. From a single data structure different views can be generated as shown below:
+Without much knowledge about the braid theory at the time of implementation, some aspects are more or less applied in the [http://bobbinwork.googlecode.com BobbinWork] project. It builds a diagram by cloning stitches (and groups of stitches) in working order at specified spots/orientations with specified pairs. The objects  know about the start nodes and end nodes of the lines to render. While constructing the drawing a list keeps track of the end nodes (~ bobbins with a virtual zero length leash in case of a thread diagram, pairs in case of a pair diagram), when another stitch or group is added, the old end nodes and new start nodes are connected, and the new end nodes are placed back into the list. A single data structure allows different views as shown below:
 
 http://bobbinwork.googlecode.com/svn/wiki/diagrams/snake-cloth-footside.jpg
 
