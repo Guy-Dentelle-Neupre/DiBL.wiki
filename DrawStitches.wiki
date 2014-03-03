@@ -1,0 +1,48 @@
+#summary Draw thread diagrams of stiches.
+<wiki:toc>
+= Draw thread diagrams of stiches =
+
+Regardless of the context, the figures below illustrates an approach to generate a thread diagram of a stitch from four nodes: 
+Divide outlines of two fat lines curves like a zipper into sections for each twist and cross, 
+then swap pairs of end nodes. 
+The context might be a generator of tiles for the templates, 
+or an interactive application that lets you control the shape of a stitch with a string and just two simple curves.
+
+Though usually stitches are symmetrical, the algorithm should allow different number of twists on each side. 
+Let's assume `ctc=clrc`, `l` meaning twist left pair and `r` meaning  twist right pair. 
+That gives us four letters for the string: t,c,l,r. 
+The string is in fact a 
+[http://mathworld.wolfram.com/BraidWord.html braid word] 
+written in a lace makers language.
+
+http://wiki.dibl.googlecode.com/git/DisectZip.png
+
+Number of nodes required from left to right:
+  * number of t's + l's 
+  * number of t's + l's + c's
+  * number of t's + r's + c's
+  * number of t's + r's
+
+
+= Exploring `InkScape` tools =
+
+Any bezier library might have tools that help to implement various subtasks of the drawing process. For the sake of a visual exploration we can start with `InkScape`.
+
+== Stroke to path ==
+
+The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Creating.html#Stroke-To-Path Stroke To Path] 
+function could be the first step in the drawing process: the outlines for the prototype.
+
+The function creates closed paths and gives no control over the number of smooth nodes along the curves, but there might be more under the hood.
+
+== Line Path Effect Knot ==
+
+The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-LivePathEffects-Knot.html Knot]
+effect could be the last step in the drawing process: 
+create gaps in lines that go behind others.
+
+Even if it wouldn't have been [http://wiki.dibl.googlecode.com/git/knot.svg buggy], 
+there is only a 50% chance it creates the proper gaps.
+Let us try 
+[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Stroke.html#Attributes-Stroke-Complex complex strokes] 
+with dark cores on top of brighter wider paths.
