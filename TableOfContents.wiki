@@ -10,8 +10,8 @@
     * [Annotations Conventions and Annotations].
     * [InputFiles Tiles and the matrix in input files].
   * Ideas
-    * [concepts Bobbin Lace concepts].
-    * [https://code.google.com/p/dibl/wiki/NewStitches#Thread_diagrams Drawing stitches] (to be revised).
+    * Bobbin Lace [concepts].
+    * [DrawStitches Draw] thread diagrams of stitches.
   * [HistoricalNotes Historical]
     * An online ground [http://dibl.googlecode.com/git/web/flanders/original.html generator] for Flanders.
     * Preliminary [http://wiki.dibl.googlecode.com./git/BobbinLaceDiagramTemplates.pdf design] thougths.
