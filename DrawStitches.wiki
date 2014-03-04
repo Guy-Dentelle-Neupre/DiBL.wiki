@@ -58,7 +58,7 @@ The image illustrates complex strokes.
 An original object defines the shape of the path.
 Two clones define the color and width.
 
-<a href="complexStroke.svg"><img src="ComlexStroke.png"/></a>
+<a href="http://wiki.dibl.googlecode.com/git/ComplexStroke.svg"><img src="http://wiki.dibl.googlecode.com/git/ComplexStroke.png"/></a>
 
 As long as groups are not in the way, 
 making manual adjustments with the node tool is as easy as without clones. 
