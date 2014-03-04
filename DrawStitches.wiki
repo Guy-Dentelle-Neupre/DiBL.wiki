@@ -2,6 +2,8 @@
 <wiki:toc>
 = Draw thread diagrams of stiches =
 
+== Assemble stitches ==
+
 Regardless of the context, the figures below illustrates an approach to generate a thread diagram of a stitch from four nodes: 
 Divide outlines of two fat lines curves like a zipper into sections for each twist and cross, 
 then swap pairs of end nodes. 
@@ -23,6 +25,9 @@ Number of nodes required from left to right:
   * number of t's + r's + c's
   * number of t's + r's
 
+== Morph stitches from a libary ==
+
+_not yet elaborated_
 
 = Exploring `InkScape` tools =
 
@@ -35,14 +40,27 @@ function could be the first step in the drawing process: the outlines for the pr
 
 The function creates closed paths and gives no control over the number of smooth nodes along the curves, but there might be more under the hood.
 
-== Line Path Effect Knot ==
+== Create Gaps ==
 
-The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-LivePathEffects-Knot.html Knot]
-effect could be the last step in the drawing process: 
+The last step in the drawing process: 
 create gaps in lines that go behind others.
 
-Even if it wouldn't have been [http://wiki.dibl.googlecode.com/git/knot.svg buggy], 
+=== Line Path Effect: Knot ===
+
+The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-LivePathEffects-Knot.html Knot]
+effect looks handy at first sight.
+But even if it wouldn't have been [http://wiki.dibl.googlecode.com/git/knot.svg buggy], 
 there is only a 50% chance it creates the proper gaps.
-Let us try 
-[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Stroke.html#Attributes-Stroke-Complex complex strokes] 
-with dark cores on top of brighter wider paths.
+
+=== Complex stroke ===
+
+The image illustrates complex strokes. 
+An original object defines the shape of the path.
+Two clones define the color and width.
+
+<a href="complexStroke.svg"><img src="ComlexStroke.png"/></a>
+
+As long as groups are not in the way, 
+making manual adjustments with the node tool is as easy as without clones. 
+Simply selecting all nodes of all objects: F2, CTRL-A
+The bounding boxes however may cause some clutter.
