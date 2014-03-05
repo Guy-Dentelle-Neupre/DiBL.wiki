@@ -2,17 +2,19 @@
 <wiki:toc>
 = Draw thread diagrams of stiches =
 
+The context of drawing a stitch might be a generator of tiles for the templates,
+or an interactive application that lets you control the shape of a stitch with a string and just two simple curves.
+The context should not matter much in how the thread view is generated.
+
 == Assemble stitches ==
 
-Regardless of the context, the figures below illustrates an approach to generate a thread diagram of a stitch from four nodes: 
-Divide outlines of two fat lines curves like a zipper into sections for each twist and cross, 
+The figures below illustrates an approach to generate a thread diagram of a stitch from four nodes:
+Divide outlines of two fat lines curves like a zipper into sections for each twist and cross,
 then swap pairs of end nodes. 
-The context might be a generator of tiles for the templates, 
-or an interactive application that lets you control the shape of a stitch with a string and just two simple curves.
 
-Though usually stitches are symmetrical, the algorithm should allow different number of twists on each side. 
-Let's assume `ctc=clrc`, `l` meaning twist left pair and `r` meaning  twist right pair. 
-That gives us four letters for the string: t,c,l,r. 
+Though usually stitches are symmetrical, the algorithm should allow different number of twists on each side.
+Let's assume `ctc=clrc`, `l` meaning twist left pair and `r` meaning  twist right pair 
+That gives us four letters for the string: t,c,l,r.
 The string is in fact a 
 [http://mathworld.wolfram.com/BraidWord.html braid word] 
 written in a lace makers language.
@@ -25,20 +27,30 @@ Number of nodes required from left to right:
   * number of t's + r's + c's
   * number of t's + r's
 
-== Morph stitches from a libary ==
+== Morph stitches from a library ==
 
-_not yet elaborated_
+The image below shows two types of views for about the most complex stitch with two pairs.
+The common stitches can be obtained from this stitch by removing crosses and/or twists at the top and/or bottom.
+
+The black framework in the middle corresponds with the locations of the nodes of the thread view.
+When the shape of a stitch would have to change to fit in, it should be enough to change the end nodes of the thread view.
+The thread view nodes on the black framework should move along, as shown on the right. 
+
+http://wiki.dibl.googlecode.com/git/ComplexStroke.svg
+
 
 = Exploring `InkScape` tools =
 
-Any bezier library might have tools that help to implement various subtasks of the drawing process. For the sake of a visual exploration we can start with `InkScape`.
+Any bezier library might have tools that help to implement various subtasks of the drawing process.
+For the sake of a visual exploration we can start with exploring `InkScape`.
 
 == Stroke to path ==
 
 The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Creating.html#Stroke-To-Path Stroke To Path] 
 function could be the first step in the drawing process: the outlines for the prototype.
 
-The function creates closed paths and gives no control over the number of smooth nodes along the curves, but there might be more under the hood.
+The function creates closed paths and gives no control over the number of smooth nodes along the curves,
+but there might be more under the hood.
 
 == Create Gaps ==
 
@@ -49,7 +61,7 @@ create gaps in lines that go behind others.
 
 The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-LivePathEffects-Knot.html Knot]
 effect looks handy at first sight.
-But even if it wouldn't have been [http://wiki.dibl.googlecode.com/git/knot.svg buggy], 
+But even if it wouldn't have been [http://wiki.dibl.googlecode.com/git/knot.svg buggy],
 there is only a 50% chance it creates the proper gaps.
 
 === Complex stroke ===
@@ -58,9 +70,13 @@ The image illustrates complex strokes.
 An original object defines the shape of the path.
 Two clones define the color and width.
 
-<a href="http://wiki.dibl.googlecode.com/git/ComplexStroke.svg"><img src="http://wiki.dibl.googlecode.com/git/ComplexStroke.png"/></a>
+http://wiki.dibl.googlecode.com/git/ComplexStroke.png
 
-As long as groups are not in the way, 
-making manual adjustments with the node tool is as easy as without clones. 
-Simply selecting all nodes of all objects: F2, CTRL-A
+As long as groups are not in the way,
+the shapes can be normally adjusted with the node tool
+by selecting all objects: F2, CTRL-A.
 The bounding boxes however may cause some clutter.
+
+Normal copy within a document does not work because the clones of the copy refer to the original.
+But a copy of a grouped stitch from/via another document works fine.
+
