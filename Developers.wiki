@@ -13,16 +13,17 @@ DiBL uses the [http://git-scm.com/book/ch5-1.html#Integration-Manager-Workflow i
 Eclipse is just one of the IDE's you can use. 
 
 Recommended plugin:
-  * [http://www.objectaid.com/ ObjectAid] to keep the [https://jo3pol-dibl.googlecode.com/git/doc/classes.png class diagram] up to date and use it for navigation.
+  * [http://www.objectaid.com/ ObjectAid] to keep the [https://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/doc/classes.png class diagram]
+up to date and use it for navigation.
 
 The following scenarios are intended for Eclipse users new to Git and/or Maven.
 
 == Git ==
 
-  * right click in the "git repositories" view and [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Repository_using_Copy_and_Paste paste] the URL of your public clone
-  * it will show up as the "origin" repository
-  * [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration add] the primary project with remote name "blessed" and URL https://code.google.com/p/dibl/
-  * you might want to add a password to the repositories
+  * Right click in the "git repositories" view and [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Repository_using_Copy_and_Paste paste] the URL of your public clone
+  * It will show up as the "origin" repository
+  * [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration Add] the primary project with remote name "blessed" and URL https://code.google.com/p/dibl/
+  * You might want to add a password to the repositories
   * The [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration staging view] is your friend to manage your commits.
 
 [https://code.google.com/p/dibl/feeds Stay posted] on changes in the project, fetch/pull/merge these changes from "blessed/master" before issuing a request to pull your changes back into the project.
@@ -31,16 +32,9 @@ The following scenarios are intended for Eclipse users new to Git and/or Maven.
 
 The git scenario describes how to obtain a local folder `dibl` containing the folders `.git` and `src` and the files `.gitignore` and `pom.xml`. The dibl project should not yet be in the project explorer. If it got there as a side effect of another cloning scenario, you might have to remove from the project explorer it and import it properly:
 
-  * file menu
-  * maven
-  * [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project]
-  * browse to the local dibl folder 
-  * check the maven project standalone/tiles/dibl-cmd and complete the import
-  * right click the imported project
-  * run as
-  * [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-menu.png maven build...]
-  * fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install".
-  * repeat the procedure for standalone/tiles/dibl-tools and standalone/grids/dibl-polar
+  * File menu - maven - [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project] - browse to the local dibl folder 
+  * Check the projects you are interested in
+  * Build the projects with the master build (its starts with the sub projects that create zip/tar.gz files to install) or build each project one by one. Anyway:  right click an imported project - run as - [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-menu.png maven build...] -  fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install".
 
 == Desired results ==
 
@@ -49,7 +43,7 @@ The screenshot below shows the desired result.
 http://wiki.dibl.googlecode.com/git/git-repo-view.png
 
 
-= API =
+= API for dibl-tiles =
 
 The API is the heart of the main class in the sub project dibl-cmd. It is also demonstrated with 
 [https://code.google.com/p/dibl/source/browse/stand-alone/tiles/dibl-tiles/src/test/java/dibl/ApiTest.java tests]. 

@@ -2,7 +2,17 @@
 
 <h1> Polar Grids </h1><wiki:toc />
 
-Most polar grids generate areas that are high on the inside and wide on the outside. This [https://code.google.com/p/dibl/source/browse?repo=default#git%2Fstandalone%2Fgrids%2Fdibl-polar proof of concept] generates a polar grid where the areas have all the same shape, only the size changes. It is a stripped version of the [https://code.google.com/p/bobbinwork/downloads/list BobbinWork] grid generator, ready to be ported as a py script for an `InkScape` extension.
+Most polar grids generate areas that are high on the inside and wide on the outside. With these grids the distance between the circles increases with the distance of the dots on the circles.
+
+= Install the tool =
+
+[http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html Veronika Irvine] 
+has crisp installation instructions for her lace extensions on Inkscape, 
+for the polar grids you should add  
+[https://dibl.googlecode.com/git/inkscape/src/main/assembly/dist/lace_polar.inx lace_polar.inx] 
+and
+[https://dibl.googlecode.com/git/inkscape/src/main/assembly/dist/lace_polar.py lace_polar.py] 
+to the Inkscape extensions folder.
 
 = Example =
 
@@ -42,3 +52,11 @@ From the mathematical rule:
 
 we can deduce:
 <img src="http://bobbinwork.googlecode.com/svn/wiki/images/GridMath/form4.gif" title="r_1 = \frac{ 2 * \pi * r * tan(b) }{ nr \ of \ segments }" alt="r_1 = \frac{ 2 * \pi * r * tan(b) }{ nr \ of \ segments }" align="absmiddle">
+
+= Java based versions =
+
+This Java/SVG based 
+[https://code.google.com/p/dibl/source/browse?repo=default#git%2Fstandalone%2Fgrids%2Fdibl-polar proof of concept]
+is a stripped version of the stand alone Java based 
+[https://code.google.com/p/bobbinwork/downloads/list BobbinWork] 
+grid generator.
