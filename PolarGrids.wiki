@@ -4,15 +4,15 @@
 
 Most polar grids generate areas that are high on the inside and wide on the outside. With these grids the distance between the circles increases with the distance of the dots on the circles.
 
-= Install =
+= Install the tool =
 
-See instructions by 
-[http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html Veronika Irvine], 
-add also 
+[http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html Veronika Irvine] 
+has crisp installation instructions for her lace extensions on Inkscape, 
+for the polar grids you should add  
 [https://dibl.googlecode.com/git/inkscape/src/main/assembly/dist/lace_polar.inx lace_polar.inx] 
 and
 [https://dibl.googlecode.com/git/inkscape/src/main/assembly/dist/lace_polar.py lace_polar.py] 
-to the Inkscape extensions folder
+to the Inkscape extensions folder.
 
 = Example =
 
