@@ -33,7 +33,8 @@ The image below shows two types of views for about the most complex stitch with 
 The common stitches can be obtained from this stitch by removing crosses and/or twists at the top and/or bottom.
 
 The black framework in the middle corresponds with the locations of the nodes of the thread view.
-When the shape of a stitch would have to change to fit in, it should be enough to change the end nodes of the thread view.
+When the shape of a stitch would have to change to fit in,
+ideally it should be enough to change the end nodes of the thread view.
 The thread view nodes on the black framework should move along, as shown on the right. 
 
 http://wiki.dibl.googlecode.com/git/ComplexStroke.svg
