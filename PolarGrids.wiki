@@ -16,20 +16,19 @@ to the Inkscape extensions folder.
 
 = Example =
 
-The example is generated with the following specifications:
-|| angle (degrees) || 45 || 60 ||
-|| dots per circle || 180 || 120 ||
-|| diameter (mm) || 160 || 103.026774 ||
-|| minimal diameter (mm) || 100 || 50 ||
-|| color || #FF9999 || #99FF99 ||
-|| dot size || 0.2 || 0.2 ||
+The generated dots are grouped per circle. When a circle of dots is selected, 
+the number of objects in the status bar equals the number of dots on the circle. 
+The properties of the group shows the diameter of the circle and the distance between the dots on the circle.
 
-The generated dots are grouped per circle. When a circle of dots is selected, the number of objects in the status bar equals the number of dots on the circle. The properties of the group shows the diameter of the circle and the distance between the dots on the circle.
-Think outside in. The actual diameter of an inner red circle of dots is used for the diameter for the green sets of circles. 
+Think outside in. 
+The red dots in the screenshot are generated with the default values.
+The actual diameter of the selected circle of red dots is pasted in the shown dialog for the green dots. 
+
+The ratio of dots between green and red is 2:3 that difference could for example be bridged with asymmetrical spiders: four legs on the inside, six on the outside.  
 
 http://wiki.dibl.googlecode.com/git/polar-example.png
 
-The ratio of dots between green and red is 2:3 that difference could for example be bridged with asymmetrical spiders: four legs on the inside, six on the outside.   
+ 
 
 = Math =
 
