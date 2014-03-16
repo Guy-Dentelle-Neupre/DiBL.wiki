@@ -4,9 +4,10 @@
 
 = Requirements =
 
-A development environment requires Java-6^+^, a Git client and a Maven client, standalone and/or integrated in an IDE.
+A development environment requires a Git client and a Maven client, standalone and/or integrated in an IDE. Some subprojects require Java-6^+^, the inkscape sub project requires an installed Inkscape instance.
 
 DiBL uses the [http://git-scm.com/book/ch5-1.html#Integration-Manager-Workflow integration manager workflow] for version control, you can create your public clone [https://code.google.com/p/dibl/source/clones here] or [https://code.google.com/p/dibl/source/checkout somewhere else].
+
 
 = Eclipse =
 
@@ -18,6 +19,7 @@ up to date and use it for navigation.
 
 The following scenarios are intended for Eclipse users new to Git and/or Maven.
 
+
 == Git ==
 
   * Right click in the "git repositories" view and [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Repository_using_Copy_and_Paste paste] the URL of your public clone
@@ -28,13 +30,15 @@ The following scenarios are intended for Eclipse users new to Git and/or Maven.
 
 [https://code.google.com/p/dibl/feeds Stay posted] on changes in the project, fetch/pull/merge these changes from "blessed/master" before issuing a request to pull your changes back into the project.
 
+
 == Maven ==
 
 The git scenario describes how to obtain a local folder `dibl` containing the folders `.git` and `src` and the files `.gitignore` and `pom.xml`. The dibl project should not yet be in the project explorer. If it got there as a side effect of another cloning scenario, you might have to remove from the project explorer it and import it properly:
 
   * File menu - maven - [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project] - browse to the local dibl folder 
   * Check the projects you are interested in
-  * Build the projects with the master build (its starts with the sub projects that create zip/tar.gz files to install) or build each project one by one. Anyway:  right click an imported project - run as - [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-menu.png maven build...] -  fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install".
+  * Build the projects with the master build (its starts with the sub projects that create zip/tar.gz files to install) or build each project one by one. Anyway:  right click an imported project - run as - [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-menu.png maven build...] -  fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install". Or use the command "`mvn clean install`".
+
 
 == Desired results ==
 
@@ -43,9 +47,25 @@ The screenshot below shows the desired result.
 http://wiki.dibl.googlecode.com/git/git-repo-view.png
 
 
+= JUnit tests =
+
+Many test are not much more than smoke tests if just executed. Visually examine the diagrams produced in the target folders. If they are different from the template, look like a diagram and don't have internal loose ends, they are usually OK.
+
+
+= Inkscape extensions =
+
+See http://wiki.inkscape.org/wiki/index.php/Script_extensions
+
+You might not want to copy the .inx and .py files between the Inkscape extension folder (the execution environment) and the local git repository of DiBL (the IDE environment). In a unix/OS-X environment you can create links from inkscpae files to git files with the command 
+{{{
+ln -s <git-file> <inkscape-file>
+}}}
+A change in a .inx file requires a restart of Inkscape, to test a change in a .py file, you can even keep the dialog open.
+
+
 = API for dibl-tiles =
 
-The API is the heart of the main class in the sub project dibl-cmd. It is also demonstrated with 
+The API is the heart of the main class in the sub project dibl-tiles. It is also demonstrated with 
 [https://code.google.com/p/dibl/source/browse/stand-alone/tiles/dibl-tiles/src/test/java/dibl/ApiTest.java tests]. 
 The idea in short is:
 {{{
@@ -60,9 +80,4 @@ if the resulting stitch/tuple combination exists as a
 [https://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#955 label]
 in the 
 [https://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#947 pile] 
-of stitches. This pile is more or less an equivalent of a stack of transparent cards of [http://mathartfun.com/shopsite_sc/store/html/FractalKnots/KnoTiles.html KnoTiles].
-
-
-= JUnit tests =
-
-Many test are not much more than smoke tests if just executed. Visually examine the diagrams produced in the target folders. If they are different from the template, look like a diagram and don't have internal loose ends, they are usually OK.
+of stitches. This pile is more or less a stack of tiles as illustrated by the logo of the project.
