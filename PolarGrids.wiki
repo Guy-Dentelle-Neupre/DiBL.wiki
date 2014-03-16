@@ -6,8 +6,9 @@ Most polar grids generate areas that are high on the inside and wide on the outs
 
 = Install the tool =
 
-[http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html Veronika Irvine] 
-has crisp installation instructions for her lace extensions on Inkscape, 
+Veronika Irvine has crisp 
+[http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html installation instructions] 
+for her lace extensions on Inkscape, 
 for the polar grids you should add  
 [https://dibl.googlecode.com/git/inkscape/src/main/assembly/dist/lace_polar.inx lace_polar.inx] 
 and
@@ -24,7 +25,9 @@ Think outside in.
 The red dots in the screenshot are generated with the default values.
 The actual diameter of the selected circle of red dots is pasted in the shown dialog for the green dots. 
 
-The ratio of dots between green and red is 2:3 that difference could for example be bridged with asymmetrical spiders: four legs on the inside, six on the outside.  
+The ratio of dots between green and red is 2:3 that difference could for example be bridged with 
+[http://wiki.dibl.googlecode.com/git/asym-spider.svg asymmetrical spiders]: 
+four legs on the inside, six on the outside.  
 
 http://wiki.dibl.googlecode.com/git/polar-example.png
 
