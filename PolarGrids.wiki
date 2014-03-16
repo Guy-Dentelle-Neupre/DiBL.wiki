@@ -25,7 +25,10 @@ Think outside in.
 The red dots in the screenshot are generated with the default values.
 The actual diameter of the selected circle of red dots is pasted in the shown dialog for the green dots. 
 
-The ratio of dots between green and red is 2:3 that difference could for example be bridged with 
+Also think reports. 
+For examlpe : if the desired design has fans along the outside,
+the number of pins for the grid needs to be a multitude of the number of footside spaces required for that fan.
+The ratio of dots between green and red in the exaple is 2:3 that difference could for example be bridged with 
 [http://wiki.dibl.googlecode.com/git/asym-spider.svg asymmetrical spiders]: 
 four legs on the inside, six on the outside.  
 
