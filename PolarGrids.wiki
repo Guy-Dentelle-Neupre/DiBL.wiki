@@ -2,7 +2,7 @@
 
 <h1> Polar Grids </h1><wiki:toc />
 
-Most polar grids generate areas that are high on the inside and wide on the outside. With these grids the distance between the circles increases with the distance of the dots on the circles.
+Most polar grids generate patterns of dots that are more dense near the middle of the circle and less dense near the outer edge. With these grids, the diameter of the concentric circles increases proportionally to the distance between dots along each circle.
 
 = Install the tool =
 
@@ -26,9 +26,9 @@ The red dots in the screenshot are generated with the default values.
 The actual diameter of the selected circle of red dots is pasted in the shown dialog for the green dots. 
 
 Also think reports. 
-For examlpe : if the desired design has fans along the outside,
-the number of pins for the grid needs to be a multitude of the number of footside spaces required for that fan.
-The ratio of dots between green and red in the exaple is 2:3 that difference could for example be bridged with 
+For example : if the desired design has fans along the outside,
+the number of pins for the grid needs to be a multiple of the number of footside spaces required for that fan.
+The ratio of dots between green and red in the example is 2:3 that difference could for example be bridged with 
 [http://wiki.dibl.googlecode.com/git/asym-spider.svg asymmetrical spiders]: 
 four legs on the inside, six on the outside.  
 
