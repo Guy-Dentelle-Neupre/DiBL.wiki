@@ -2,7 +2,7 @@
 
 <h1> Polar Grids </h1><wiki:toc />
 
-Most polar grids generate patterns of dots that are more dense near the middle of the circle and less dense near the outer edge. With these grids, the diameter of the concentric circles increases proportionally to the distance between dots along each circle.
+Most polar grids generate patterns of dots that are more dense near the middle of the circle and less dense near the outer edge. With these grids, the diameter of the concentric circles increases in proportion to the distance between dots along each circle.
 
 = Install the tool =
 
