@@ -6,7 +6,7 @@ Most polar grids generate patterns of dots that are more dense near the middle o
 
 = Install the tool =
 
-Veronika Irvine has crisp 
+Veronika Irvine has concise 
 [http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html installation instructions] 
 for her lace extensions on Inkscape, 
 for the polar grids you should add  
