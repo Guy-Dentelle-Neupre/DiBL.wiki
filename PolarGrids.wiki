@@ -23,7 +23,7 @@ The properties of the group shows the diameter of the circle and the distance be
 
 Think outside in. 
 The red dots in the screenshot are generated with the default values.
-The actual diameter of the selected circle of red dots is pasted in the shown dialog for the green dots. 
+The actual diameter of the selected circle of red dots is pasted in the shown dialog for the green dots. Thus the two grids fit smoothly together.
 
 Also think reports. 
 For example : if the desired design has fans along the outside,
