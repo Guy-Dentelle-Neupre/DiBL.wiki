@@ -17,7 +17,7 @@ and
 [https://dibl.googlecode.com/git/inkscape/src/main/assembly/dist/lace_polar.py lace_polar.py] 
 to the Inkscape extensions folder.
 
-= Example =
+= Usage Example =
 
 The generated dots are grouped per circle. 
 The screenshot has the second circle of red dots selected.
