@@ -51,6 +51,15 @@ http://wiki.dibl.googlecode.com/git/git-repo-view.png
 
 Many test are not much more than smoke tests if just executed. Visually examine the diagrams produced in the target folders. If they are different from the template, look like a diagram and don't have internal loose ends, they are usually OK.
 
+= Directory structure =
+
+The directory structure of the subprojects look like but don't yet exactly match the suggested 
+[https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html standard structure]. 
+Some of the projects have a folder src/main/assembly.
+These folder have a dist.xml file that packages compilation results and the rest of the assembly folder in a zip respective a tar.gz.
+This xml file may put the version number of the pom file in some of the files.
+So far, the created package are neither installers nor executables.
+So a wiki page and/or readme file should explain installation and execution.
 
 = Inkscape extensions =
 
