@@ -51,15 +51,16 @@ http://wiki.dibl.googlecode.com/git/git-repo-view.png
 
 Many test are not much more than smoke tests if just executed. Visually examine the diagrams produced in the target folders. If they are different from the template, look like a diagram and don't have internal loose ends, they are usually OK.
 
-= Directory structure =
+= Directory structure (assembly) =
 
 The directory structure of the subprojects look like but don't yet exactly match the suggested 
 [https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html standard structure]. 
 Some of the projects have a folder src/main/assembly.
 These folder have a dist.xml file that packages compilation results and the rest of the assembly folder in a zip respective a tar.gz.
 This xml file may put the version number of the pom file in some of the files.
-So far, the created package are neither installers nor executables.
-So a wiki page and/or readme file should explain installation and execution.
+So far, the created packages are neither installers nor executables.
+So a wiki page and/or readme file in te package should explain installation and execution.
+
 
 = Inkscape extensions =
 
@@ -70,6 +71,8 @@ You might not want to copy the .inx and .py files between the Inkscape extension
 ln -s <git-file> <inkscape-file>
 }}}
 A change in a .inx file requires a restart of Inkscape, to test a change in a .py file, you can even keep the dialog open.
+
+Suggestion for files related to a specific extension: put them in  subfolders of assembly/dist with the same name as the extension. 
 
 
 = API for dibl-tiles =
