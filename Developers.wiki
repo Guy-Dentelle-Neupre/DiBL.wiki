@@ -14,8 +14,7 @@ DiBL uses the [http://git-scm.com/book/ch5-1.html#Integration-Manager-Workflow i
 Eclipse is just one of the IDE's you can use. 
 
 Recommended plugin:
-  * [http://www.objectaid.com/ ObjectAid] to keep the [https://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/doc/classes.png class diagram]
-up to date and use it for navigation.
+  * [http://www.objectaid.com/ ObjectAid] to keep the [https://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/doc/classes.png class diagram] up to date and use it for navigation.
 
 The following scenarios are intended for Eclipse users new to Git and/or Maven.
 
@@ -55,7 +54,8 @@ Many test are not much more than smoke tests if just executed. Visually examine 
 
 The directory structure of the subprojects look like but don't yet exactly match the suggested 
 [https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html standard structure]. 
-Some of the projects have a folder src/main/assembly.
+
+Note that some of the projects have a folder src/main/assembly.
 These folder have a dist.xml file that packages compilation results and the rest of the assembly folder in a zip respective a tar.gz.
 This xml file may put the version number of the pom file in some of the files.
 So far, the created packages are neither installers nor executables.
@@ -72,8 +72,17 @@ ln -s <git-file> <inkscape-file>
 }}}
 A change in a .inx file requires a restart of Inkscape, to test a change in a .py file, you can even keep the dialog open.
 
-Suggestion for files related to a specific extension: put them in  subfolders of assembly/dist with the same name as the extension. 
+Suggestion for files related to a specific extension: repeat the extension name in the assembly/dist tree. 
 
+= Publish deliverables =
+
+  * remove -SNAPSHOT from the project version in the pom file
+  * build the project
+  * copy the zip / tar.gz to the git repository`*` of code.google.com/p/dibl.download/, move previous versions into the older-versions folder
+  * increase the version number in the pom file and restore the -SNAPSHOT suffix
+  * push the changes to the dibl and dibl.download repositories
+
+`*`: Sadly both github and googlecode terminated their download facilities and the source forge download turned into an ad-trap
 
 = API for dibl-tiles =
 
