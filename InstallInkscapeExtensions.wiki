@@ -1,6 +1,6 @@
 #summary Install Inkscape extensions
 
-<h1>DiBL's Inkscape extensions</h1>
+<h1>Install DiBL's Inkscape extensions</h1>
 
 The home page of the project lists a few Inkscape extension. This page explains how to install them. The home page links to descriptions of the individual tools.
 
