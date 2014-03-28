@@ -1,9 +1,9 @@
 #summary Add new stitches to a template.
 #sidebar TableOfContents
 
-<h1>Add new stitches to a template.</h1>
+<h1>Extend the palette of stitches for a template.</h1>
 
-The logo illustrates how templates create diagrams from tiles. 
+The project logo illustrates how templates create diagrams from tiles. 
 Each tile depicts one stitch. 
 Each template has a "pile" of tiles. 
 The application uses the text files of pair traversal patterns
@@ -93,7 +93,9 @@ So let us try to generate them.
 
 <a href="http://wiki.dibl.googlecode.com/git/automated.svg"><img align="right" src="http://wiki.dibl.googlecode.com/git/automated.png"/></a>
 
-== Color coded diagrams ==
+Thoughts on generating tiled stitches for thread diagrams are explored [https://code.google.com/p/dibl/wiki/DrawStitches here]
+
+== Tiles for color coded diagrams ==
 
 Generating tiles for tc, tct and tctc are quite simple:
 draw two lines starting at grid nodes a1-a5 and ending at nodes a5-a1,
@@ -119,16 +121,6 @@ The algorithm has some sloppy results for torchon stitches: threads along the wr
 
 http://wiki.dibl.googlecode.com/git/automated-skecth.png
 
-== Thread diagrams ==
-
-The figures below illustrate an approach to generate thread diagrams of stitches: 
-divide two fat lines into sections for each twist and cross.
-Though usually stitches are symmetrical, 
-the algorithm should allow different number of twists on each side. 
-The test method [https://code.google.com/p/dibl/source/browse/standalone/tiles/dibl-tools/src/test/java/dibl/tools/TileTest.java preProtoTiles] tries to generate the fat lines.
-See also this [http://pomax.github.io/bezierinfo/#reordering Primer on Bézier Curves]
-
-http://wiki.dibl.googlecode.com/git/DisectZip.png
 
 == Add generated stitches to a template ==
 

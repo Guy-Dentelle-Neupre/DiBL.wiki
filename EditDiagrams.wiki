@@ -1,54 +1,90 @@
 #summary Editing a generated diagram.
 #sidebar TableOfContents
 
-<h1> Edit the diagrams </h1>
+<h1> Edit the tiled templates </h1>
+
+The tiled templates are designed in SVG format. 
+You can view this format with most modern browsers and many vector editors support the format. 
+The templates may have some [http://inkscape.org/ Inkscape] specific properties.
+An excellent resource for using Inkscape is the [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/ Inkscape Manual] by Tav Mjong.
+This page concentrates on specific properties of the tiled templates.
+Most of the instructions rely on the result of the previous one.
+Changing the angle can be don any time.
+
 <wiki:toc max_depth="2" />
 
-== SVG format ==
-
-This pages discusses editing diagrams saved in SVG format. You can view this format with most modern browsers. 
-General overview of [http://caniuse.com/#search=svg SVG support in browsers][http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png]. Some observations from tests:
-  * Safari 6.0.5 omits the interesting part of the diagram. It looks like it does not support clones of clones ('clone' is `InkScape` termonology for 'use' elements in SVG)
-  * Occasionally not all stitches are rendered by `FireFox`, refresh the page to try again.
-
-== Editors ==
-
-The details of the instructions below are written for `InkScape`. Other editors might have slightly different procedures.
-
-|| *Editor* || || *test results* ||
-|| [http://dia-installer.de/ DIA]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || - || shows rubbish ||
-|| [http://inkscape.org/ InkScape]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || X || ||
-|| [http://code.google.com/p/svg-edit/ SVG-edit]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png demo version 6 || - || too slow in `FireFox` 23.0.1  ||
-|| [http://en.wikipedia.org/wiki/Comparison_of_vector_graphics_editors#General_information others]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || ? || please let us now ||
-
-== Change the grid angle ==
+= Change the grid angle =
 
 To change the angle of the grid, just squeeze the diagram.
 
-== Pick out parts ==
 
-Selecting a portion from a diagram for reuse in another SVG-image requires a little preparation. Adjusting all lines at once via the base tile will not be possible after applying this procedure.
+=  Get rid of the background =
 
-  * First delete the pale background of the base tile. This background complicates selecting individual components of the result.
-  * Then unlink clones, you might want to ungroup too.  You can select everything with CTRL-A and then repeat a mix of ALT-SHIFT-D (unlink) and CTRL-U (ungroup). Keep an eye on the notification region at the bottom. It tells when you had nothing selected to unlink or ungroup.
+Without the background is is easier to select other objects.
+To get rid of the background, first right click the "base tile", enter the group, click the background again.
+The status line should now should say "_rectangle_ in layer _base tile_". Delete it.
+In the status line, open the spinner to return to _layer 1_, or click some object outside the base tile.
 
-== Straighten the lines ==
 
-Threads might not look very properly tensioned. That was the price to pay for the technique of composing a diagram with pre-drawn stitches: The ends need to meet at fixed points. 
+= Apply tension to the threads =
+
+Threads might not look very properly tensioned. 
+That was the price to pay for the technique of composing a diagram as a jigsaw puzzle with pre-drawn stitches on tiles: 
+The ends need to meet at fixed points at the edge of the tiles. 
 
 You can correct the lines for the whole diagram by just adjusting the base tile at the bottom of the page.
   * Unlink the cloned stitches in base tile: right-click the base tile to enter the group, select all with CTRL-A, unlink with ALT-SHIFT-D.
   * Make the background shape darker to reveal the dots that create the gaps in the lines in the background.
   * Adjust the lines and move the dots to keep them at the shifted intersections. You can do most with the [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Anatomy.html tool] 'edit path by nodes (F2)'. Just to move the dots switch to 'Select and transform objects (F1)'. Snap to cusp nodes helps to make ends meet, otherwise snapping is contra-productive during this procedure.
 
-See also this issue 2 on connectors
 
-== Color a thread ==
+=  Get rid of the clones and groups =
+
+Start with deleting the building blocks below the big diagram. 
+Then ungroup everything: _edit - select all_ (or CTRL-A) then at least three times _object - ungroup_ (or CTRL-U). 
+As a result the diagram should look as shown in close up on the right.
+The clutter of bounding boxes shows that each dot and line segment is selected as an individual object.
+
+
+= Apply color to the threads =
+
+<img align="right" src="http://wiki.dibl.googlecode.com/git/TilesUngrouped.png">
+
 The main purpose of the thread diagrams is to examine how individual threads run through the lace. 
-It would be great to have an SVG-editor that can select a complete line at once via a single segment 
-or apply the style of the selected element to the rest of the thread. 
-If not available, you might prefer traditional tracing above selection segments one by one as shown below.
+A different color and/or width for individual threads makes this research easier. 
 
-http://wiki.dibl.googlecode.com/git/SelectThread.png
+Applying thread styles is made easier with an Inkscape plugin. 
+Veronika Irvine has concise 
+[http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html installation instructions] 
+for her lace extensions on Inkscape, 
+for the polar grids you should add  
+[https://dibl.googlecode.com/git/inkscape/src/main/assembly/dist/lace_thread_style.inx lace_thread_style.inx] 
+and
+[https://dibl.googlecode.com/git/inkscape/src/main/assembly/dist/lace_thread_style.py lace_thread_style.py] 
+to the Inkscape extensions folder.
 
-Hint for plug-in/extension developers: Many SVG-editors have some snapping function. So under the hood there must be some procedure to detect objects near an endpoint of a selected object. Such procedures could be used for the desired functionality.
+The tiled templates make heavy use of clones and groups, 
+we should get rid of them before we can use the tool. 
+In the crowded diagram, selecting a segment of a thread is easier with the node tool (F2), 
+it briefly highlights the segment under the mouse.
+The screenshot below shows two changed threads and 
+a segment prepared to paint the rest of the thread green.
+The opened menu shows how to get the dialog. 
+You can keep the dialog open while selecting another segment.
+
+http://wiki.dibl.googlecode.com/git/ColorTiledThread.png
+
+
+= SVG editors and browser experience =
+
+General overview of [http://caniuse.com/#search=svg SVG support in browsers][http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png]. Some observations from tests:
+  * Safari 6.0.5 omits the interesting part of the diagram. It looks like it does not support clones of clones ('clone' is `InkScape` terminology for 'use' elements in SVG)
+  * Occasionally not all stitches are rendered by `FireFox`, refresh the page to try again.
+
+Other editors might have slightly different procedures.
+
+|| *Editor* || || *test results* ||
+|| [http://dia-installer.de/ DIA]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || - || shows rubbish ||
+|| [http://inkscape.org/ InkScape]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || X || ||
+|| [http://code.google.com/p/svg-edit/ SVG-edit]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png demo version 6 || - || too slow in `FireFox` 23.0.1  ||
+|| [http://en.wikipedia.org/wiki/Comparison_of_vector_graphics_editors#General_information others]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || ? || please let us now ||

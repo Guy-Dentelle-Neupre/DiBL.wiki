@@ -5,7 +5,7 @@
     * [Install Install and execute].
     * [EditDiagrams Edit a diagram].
     * [NoInterleaved Why no interleaved patterns?].
-    * [NewStitches Create new stitches].
+    * [NewStitches Extend a palette of stitches].
     * [NewTemplates Create new templates].
     * [Annotations Conventions and Annotations].
     * [InputFiles Tiles and the matrix in input files].

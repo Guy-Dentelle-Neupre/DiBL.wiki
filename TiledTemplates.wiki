@@ -27,31 +27,13 @@ Your fantasy is the limit of possible templates.
 
 == Project status ==
 
-Below the two mayor ones of the 
-[https://code.google.com/p/dibl/issues/list issues] 
-to be implemented. 
-Mayor at least in the  effectiveness of the application, 
-but probably also in the complexity of the code.
-
-*Palette of Stitches*<br>
 Each template requires a set of tiles with all subtle variations of stitches.
-Creating them by hand is quite error prone, 
-so only a limited set is available yet.
+Only a limited set is available yet.
 For Flanders grounds only the three traditional stitches for thread diagrams are available,
 for diagonal traversal patterns six color coded stitches and two thread stitches are available and for interleaved patterns only color coded stitches are available.
-More stitches would allow more variations of paths for individual threads through a ground.<br>
-Implementation of automatically 
-[https://code.google.com/p/dibl/wiki/NewStitches#Thread_diagrams generated stitches] 
-can complete the palette of stitches to choose from. In theory this code needs to run just once. Therefore a perfect algorithm is not required, once the bulk of the error prone work is done, manual adjustment can improve the aesthetic aspects and correct a few exceptions to the rules.
 
-*Thread color and size*<br>
-In black-and-white diagrams, it is hard to follow individual paths of threads. 
-Different colors for individual threads solves that.
-Simplifying the process of [https://code.google.com/p/dibl/wiki/EditDiagrams#Color_a_thread changing the color] would be an asset. 
-As this function might have its use outside the lace-world too,  
-it might be a candidate for a plugin for a SVG editors.
-Implementation within the stand-alone DiBL application you would also require unlinking clones. 
-An editor like `InkScape` already has an unlink function.
- 
-== Feedback and volunteers ==
-Feedback and questions are much appreciated: it helps to make everything easier to read and use. Volunteers to review, improve and extend the wiki-pages and code are welcome too.
+More stitches would allow more variations of paths for individual threads through a ground.
+Extending the palete of stitches by hand is quite error prone.
+Implementation of automatically 
+[https://code.google.com/p/dibl/wiki/DrawStitches generated stitches] 
+might help to complete the palette of stitches to choose from. In theory this code needs to run just once. Therefore a perfect algorithm is not required, once the bulk of the error prone work is done, manual adjustment can improve the aesthetic aspects and correct a few exceptions to the rules.
