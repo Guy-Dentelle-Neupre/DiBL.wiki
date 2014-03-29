@@ -1,4 +1,5 @@
-_Right-click links to show them in another tab or window._
+#summary Overview of available tools
+
   * Offline generators of tiled templates (based on svg / java) for thread views or pair views of 
     * [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html Flanders grounds]
     * working diagrams of [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html diagonal] / [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html interleaved] pair traversal patterns
