@@ -2,13 +2,16 @@
 
 <h1>Install DiBL's Inkscape extensions</h1>
 
-The home page of the project lists a few Inkscape extension. This page explains how to install them. The home page links to descriptions of the individual tools.
+The home page of the project lists a few Inkscape extension. 
+This page explains how to install them. 
 
 <wiki:toc/>
 
 = Install Inkscape =
 
-Inkscape is a free, open source drawing tool that runs on Windows, Mac OS X and Linux. It is very similar to Adobe Illustrator. You can download Inkscape from the following website: 
+Inkscape is a free, open source drawing tool that runs on Windows, Mac OS X and Linux. 
+It is very similar to Adobe Illustrator. 
+You can download Inkscape from the following website: 
 [http://www.inkscape.org/en/download/ www.inkscape.org]
 
 Note: If you are using Mac OS X Mountain Lion (10.8) or higher, you will need to take some 
@@ -44,9 +47,15 @@ Location of the extension folder:
 || Mac OS X       || /Applications/Inkscape.app/Contents/Resources/extensions ||
 
 For more information, consult the 
-[http://wiki.inkscape.org/wiki/index.php/Script_extensions#Installing Inkscape Extensions wiki page]. For more extensions consult the [http://wiki.inkscape.org/wiki/index.php/Extension_repository repository].
+[http://wiki.inkscape.org/wiki/index.php/Script_extensions#Installing Inkscape Extensions wiki page]. 
+For more extensions consult the [http://wiki.inkscape.org/wiki/index.php/Extension_repository repository].
 
 
 = Launch the tools =
 
-When you start Inkscape, if the lace tool extensions are installed correctly you should see a menu called "Bobbin Lace" under the main "Extensions" menu. Under the "Bobbin Lace" menu you will see an option for each pair of the intalled inx/py files.
+When you start Inkscape, if the lace tool extensions are installed correctly 
+you should see a menu called "Bobbin Lace" under the main "Extensions" menu. 
+Under the "Bobbin Lace" menu you will see an option for each pair of the intalled inx/py files.
+The [http://dibl.googlecode.com home page] links to descriptions of the individual items.
+
+http://wiki.dibl.googlecode.com/git/LaunchInkscapeExtensions.png
