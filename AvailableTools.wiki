@@ -1,6 +1,6 @@
 #summary Overview of available tools
 
-  * Offline generators of tiled templates (implementation based on svg / java) for thread views or pair views of 
+  * Offline generators of tiled templates alias working diagrams (implementation based on svg / java) of 
     * [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html Flanders grounds]
     * working diagrams of [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html diagonal] / [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html interleaved] pair traversal patterns
   * Inkscape extensions ([http://code.google.com/p/dibl/wiki/InstallInkscapeExtensions installation instructions], implementation based on svg / python based)
