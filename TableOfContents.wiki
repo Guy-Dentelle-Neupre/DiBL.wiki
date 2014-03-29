@@ -1,5 +1,13 @@
 #summary Table Of Contents alias Sidebar of the wiki pages
 
+  * Guidelines for [https://code.google.com/p/dibl/wiki/Developers developers] 
+  * Ideas
+    * Bobbin Lace [concepts].
+    * [DrawStitches Draw] thread diagrams of stitches.
+  * [HistoricalNotes Historical]
+    * An online ground [http://dibl.googlecode.com/git/web/flanders/original.html generator] for Flanders.
+    * Preliminary [http://wiki.dibl.googlecode.com./git/BobbinLaceDiagramTemplates.pdf design] thougths.
+    * Tiled templates [ComparedWithBobbinwork compared] with the abandoned Bobbinwork.
   * [TiledTemplates Tiled templates]
     * [Install Install and execute].
     * [EditDiagrams Edit a diagram].
@@ -8,11 +16,3 @@
     * [NewTemplates Create new templates].
     * [Annotations Conventions and Annotations].
     * [InputFiles Tiles and the matrix in input files].
-  * Ideas
-    * Bobbin Lace [concepts].
-    * [DrawStitches Draw] thread diagrams of stitches.
-  * [HistoricalNotes Historical]
-    * An online ground [http://dibl.googlecode.com/git/web/flanders/original.html generator] for Flanders.
-    * Preliminary [http://wiki.dibl.googlecode.com./git/BobbinLaceDiagramTemplates.pdf design] thougths.
-    * Tiled templates [ComparedWithBobbinwork compared] with the abandoned Bobbinwork.
-  * Guidelines for [https://code.google.com/p/dibl/wiki/Developers developers] 
