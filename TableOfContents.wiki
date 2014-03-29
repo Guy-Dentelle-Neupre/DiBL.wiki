@@ -1,3 +1,5 @@
+#summary Table Of Contents alias Sidebar of the wiki pages
+
   * Grids
     * [PolarGrids polar]
   * [TiledTemplates Tiled templates]
