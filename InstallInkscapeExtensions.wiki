@@ -55,7 +55,7 @@ For more extensions consult the [http://wiki.inkscape.org/wiki/index.php/Extensi
 
 When you start Inkscape, if the lace tool extensions are installed correctly 
 you should see a menu called "Bobbin Lace" under the main "Extensions" menu. 
-Under the "Bobbin Lace" menu you will see an option for each pair of the intalled inx/py files.
+Under the "Bobbin Lace" menu you will see an option for each pair of the installed inx/py files.
 The [http://dibl.googlecode.com home page] links to descriptions of the individual items.
 
 http://wiki.dibl.googlecode.com/git/LaunchInkscapeExtensions.png
