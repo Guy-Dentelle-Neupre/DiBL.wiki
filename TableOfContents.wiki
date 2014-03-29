@@ -1,4 +1,3 @@
-#labels Featured
   * Grids
     * [PolarGrids polar]
   * [TiledTemplates Tiled templates]
