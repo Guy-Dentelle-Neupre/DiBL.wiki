@@ -54,7 +54,7 @@ In the text files a tuple (a1,…, a8) with the values (1, 0,0,1,0,0,-1,-1)
 defines the diagram on the left, 
 the value one is an incoming thread, 
 minus one an outgoing thread. 
-The position of a tuple in the matrix corresponds with the position of a tile in [https://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html template]. 
+The position of a tuple in the matrix corresponds with the position of a tile in [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html template]. 
 
 In the [http://web.archive.org/web/20140302183334/http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html new format] 
 shown on the right, two lines are defined per stitch that leave a stitch. 
