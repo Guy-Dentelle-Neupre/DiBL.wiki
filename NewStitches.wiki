@@ -93,7 +93,7 @@ So let us try to generate them.
 
 <a href="http://wiki.dibl.googlecode.com/git/automated.svg"><img align="right" src="http://wiki.dibl.googlecode.com/git/automated.png"/></a>
 
-Thoughts on generating tiled stitches for thread diagrams are explored [https://code.google.com/p/dibl/wiki/DrawStitches here]
+Thoughts on generating tiled stitches for thread diagrams are explored [http://code.google.com/p/dibl/wiki/DrawStitches here]
 
 == Tiles for color coded diagrams ==
 
@@ -117,7 +117,7 @@ is sketched below, you can examine the control points with the specified coordin
 [http://wiki.dibl.googlecode.com/git/automated.svg svg variant] 
 in an appropriate editor. 
 The algorithm has some sloppy results for torchon stitches: threads along the wrong side of the pin, threads going through the pin respectively too much crossings. All 
-[https://dibl.googlecode.com/git-history/88da7f94e98da1b4f2e767d9a949d9860d389d21/dibl-tools/src/test/resources/tiles.svg examples here].
+[http://dibl.googlecode.com/git-history/88da7f94e98da1b4f2e767d9a949d9860d389d21/dibl-tools/src/test/resources/tiles.svg examples here].
 
 http://wiki.dibl.googlecode.com/git/automated-skecth.png
 
