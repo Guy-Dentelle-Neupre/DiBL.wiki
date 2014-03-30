@@ -1,4 +1,4 @@
-#summary Gadget attempt tried on the home page
+#summary testing Gadgets intended for the home page
 
 
 || [http://code.google.com/p/dibl/wiki/AvailableTools with comments] - _right-click on the links below to show them in another tab or window._ <wiki:gadget url="http://wiki.dibl.googlecode.com/git/AvailableTools.xml" height="280" width="625" border="0" /> ||
