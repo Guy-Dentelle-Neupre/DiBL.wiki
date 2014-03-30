@@ -6,7 +6,7 @@
 
 A development environment requires a Git client and a Maven client, standalone and/or integrated in an IDE. Some subprojects require Java-6^+^, the inkscape sub project requires an installed Inkscape instance.
 
-DiBL uses the [http://git-scm.com/book/ch5-1.html#Integration-Manager-Workflow integration manager workflow] for version control, you can create your public clone [https://code.google.com/p/dibl/source/clones here] or [https://code.google.com/p/dibl/source/checkout somewhere else].
+DiBL uses the [http://git-scm.com/book/ch5-1.html#Integration-Manager-Workflow integration manager workflow] for version control, you can create your public clone [http://code.google.com/p/dibl/source/clones here] or [http://code.google.com/p/dibl/source/checkout somewhere else].
 
 
 = Eclipse =
@@ -14,7 +14,7 @@ DiBL uses the [http://git-scm.com/book/ch5-1.html#Integration-Manager-Workflow i
 Eclipse is just one of the IDE's you can use. 
 
 Recommended plugin:
-  * [http://www.objectaid.com/ ObjectAid] to keep the [https://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/doc/classes.png class diagram] up to date and use it for navigation.
+  * [http://www.objectaid.com/ ObjectAid] to keep the [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/doc/classes.png class diagram] up to date and use it for navigation.
 
 The following scenarios are intended for Eclipse users new to Git and/or Maven.
 
@@ -23,11 +23,11 @@ The following scenarios are intended for Eclipse users new to Git and/or Maven.
 
   * Right click in the "git repositories" view and [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Repository_using_Copy_and_Paste paste] the URL of your public clone
   * It will show up as the "origin" repository
-  * [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration Add] the primary project with remote name "blessed" and URL https://code.google.com/p/dibl/
+  * [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration Add] the primary project with remote name "blessed" and URL http://code.google.com/p/dibl/
   * You might want to add a password to the repositories
   * The [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration staging view] is your friend to manage your commits.
 
-[https://code.google.com/p/dibl/feeds Stay posted] on changes in the project, fetch/pull/merge these changes from "blessed/master" before issuing a request to pull your changes back into the project.
+[http://code.google.com/p/dibl/feeds Stay posted] on changes in the project, fetch/pull/merge these changes from "blessed/master" before issuing a request to pull your changes back into the project.
 
 
 == Maven ==
@@ -53,7 +53,7 @@ Many test are not much more than smoke tests if just executed. Visually examine 
 = Directory structure (assembly) =
 
 The directory structure of the subprojects look like but don't yet exactly match the suggested 
-[https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html standard structure]. 
+[http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html standard structure]. 
 
 Note that some of the projects have a folder src/main/assembly.
 These folder have a dist.xml file that packages compilation results and the rest of the assembly folder in a zip respective a tar.gz.
@@ -87,7 +87,7 @@ Suggestion for files related to a specific extension: repeat the extension name 
 = API for dibl-tiles =
 
 The API is the heart of the main class in the sub project dibl-tiles. It is also demonstrated with 
-[https://code.google.com/p/dibl/source/browse/stand-alone/tiles/dibl-tiles/src/test/java/dibl/ApiTest.java tests]. 
+[http://code.google.com/p/dibl/source/browse/stand-alone/tiles/dibl-tiles/src/test/java/dibl/ApiTest.java tests]. 
 The idea in short is:
 {{{
 new TemplateDoc(inputStream).replaceBoth(stitches, tuples).write(outputStream);
@@ -96,9 +96,9 @@ But you can also replace just the stitches, replacing just
 [http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]
 is not implemented.
 A node in a diagram is only 
-[https://code.google.com/p/dibl/wiki/Annotations?ts=1383847690&updated=Annotations#Replacing replaced] 
+[http://code.google.com/p/dibl/wiki/Annotations?ts=1383847690&updated=Annotations#Replacing replaced] 
 if the resulting stitch/tuple combination exists as a 
-[https://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#955 label]
+[http://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#955 label]
 in the 
-[https://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#947 pile] 
+[http://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#947 pile] 
 of stitches. This pile is more or less a stack of tiles as illustrated by the logo of the project.
