@@ -1,6 +1,6 @@
 #summary Table Of Contents alias Sidebar of the wiki pages
 
-  * Guidelines for [https://code.google.com/p/dibl/wiki/Developers developers] 
+  * Guidelines for [http://code.google.com/p/dibl/wiki/Developers developers] 
   * Ideas
     * Bobbin Lace [concepts].
     * [DrawStitches Draw] thread diagrams of stitches.
