@@ -6,16 +6,7 @@ Polar grids generate patterns of dots that are more dense near the middle of the
 
 <wiki:toc />
 
-= Install the tool =
-
-Veronika Irvine has concise 
-[http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html installation instructions] 
-for her lace extensions on Inkscape, 
-for the polar grids you should add  
-[https://dibl.googlecode.com/git/inkscape/src/main/assembly/dist/lace_polar.inx lace_polar.inx] 
-and
-[https://dibl.googlecode.com/git/inkscape/src/main/assembly/dist/lace_polar.py lace_polar.py] 
-to the Inkscape extensions folder.
+[http://code.google.com/p/dibl/wiki/InstallInkscapeExtensions installation instructions] 
 
 = Usage Example =
 
