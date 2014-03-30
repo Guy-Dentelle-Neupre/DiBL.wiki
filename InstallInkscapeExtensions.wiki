@@ -44,11 +44,11 @@ Location of the extension folder:
 || Windows        || C:\Program Files\Inkscape\share\extensions ||
 || Windows 64 bit || C:\Program Files (x86)\Inkscape\share\extensions ||
 || Linux          || /usr/share/inkscape/extensions ||
-|| Mac OS X       || /Applications/Inkscape.app/Contents/Resources/extensions ||
+|| Mac OS X       || /Applications/Inkscape.app/Contents/Resources/extensions <br> With the Finder: <br> - applications <br> - right-click Inkscape <br> - show contents <br> - drill down to Resources/extensions ||
 
 For more information, consult the 
 [http://wiki.inkscape.org/wiki/index.php/Script_extensions#Installing Inkscape Extensions wiki page]. 
-For more extensions consult the [http://wiki.inkscape.org/wiki/index.php/Extension_repository repository].
+For more extensions consult the [http://wiki.inkscape.org/wiki/index.php/Extension_repository repository page].
 
 
 = Launch the tools =
