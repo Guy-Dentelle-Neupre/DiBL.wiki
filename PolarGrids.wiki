@@ -59,7 +59,7 @@ we can deduce:
 = Java based versions =
 
 This Java/SVG based 
-[https://code.google.com/p/dibl/source/browse?repo=default#git%2Fstandalone%2Fgrids%2Fdibl-polar proof of concept]
+[http://code.google.com/p/dibl/source/browse?repo=default#git%2Fstandalone%2Fgrids%2Fdibl-polar proof of concept]
 is a stripped version of the stand alone Java based 
-[https://code.google.com/p/bobbinwork/downloads/list BobbinWork] 
+[http://code.google.com/p/bobbinwork/downloads/list BobbinWork] 
 grid generator.
