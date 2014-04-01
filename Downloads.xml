@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?> 
 <Module>
   <ModulePrefs title="Table Of Content alias Sidebar of the wikipages" />
-  <Content type="url" href="http://download.dibl.googlecode.com/git/" />
+  <Content type="url" href="//download.dibl.googlecode.com/git/" />
 </Module>
