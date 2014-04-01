@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?> 
 <Module>
   <ModulePrefs title="Table Of Content alias Sidebar of the wikipages" />
-  <Content type="url" href="http://code.google.com/p/dibl/wiki/TableOfContents?show=content" />
+  <Content type="url" href="TableOfContents?show=content" />
 </Module>
