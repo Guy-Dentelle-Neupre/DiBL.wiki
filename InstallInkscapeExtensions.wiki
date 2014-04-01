@@ -24,13 +24,13 @@ in order to make Inkscape work.
 [http://download.dibl.googlecode.com/git/ Download]
 the latest dibl-inscape file that matches you system:
 
-|| windows || .zip ||
-|| other systems  || .tar.gz ||
+|| windows || `.zip` ||
+|| other systems  || `.tar.gz` ||
 
 The download contains a folder with input files and pairs of the following types of files: 
 
-  * lace_XXX.inx
-  * lace_XXX.py
+  * `lace_XXX.inx`
+  * `lace_XXX.py`
 
 
 = Install the extensions =
@@ -41,10 +41,10 @@ place the inx/py pairs of files in the Inkscape extensions folder.
 You may need administrators rights for the latter.
 Location of the extension folder:
 
-|| Windows        || C:\Program Files\Inkscape\share\extensions ||
-|| Windows 64 bit || C:\Program Files (x86)\Inkscape\share\extensions ||
-|| Linux          || /usr/share/inkscape/extensions ||
-|| Mac OS X       || /Applications/Inkscape.app/Contents/Resources/extensions <br> With the Finder: <br> - applications <br> - right-click Inkscape <br> - show contents <br> - drill down to Resources/extensions ||
+|| Windows        || `C:\Program Files\Inkscape\share\extensions` ||
+|| Windows 64 bit || `C:\Program Files (x86)\Inkscape\share\extensions` ||
+|| Linux          || `/usr/share/inkscape/extensions` ||
+|| Mac OS X       || `/Applications/Inkscape.app/Contents/Resources/extensions` <br><br> With the Finder: <br> - applications <br> - right-click Inkscape <br> - show contents <br> - drill down to Resources/extensions ||
 
 For more information, consult the 
 [http://wiki.inkscape.org/wiki/index.php/Script_extensions#Installing Inkscape Extensions wiki page]. 
@@ -56,6 +56,8 @@ For more extensions consult the [http://wiki.inkscape.org/wiki/index.php/Extensi
 When you start Inkscape, if the lace tool extensions are installed correctly 
 you should see a menu called "Bobbin Lace" under the main "Extensions" menu. 
 Under the "Bobbin Lace" menu you will see an option for each pair of the installed inx/py files.
-The [http://dibl.googlecode.com home page] links to descriptions of the individual items.
+Consult the links below the screen shot for explanations per Inkscape extension.
 
 http://wiki.dibl.googlecode.com/git/LaunchInkscapeExtensions.png
+
+|| [http://code.google.com/p/dibl/wiki/AvailableTools with comments] - _right-click on the links below to show them in another tab or window._ <wiki:gadget url="http://wiki.dibl.googlecode.com/git/AvailableTools.xml" height="280" width="625" border="0" /> ||
