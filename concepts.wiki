@@ -19,7 +19,7 @@ Pins control the tolerance.
 
 Without much knowledge about the braid theory at the time of implementation, 
 some aspects are more or less applied in the 
-[http://bobbinwork.googlecode.com BobbinWork] 
+[http://bobbinwork.googlecode.com/ BobbinWork] 
 project. 
 It builds a diagram by cloning stitches (and groups of stitches) in working order at specified spots/orientations with specified pairs. 
 The objects  know about the start nodes and end nodes of the lines to render. 

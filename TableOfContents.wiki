@@ -6,7 +6,7 @@
     * [DrawStitches Draw] thread diagrams of stitches.
   * [HistoricalNotes Historical]
     * An online ground [http://dibl.googlecode.com/git/web/flanders/original.html generator] for Flanders.
-    * Preliminary [http://wiki.dibl.googlecode.com./git/BobbinLaceDiagramTemplates.pdf design] thougths.
+    * Preliminary [http://wiki.dibl.googlecode.com/git/BobbinLaceDiagramTemplates.pdf design] thougths.
     * Tiled templates [ComparedWithBobbinwork compared] with the abandoned Bobbinwork.
   * [TiledTemplates Tiled templates]
     * [Install Install and execute].
