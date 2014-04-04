@@ -26,7 +26,7 @@ To move a dot to a new intersection select it with "edit path by nodes (F2)" but
 otherwise snapping is contra-productive: hold down the shift key while dragging to temporarily disable snapping.
 
 Stitches are annotated with the type of stitch, for example tcptc for "twist cross pin twist cross" 
-and with a tuple [http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuple],
+and with a tuple [InputFiles#Nodes_/_Tuples tuple],
 for example (1,1,0,0,-1,-1,0,0). together that makes "tcptc (1,1,0,0,-1,-1,0,0)"
 You can set the annotation with the XML-editor: 
 add or change the attribute `inkscape:label`, the annotation will appear in the tree.
@@ -38,7 +38,7 @@ add or change the attribute `inkscape:label`, the annotation will appear in the 
 
   * custom: [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/input/flanders.svg Flanders]
   * Pair traversal patterns (Delivered with the download and also available [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/input/PairTraversal here])
-    * diamond style tiles with short [http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]. 
+    * diamond style tiles with short [InputFiles#Nodes_/_Tuples tuples]. 
     * brick style tiles with long tuples 
       * diagonal patterns (flipping, rotating and color coded tiles are buggy)
       * interleaved patterns (currently only composed with color coded tiles)
@@ -93,7 +93,7 @@ So let us try to generate them.
 
 <a href="http://wiki.dibl.googlecode.com/git/automated.svg"><img align="right" src="http://wiki.dibl.googlecode.com/git/automated.png"/></a>
 
-Thoughts on generating tiled stitches for thread diagrams are explored [http://code.google.com/p/dibl/wiki/DrawStitches here]
+Thoughts on generating tiled stitches for thread diagrams are explored [DrawStitches here]
 
 == Tiles for color coded diagrams ==
 

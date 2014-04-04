@@ -93,7 +93,7 @@ The idea in short is:
 new TemplateDoc(inputStream).replaceBoth(stitches, tuples).write(outputStream);
 }}}
 But you can also replace just the stitches, replacing just  
-[http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples]
+[InputFiles#Nodes_/_Tuples tuples]
 is not implemented.
 A node in a diagram is only 
 [http://code.google.com/p/dibl/wiki/Annotations?ts=1383847690&updated=Annotations#Replacing replaced] 

@@ -32,7 +32,7 @@ The first part is an identifier for the type of stitch,
 such as tc, tcptc, ctc and tctc. 
 Note that not all of these stitches are available in all templates. 
 The second part matches the orientation, 
-they match the [http://code.google.com/p/dibl/wiki/InputFiles#Nodes_/_Tuples tuples] in the matrix of a text file.
+they match the [InputFiles#Nodes_/_Tuples tuples] in the matrix of a text file.
 
 
 == Replacing ==

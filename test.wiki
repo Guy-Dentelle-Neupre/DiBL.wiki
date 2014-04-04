@@ -1,12 +1,12 @@
 #summary testing Gadgets primarily intended for the home page
 
-A <a href="//code.google.com/p/dibl/wiki/AvailableTools?show=content">protocol relative link</a> in a wiki page doesn't work, but they do within gadget URLs.
+This lines prooves that <a href="//code.google.com/p/dibl/wiki/AvailableTools?show=content">protocol relative links</a> don't work in a wiki page, but they do within gadget URLs.
 
 Convention:<br>
 Let us embed wiki pages always in the same way, when [http://unixhelp.ed.ac.uk/CGI/man-cgi?grep grep]ping the lines should only show variations for the page name and the height. Note that the home page is not part of the wiki repository and must be compare otherwise.
 
-|| [http://code.google.com/p/dibl/wiki/AvailableTools with comments] - _right-click on the links below to show them in another tab or window._ <wiki:gadget url="http://wiki.dibl.googlecode.com/git/AvailableTools.xml" height="280" width="625" border="0" /> ||
+|| [AvailableTools comment] - _right-click on the links below to show them in another tab or window._ <wiki:gadget url="http://wiki.dibl.googlecode.com/git/AvailableTools.xml" height="280" width="625" border="0" /> ||
 
 = More wiki pages =
 
-|| [http://code.google.com/p/dibl/wiki/TableOfContents with comments] - _right-click on the links below to show them in another tab or window._ <wiki:gadget url="http://wiki.dibl.googlecode.com/git/TableOfContents.xml" height="290" width="625" border="0" /> ||
+|| [TableOfContents comment] - _right-click on the links below to show them in another tab or window._ <wiki:gadget url="http://wiki.dibl.googlecode.com/git/TableOfContents.xml" height="290" width="625" border="0" /> ||

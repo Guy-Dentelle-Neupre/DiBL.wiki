@@ -54,7 +54,7 @@ The main purpose of the thread diagrams is to examine how individual threads run
 A different color and/or width for individual threads makes this research easier. 
 
 Applying thread styles is made easier with an Inkscape plugin, 
-[http://code.google.com/p/dibl/wiki/InstallInkscapeExtensions installation instructions].
+[InstallInkscapeExtensions installation instructions].
 
 The tiled templates make heavy use of clones and groups, 
 we should [#Get_rid_of_the_clones_and_groups get rid] of them before we can use the tool. 

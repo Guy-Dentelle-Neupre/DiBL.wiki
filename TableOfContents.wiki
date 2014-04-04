@@ -1,6 +1,6 @@
 #summary Table Of Contents alias Sidebar of the wiki pages
 
-  * Guidelines for [http://code.google.com/p/dibl/wiki/Developers developers] 
+  * Guidelines for [Developers developers] 
   * Ideas
     * Bobbin Lace [concepts].
     * [DrawStitches Draw] thread diagrams of stitches.
@@ -17,5 +17,5 @@
     * [Annotations Conventions and Annotations].
     * [InputFiles Tiles and the matrix in input files].
   * InstallInkscapeExtensions
-    * [http://code.google.com/p/dibl/wiki/PolarGrids polar grids]
-    * [http://code.google.com/p/dibl/wiki/EditDiagrams#Apply_color_to_the_threads thread style]
+    * [PolarGrids polar grids]
+    * [EditDiagrams#Apply_color_to_the_threads thread style]
