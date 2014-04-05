@@ -27,25 +27,26 @@ Number of nodes required from left to right:
   * number of t's + r's + c's
   * number of t's + r's
 
-== Morph stitches from a library ==
+== Morph preconfigured stitches ==
 
-The image below shows three types of views for about the most complex stitch with two pairs:
-  * a colored thread view
-  * a grey bold pair view
-  * an outline view
-
-The common stitches can be obtained from this stitch by removing crosses and/or twists at the top and/or bottom.
-The outline view is not familiar to lace makers, it illustrates mathematical (Bezier) properties:
-All nodes and control points of the thread view are located on the outline view at regular intervals, 
-though a sequence of just twits has another rhythm than a sequence of cross-twists.
+The image below shows various views for about the most complex stitch with two pairs. 
+The stitch is typical for Milanese lace and freehand lace.
+The common stitches can be obtained from this stitch by omitting crosses and/or twists at the top and/or bottom.
+A turning stitch is created by dropping the second cross.
 
 http://wiki.dibl.googlecode.com/git/ComplexStroke.svg
 
-
-= Exploring `InkScape` tools =
-
-Any bezier library might have tools that help to implement various subtasks of the drawing process.
-For the sake of a visual exploration we can start with exploring `InkScape`.
+The outline view is not familiar to lace makers, 
+the view is introduced to illustrate mathematical (Bezier) properties.
+Think the straight outline view as an imaginary layer on top of the thread view. 
+All nodes and control points of the thread view are located on the outline view at regular intervals.
+Only a node of a twist that touches another twist has a control point: on the outline exactly between both nodes.
+The _width x height_ ratio of a twist is _7x10_ and for a cross _8x4_, 
+a node of a twist that touches a cross is moved up or down by 2.
+When a stitch is morphed into another shape (as shown on the right) the nodes and control points stay on the outline view.
+Obviously the outline view needs similar 
+[NewStitches#Pair_traversal_patterns adjustments] 
+as applied for tiles.
 
 == Stroke to path ==
 
