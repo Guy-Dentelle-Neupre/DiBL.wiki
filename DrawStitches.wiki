@@ -29,13 +29,15 @@ Number of nodes required from left to right:
 
 == Morph stitches from a library ==
 
-The image below shows two types of views for about the most complex stitch with two pairs.
-The common stitches can be obtained from this stitch by removing crosses and/or twists at the top and/or bottom.
+The image below shows three types of views for about the most complex stitch with two pairs:
+  * a colored thread view
+  * a grey bold pair view
+  * an outline view
 
-The black framework in the middle corresponds with the locations of the nodes of the thread view.
-When the shape of a stitch would have to change to fit in,
-ideally it should be enough to change the end nodes of the thread view.
-The thread view nodes on the black framework should move along, as shown on the right. 
+The common stitches can be obtained from this stitch by removing crosses and/or twists at the top and/or bottom.
+The outline view is not familiar to lace makers, it illustrates mathematical (Bezier) properties:
+All nodes and control points of the thread view are located on the outline view at regular intervals, 
+though a sequence of just twits has another rhythm than a sequence of cross-twists.
 
 http://wiki.dibl.googlecode.com/git/ComplexStroke.svg
 

@@ -78,9 +78,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="1.0203655"
-     inkscape:cx="510.40469"
-     inkscape:cy="200.52298"
+     inkscape:zoom="1.6042856"
+     inkscape:cx="640.19789"
+     inkscape:cy="197.42084"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="true"
@@ -137,7 +137,7 @@
        sodipodi:nodetypes="cccc" />
     <path
        style="fill:none"
-       d="m 90,327.36218 c 0.17558,16.10621 35,30 35,50"
+       d="m 91,328.75866 c 0.17558,16.10621 35,30 35,50"
        id="path3806"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -159,7 +159,7 @@
        height="1052.3622" />
     <path
        style="fill:none"
-       d="m 25,327.36218 c 0,25 35,25 35,50"
+       d="m 26,328.75866 c 0,25 35,25 35,50"
        id="path3774"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -183,7 +183,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path2988"
-       d="m 25,377.36218 c 0,-25 35,-25 35,-50"
+       d="m 26,378.75866 c 0,-25 35,-25 35,-50"
        style="fill:none" />
     <use
        x="0"
@@ -203,7 +203,7 @@
        height="1052.3622" />
     <path
        style="fill:none"
-       d="m 90,377.36218 c 0,-25 35,-25 35,-50"
+       d="m 91,378.75866 c 0,-25 35,-25 35,-50"
        id="path3784"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -333,7 +333,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path3790"
-       d="m 90,377.36218 c 0,25 35,25 35,50"
+       d="m 91,378.75866 c 0,25 35,25 35,50"
        style="fill:none" />
     <use
        x="0"
@@ -353,7 +353,7 @@
        height="1052.3622" />
     <path
        style="fill:none"
-       d="m 25,377.36218 c 0,25 35,25 35,50"
+       d="m 26,378.75866 c 0,25 35,25 35,50"
        id="path2987"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -377,7 +377,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path3800"
-       d="m 125,377.36218 c 0,25 -35,25 -35,50"
+       d="m 126,378.75866 c 0,25 -35,25 -35,50"
        style="fill:none" />
     <use
        x="0"
@@ -399,7 +399,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path3772"
-       d="m 60,377.36218 c 0,25 -35,25 -35,50"
+       d="m 61,378.75866 c 0,25 -35,25 -35,50"
        style="fill:none" />
     <use
        x="0"
@@ -419,7 +419,7 @@
        height="1052.3622" />
     <path
        style="fill:none"
-       d="m 90,427.36218 c 0,25 35,25 35,50"
+       d="m 91,428.75866 c 0,25 35,25 35,50"
        id="path3806-9"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -443,7 +443,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path3790-6"
-       d="m 90,467.36218 c -15,10 -15,10 -30,20"
+       d="m 91,468.75866 -30,20"
        style="fill:none" />
     <use
        x="0"
@@ -463,7 +463,7 @@
        height="1052.3622" />
     <path
        style="fill:none"
-       d="m 60,467.36218 c -15,-10 -35,-15 -35,-40"
+       d="m 61,468.75866 c 0,0 -35,-15 -35,-40"
        id="path3774-49"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -487,7 +487,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path2988-7"
-       d="m 25,477.36218 c 0,-25 35,-25 35,-50"
+       d="m 26,478.75866 c 0,-25 35,-25 35,-50"
        style="fill:none" />
     <use
        x="0"
@@ -509,7 +509,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path3772-3"
-       d="m 90,487.36218 c -15,-10 -15,-10 -30,-20"
+       d="m 91,488.75866 -30,-20"
        style="fill:none" />
     <use
        x="0"
@@ -529,7 +529,7 @@
        height="1052.3622" />
     <path
        style="fill:none"
-       d="m 90,467.36218 c 14,-9.60352 35,-15 35,-40"
+       d="m 91,468.75866 c 0,0 35,-15 35,-40"
        id="path3784-8"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -553,7 +553,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path3806-6"
-       d="m 90,517.36218 c -15,10 -15,10 -30,20"
+       d="m 91,518.75866 -30,20"
        style="fill:none" />
     <use
        height="1052.3622"
@@ -575,7 +575,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path2987-0"
-       d="m 25,477.36218 c 0,25 19,30.39648 35,40"
+       d="m 26,478.75866 c 0,25 35,40 35,40"
        style="fill:none" />
     <use
        height="1052.3622"
@@ -597,7 +597,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path3774-3"
-       d="m 90,487.36218 c 14,10.39648 34.14467,15.28511 35,40"
+       d="m 91,488.75866 c 0,0 34.14467,15.28511 35,40"
        style="fill:none" />
     <use
        height="1052.3622"
@@ -617,7 +617,7 @@
        x="0" />
     <path
        style="fill:none"
-       d="m 90,537.36218 c -15,-10 -15,-10 -30,-20"
+       d="m 91,538.75866 -30,-20"
        id="path2988-6"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -639,7 +639,7 @@
        x="0" />
     <path
        style="fill:none"
-       d="m 125,477.36218 c 0,25 -21,30.39648 -35,40"
+       d="m 126,478.75866 c 0,25 -35,40 -35,40"
        id="path3800-5"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -663,7 +663,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path3784-0"
-       d="m 25,527.36218 c 0,-25 19,-29.60352 35,-40"
+       d="m 26,528.75866 c 0,-25 35,-40 35,-40"
        style="fill:none" />
     <use
        height="1052.3622"
@@ -685,7 +685,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path3790-7"
-       d="m 25,527.36218 c 1.04787,27.76433 20,30 35,40.00001"
+       d="m 26,528.75866 c 1.04787,27.76433 35,40 35,40.00001"
        style="fill:none" />
     <use
        x="0"
@@ -705,7 +705,7 @@
        height="1052.3622" />
     <path
        style="fill:none"
-       d="m 90,537.36218 c 14,10.39648 35,15 35,40"
+       d="m 91,538.75866 c 0,0 35,15 35,40"
        id="path2987-3"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -727,7 +727,7 @@
        height="1052.3622" />
     <path
        style="fill:none"
-       d="m 90,567.36218 c -15,10 -15,10 -30,20"
+       d="m 91,568.75866 -30,20"
        id="path3774-9"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -751,7 +751,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path3800-6"
-       d="m 60,537.36218 c -15,10 -35,15 -35,40"
+       d="m 61,538.75866 c 0,0 -35,15 -35,40"
        style="fill:none" />
     <use
        x="0"
@@ -773,7 +773,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path3772-8"
-       d="m 125,527.36218 c 0,25 -20,30 -35,40.00001"
+       d="m 126,528.75866 c 0,25 -35,40 -35,40.00001"
        style="fill:none" />
     <use
        x="0"
@@ -793,7 +793,7 @@
        height="1052.3622" />
     <path
        style="fill:none"
-       d="m 90,587.36218 c -15,-10 -15,-10 -30,-20"
+       d="m 91,588.75866 -30,-20"
        id="path3784-5"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -817,7 +817,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path4004"
-       d="m 676,583.75866 c -0.17558,-16.10621 -35,-30 -35,-50"
+       d="m 676,583.75866 c 0,-25 -35,-25 -35,-50"
        style="fill:none" />
     <use
        height="1052.3622"
@@ -1031,7 +1031,7 @@
        transform="matrix(-1,0,0,-1,766,911.12084)" />
     <path
        style="fill:none"
-       d="m 676,443.75866 c 15,-10 15,-10 30,-20"
+       d="m 676,443.75866 30,-20"
        id="path4058"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1057,7 +1057,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path4064"
-       d="m 706,443.75866 c 15,10 35,15 35,40"
+       d="m 706,443.75866 c 0,0 35,15 35,40"
        style="fill:none" />
     <use
        height="1052.3622"
@@ -1103,7 +1103,7 @@
        transform="matrix(-1,0,0,-1,766,911.12084)" />
     <path
        style="fill:none"
-       d="m 676,423.75866 c 15,10 15,10 30,20"
+       d="m 676,423.75866 30,20"
        id="path4076"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1129,7 +1129,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path4082"
-       d="m 676,443.75866 c -14,9.60352 -35,15 -35,40"
+       d="m 676,443.75866 c 0,0 -35,15 -35,40"
        style="fill:none" />
     <use
        height="1052.3622"
@@ -1151,7 +1151,7 @@
        transform="matrix(-1,0,0,-1,766,911.12084)" />
     <path
        style="fill:none"
-       d="m 676,393.75866 c 15,-10 15,-10 30,-20"
+       d="m 676,393.75866 30,-20"
        id="path4088"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1175,7 +1175,7 @@
        transform="matrix(-1,0,0,-1,766,911.12084)" />
     <path
        style="fill:none"
-       d="m 741,433.75866 c 0,-25 -19,-30.39648 -35,-40"
+       d="m 741,433.75866 c 0,-25 -35,-40 -35,-40"
        id="path4094"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1199,7 +1199,7 @@
        transform="matrix(-1,0,0,-1,766,911.12084)" />
     <path
        style="fill:none"
-       d="m 676,423.75866 c -14,-10.39648 -34.14467,-15.28511 -35,-40"
+       d="m 676,423.75866 c 0,0 -35,-15 -35,-40"
        id="path4100"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1225,7 +1225,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path4106"
-       d="m 676,373.75866 c 15,10 15,10 30,20"
+       d="m 676,373.75866 c 30,20 0,0 30,20"
        style="fill:none" />
     <use
        x="0"
@@ -1249,7 +1249,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path4112"
-       d="m 641,433.75866 c 0,-25 21,-30.39648 35,-40"
+       d="m 641,433.75866 c 0,-25 35,-40 35,-40"
        style="fill:none" />
     <use
        x="0"
@@ -1271,7 +1271,7 @@
        transform="matrix(-1,0,0,-1,766,911.12084)" />
     <path
        style="fill:none"
-       d="m 741,383.75866 c 0,25 -19,29.60352 -35,40"
+       d="m 741,383.75866 c 0,25 -35,40 -35,40"
        id="path4118"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1295,7 +1295,7 @@
        transform="matrix(-1,0,0,-1,766,911.12084)" />
     <path
        style="fill:none"
-       d="m 741,383.75866 c -1.04787,-27.76433 -20,-30 -35,-40.00001"
+       d="m 741,383.75866 c 0,-25 -35,-40.00001 -35,-40.00001"
        id="path4124"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1321,7 +1321,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path4130"
-       d="m 676,373.75866 c -14,-10.39648 -35,-15 -35,-40"
+       d="m 676,373.75866 c 0,0 -35,-15 -35,-40"
        style="fill:none" />
     <use
        height="1052.3622"
@@ -1345,7 +1345,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path4136"
-       d="m 676,343.75866 c 15,-10 15,-10 30,-20"
+       d="m 676,343.75866 30,-20"
        style="fill:none" />
     <use
        height="1052.3622"
@@ -1367,7 +1367,7 @@
        transform="matrix(-1,0,0,-1,766,911.12084)" />
     <path
        style="fill:none"
-       d="m 706,373.75866 c 15,-10 35,-15 35,-40"
+       d="m 706,373.75866 c 0,0 35,-15 35,-40"
        id="path4142"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1391,7 +1391,7 @@
        transform="matrix(-1,0,0,-1,766,911.12084)" />
     <path
        style="fill:none"
-       d="m 641,383.75866 c 0,-25 20,-30 35,-40.00001"
+       d="m 641,383.75866 c 0,-25 35,-40 35,-40.00001"
        id="path4148"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1417,7 +1417,7 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path4154"
-       d="m 676,323.75866 c 15,10 15,10 30,20"
+       d="m 676,323.75866 c 30,20 0,0 30,20"
        style="fill:none" />
     <use
        height="1052.3622"
@@ -1437,5 +1437,27 @@
        y="0"
        x="0"
        transform="matrix(-1,0,0,-1,766,911.12084)" />
+    <text
+       sodipodi:linespacing="125%"
+       id="text3163"
+       y="613.75867"
+       x="346"
+       style="font-size:14px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       xml:space="preserve"><tspan
+         y="613.75867"
+         x="346"
+         id="tspan3165"
+         sodipodi:role="line">outline view</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:14px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="821"
+       y="613.75867"
+       id="text3167"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3169"
+         x="821"
+         y="613.75867">outline+thread view</tspan></text>
   </g>
 </svg>
