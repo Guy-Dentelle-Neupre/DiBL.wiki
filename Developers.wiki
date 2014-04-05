@@ -87,7 +87,7 @@ Suggestion for files related to a specific extension: repeat the extension name 
 = API for dibl-tiles =
 
 The API is the heart of the main class in the sub project dibl-tiles. It is also demonstrated with 
-[http://code.google.com/p/dibl/source/browse/stand-alone/tiles/dibl-tiles/src/test/java/dibl/ApiTest.java tests]. 
+[http://code.google.com/p/dibl/source/browse/standalone/tiles/dibl-tiles/src/test/java/dibl/ApiTest.java tests]. 
 The idea in short is:
 {{{
 new TemplateDoc(inputStream).replaceBoth(stitches, tuples).write(outputStream);
@@ -98,7 +98,7 @@ is not implemented.
 A node in a diagram is only 
 [http://code.google.com/p/dibl/wiki/Annotations?ts=1383847690&updated=Annotations#Replacing replaced] 
 if the resulting stitch/tuple combination exists as a 
-[http://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#955 label]
+[http://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#955 label]
 in the 
-[http://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?spec=svnf2a87122d67b05b3cdeed1803b7cf391575e6aad&r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#947 pile] 
+[http://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#947 pile] 
 of stitches. This pile is more or less a stack of tiles as illustrated by the logo of the project.
