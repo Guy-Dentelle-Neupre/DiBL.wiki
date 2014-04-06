@@ -56,10 +56,7 @@ For the sake of a visual exploration we can start with exploring `InkScape`.
 == Stroke to path ==
 
 The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Creating.html#Stroke-To-Path Stroke To Path] 
-function could be the first step in the drawing process: the outlines for the prototype.
-
-The function creates closed paths and gives no control over the number of smooth nodes along the curves,
-but there might be more under the hood.
+function could create the outline view which is the basis for the node positions of the line segments.
 
 == Create Gaps ==
 
@@ -86,6 +83,30 @@ the shapes can be normally adjusted with the node tool
 by selecting all objects: F2, CTRL-A.
 The bounding boxes however may cause some clutter.
 
-Normal copy within a document does not work because the clones of the copy refer to the original.
-But a copy of a grouped stitch from/via another document works fine.
+Duplicate complex strokes with the option 
+[http://wiki.dibl.googlecode.com/git/RelinkDuplicatedClones.png relink duplicated clones] 
+switched on, available since release 0.47, by default switched off. 
+Without relinking the paths are not independent. 
+Reshaping the original would reshape the duplicate.
 
+= Geometric shapes =
+
+Though a stitch is not quickly associated with a 
+[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Shapes.html geometric shape], 
+it could be implemented as a similar tool. 
+When examining the XML of the implemented shapes, 
+most are a single path with some additional attributes in the Inkscape name space. 
+Using a single path for a stitch does not allow different colors for different threads. 
+A single path would require the knot effect 
+and a not yet available possibility to switch all crossings at once. 
+The 3D boxes however are groups of paths, that allows stitches with complex strokes.
+
+The group would require at least one special attribute: 
+A text field for the lace makers abbreviation of the braid word, 
+for example "tct". 
+
+Two special buttons could switch selected stitches to thread or pair view. 
+A toggle is not applicable as individual stitches could be in different states.
+Keeping track of the states would be too complex, both to implement as to explain.
+Switching to pair view means making the clones 100% transparent and the paths without clones 0% transparent. 
+The other way around might be trickier as one might want a little transparency for the wider clone.
