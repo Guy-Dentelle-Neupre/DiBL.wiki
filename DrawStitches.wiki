@@ -73,7 +73,7 @@ switched on, available since release 0.47, by default it is switched off.
 Without relinking the paths are not independent. 
 Reshaping the original would reshape the duplicate.
 
-= Geometric shapes =
+== Geometric shapes ==
 
 Though a stitch is not quickly associated with a 
 [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Shapes.html geometric shape], 
