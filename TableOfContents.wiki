@@ -3,7 +3,7 @@
   * Guidelines for [Developers developers] 
   * Ideas
     * Bobbin Lace [concepts].
-    * [DrawStitches Draw] thread diagrams of stitches.
+    * [DrawStitches Draw] thread diagrams stitch by stitch.
   * [HistoricalNotes Historical]
     * An online ground [http://dibl.googlecode.com/git/web/flanders/original.html generator] for Flanders.
     * Preliminary [http://wiki.dibl.googlecode.com/git/BobbinLaceDiagramTemplates.pdf design] thougths.
