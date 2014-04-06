@@ -1,37 +1,18 @@
-#summary Draw thread diagrams of stiches.
-<wiki:toc>
-= Draw thread diagrams of stiches =
+#summary Draw thread diagrams of stitches.
 
-The context of drawing a stitch might be a generator of tiles for the templates,
-or an interactive application that lets you control the shape of a stitch with a string and just two simple curves.
+The context of drawing a stitch might be a generator of tiles for templates,
+or an interactive application that lets you control the shape of a stitch with two simple curves 
+and some identification for the type of stitch.
 The context should not matter much in how the thread view is generated.
 
-== Assemble stitches ==
+<wiki:toc>
+= Draw thread diagrams of stitches =
 
-The figures below illustrates an approach to generate a thread diagram of a stitch from four nodes:
-Divide outlines of two fat lines curves like a zipper into sections for each twist and cross,
-then swap pairs of end nodes. 
-
-Though usually stitches are symmetrical, the algorithm should allow different number of twists on each side.
-Let's assume `ctc=clrc`, `l` meaning twist left pair and `r` meaning  twist right pair 
-That gives us four letters for the string: t,c,l,r.
-The string is in fact a 
-[http://mathworld.wolfram.com/BraidWord.html braid word] 
-written in a lace makers language.
-
-http://wiki.dibl.googlecode.com/git/DisectZip.png
-
-Number of nodes required from left to right:
-  * number of t's + l's 
-  * number of t's + l's + c's
-  * number of t's + r's + c's
-  * number of t's + r's
-
-== Morph preconfigured stitches ==
-
-The image below shows various views for about the most complex stitch with two pairs. 
+It looked hard to deduce an elegant algorithm form [http://wiki.dibl.googlecode.com/git/DisectZip.png this initial sketch].
+Explanation of the image below seems to makes things relatively straight forward.
+The views show different presentations of about the most complex stitch with two pairs. 
 The stitch is typical for Milanese lace and freehand lace.
-The common stitches can be obtained from this stitch by omitting crosses and/or twists at the top and/or bottom.
+Most common stitches can be obtained from this stitch by omitting crosses and/or twists at the top and/or bottom.
 A turning stitch is created by dropping the second cross.
 
 http://wiki.dibl.googlecode.com/git/ComplexStroke.svg
@@ -48,31 +29,34 @@ Obviously the outline view needs similar
 [NewStitches#Pair_traversal_patterns adjustments] 
 as applied for tiles.
 
-= Exploring `InkScape` tools =
+= Exploring Inkscape tools =
 
-Any bezier library might have tools that help to implement various subtasks of the drawing process.
-For the sake of a visual exploration we can start with exploring `InkScape`.
+Other vector drawing tools and Bezier libraries might have similar tools that help to implement various subtasks of the drawing process.
 
 == Stroke to path ==
 
 The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Creating.html#Stroke-To-Path Stroke To Path] 
 function could create the outline view which is the basis for the node positions of the line segments.
+The tool however creates too many nodes. 
+The simplify tool, may even 
+[https://bugs.launchpad.net/inkscape/+bug/170152 increase] 
+the number of nodes.
+In our case we should simply remove the smooth nodes.
+The change in shape is probably acceptable.
 
-== Create Gaps ==
+== Create Gaps / Complex strokes ==
 
 The last step in the drawing process: 
 create gaps in lines that go behind others.
-
-=== Line Path Effect: Knot ===
-
-The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-LivePathEffects-Knot.html Knot]
-effect looks handy at first sight.
+The tiles templates use small circles in the background color 
+between the thread segments in the background and foreground.
+The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-LivePathEffects-Knot.html Knot effect]
+looks a good alternative at first sight.
 But even if it wouldn't have been [http://wiki.dibl.googlecode.com/git/knot.svg buggy],
 there is only a 50% chance it creates the proper gaps.
 
-=== Complex stroke ===
-
-The image illustrates complex strokes. 
+The image below illustrates 
+[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Stroke.html complex strokes]. 
 An original object defines the shape of the path.
 Two clones define the color and width.
 
@@ -83,9 +67,9 @@ the shapes can be normally adjusted with the node tool
 by selecting all objects: F2, CTRL-A.
 The bounding boxes however may cause some clutter.
 
-Duplicate complex strokes with the option 
+Make sure to duplicate complex strokes with the option 
 [http://wiki.dibl.googlecode.com/git/RelinkDuplicatedClones.png relink duplicated clones] 
-switched on, available since release 0.47, by default switched off. 
+switched on, available since release 0.47, by default it is switched off. 
 Without relinking the paths are not independent. 
 Reshaping the original would reshape the duplicate.
 
@@ -102,11 +86,21 @@ and a not yet available possibility to switch all crossings at once.
 The 3D boxes however are groups of paths, that allows stitches with complex strokes.
 
 The group would require at least one special attribute: 
-A text field for the lace makers abbreviation of the braid word, 
-for example "tct". 
+A text field for the lace makers abbreviation of the performed actions, for example "tct". 
+Let's assume ctc=clrc, l meaning twist left pair and r meaning twist right pair. 
+That gives us four letters for the string: t,c,l,r. 
+The string is in fact a 
+[http://mathworld.wolfram.com/BraidWord.html braid word] 
+written in a lace makers language.
 
 Two special buttons could switch selected stitches to thread or pair view. 
 A toggle is not applicable as individual stitches could be in different states.
 Keeping track of the states would be too complex, both to implement as to explain.
 Switching to pair view means making the clones 100% transparent and the paths without clones 0% transparent. 
 The other way around might be trickier as one might want a little transparency for the wider clone.
+
+Even if we don't define a proper braid word for a rare stitch like this 
+[http://kantelier.wordpress.com/2011/06/15/three-pair-star-2/ three-pair stitch]
+nor implement a corresponding algorithm, 
+we could create and adjust it manually,
+but still have the buttons to switch between pair and thread view.
