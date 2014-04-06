@@ -48,6 +48,11 @@ Obviously the outline view needs similar
 [NewStitches#Pair_traversal_patterns adjustments] 
 as applied for tiles.
 
+= Exploring `InkScape` tools =
+
+Any bezier library might have tools that help to implement various subtasks of the drawing process.
+For the sake of a visual exploration we can start with exploring `InkScape`.
+
 == Stroke to path ==
 
 The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Creating.html#Stroke-To-Path Stroke To Path] 
