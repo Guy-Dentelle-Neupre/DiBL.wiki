@@ -111,11 +111,18 @@ The [https://launchpad.net/inkscape/+series timeline]
 shows about three release a year up to 2012 and none since. 
 [https://bugs.launchpad.net/inkscape/+bugs?field.searchtext=&search=Search&field.status%3Alist=FIXCOMMITTED&assignee_option=any&field.assignee=&field.bug_reporter=&field.bug_commenter=&field.subscriber=&field.structural_subscriber=&field.tag=&field.tags_combinator=ANY&field.has_cve.used=&field.omit_dupes.used=&field.omit_dupes=on&field.affects_me.used=&field.has_patch.used=&field.has_branches.used=&field.has_branches=on&field.has_no_branches.used=&field.has_no_branches=on&field.has_blueprints.used=&field.has_blueprints=on&field.has_no_blueprints.used=&field.has_no_blueprints=on&orderby=-date_last_updated&start=0 Fixes] are still committed, but how significant are the fixes? In other words, is the development community still active?
 
+<img src="http://wiki.dibl.googlecode.com/git/NodesOnOutlineView.png" align="right">
+
 = Bezier math =
 
-To calculate the positions of nodes and control points, the curves of the outline views need to be divided in n sections of about equal length. 
-From the BobbinWork [http://code.google.com/p/bobbinwork/wiki/TwistMarkMath twist marks]
-becomes clear that n can't simply become t in the Casteljau's algorithm.
-The required correction is probably somehow a function of n and properties of the control lines.
+To calculate the positions of nodes and control points, 
+the long edges of the outline views 
+need to be divided in _n_ sections of more or less equal length. 
+The horizontal grid lines in the image on the right learns 
+we need five sections per twist plus one overall.
+We can position the control points of the twists two sections above respective below the corresponding nodes.
+The image shows we might need control points for the "moved" nodes of the twist after all. The position of these control points mirror the center of the corresponding cross.
 
-The value of n is four times the number of twists. To get the number of twists replace each 'c' in 'rl' and count the r's and l's.
+From the Bobbinwork [http://code.google.com/p/bobbinwork/wiki/TwistMarkMath twist marks]
+becomes clear that _n_ can't simply become _t_ in the Casteljau's algorithm.
+The required correction is probably somehow a function of _n_ and properties of the control lines.
