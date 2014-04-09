@@ -21,7 +21,7 @@ The outline view is not familiar to lace makers,
 the view is introduced to illustrate mathematical (Bezier) properties.
 Think the straight outline view as an imaginary layer on top of the thread view. 
 All nodes and control points of the thread view are located on the outline view at regular intervals.
-Only a node of a twist that touches another twist has a control point: on the outline exactly between both nodes.
+Only a node of a twist that touches another twist has a control point: on the outline between two nodes.
 When a stitch is morphed into another shape (as shown on the right) the nodes and control points stay on the outline view.
 Obviously the outline view needs similar 
 [NewStitches#Pair_traversal_patterns adjustments] 
@@ -113,13 +113,16 @@ shows about three release a year up to 2012 and none since.
 
 = Bezier math =
 
+The image on the right zooms in on a tctc variant of the image above.
 To calculate the positions of nodes and control points, 
 the long edges of the outline views 
 need to be divided in _n_ sections of more or less equal length. 
 The horizontal grid lines in the image on the right learns 
-we need five sections per twist plus one overall.
-A node of a twist that touches a cross is moved up respective down by one grid line.
+we need five sections per twist plus one overall to get _n_.
+
+A twist between twists would have its nodes on the corners of a rectangle.
 We can position the control points of the twists two grid lines above respective below the corresponding nodes.
+A node of a twist that touches a cross is moved up respective down by one grid line.
 Bumps in the blue and orange thread show we might need control points for these moved nodes after all. 
 The position of these control points mirror the center of the corresponding cross.
 
