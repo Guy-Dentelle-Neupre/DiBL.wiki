@@ -22,8 +22,6 @@ the view is introduced to illustrate mathematical (Bezier) properties.
 Think the straight outline view as an imaginary layer on top of the thread view. 
 All nodes and control points of the thread view are located on the outline view at regular intervals.
 Only a node of a twist that touches another twist has a control point: on the outline exactly between both nodes.
-The _width x height_ ratio of a twist is _7x10_ and for a cross _8x4_, 
-a node of a twist that touches a cross is moved up or down by 2.
 When a stitch is morphed into another shape (as shown on the right) the nodes and control points stay on the outline view.
 Obviously the outline view needs similar 
 [NewStitches#Pair_traversal_patterns adjustments] 
@@ -48,7 +46,7 @@ The change in shape is probably acceptable.
 
 The last step in the drawing process: 
 create gaps in lines that go behind others.
-The tiles templates use small circles in the background color 
+The tiled templates use small circles in the background color 
 between the thread segments in the background and foreground.
 The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-LivePathEffects-Knot.html Knot effect]
 looks a good alternative at first sight.
@@ -120,8 +118,10 @@ the long edges of the outline views
 need to be divided in _n_ sections of more or less equal length. 
 The horizontal grid lines in the image on the right learns 
 we need five sections per twist plus one overall.
-We can position the control points of the twists two sections above respective below the corresponding nodes.
-The image shows we might need control points for the "moved" nodes of the twist after all. The position of these control points mirror the center of the corresponding cross.
+A node of a twist that touches a cross is moved up respective down by one grid line.
+We can position the control points of the twists two grid lines above respective below the corresponding nodes.
+Bumps in the blue and orange thread show we might need control points for these moved nodes after all. 
+The position of these control points mirror the center of the corresponding cross.
 
 From the Bobbinwork [http://code.google.com/p/bobbinwork/wiki/TwistMarkMath twist marks]
 becomes clear that _n_ can't simply become _t_ in the Casteljau's algorithm.
