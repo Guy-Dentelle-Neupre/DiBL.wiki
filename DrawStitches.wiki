@@ -8,7 +8,7 @@ The context should not matter much in how the thread view is generated.
 <wiki:toc>
 = Draw thread diagrams of stitches =
 
-It looked hard to deduce an elegant algorithm form [http://wiki.dibl.googlecode.com/git/DisectZip.png this initial sketch].
+It looked quite complex to deduce an elegant algorithm form [http://wiki.dibl.googlecode.com/git/DisectZip.png this initial sketch].
 Explanation of the image below seems to makes things relatively straight forward.
 The views show different presentations of about the most complex stitch with two pairs. 
 The stitch is typical for Milanese lace and freehand lace.
@@ -22,7 +22,7 @@ the view is introduced to illustrate mathematical (Bezier) properties.
 Think the straight outline view as an imaginary layer on top of the thread view. 
 All nodes and control points of the thread view are located on the outline view at regular intervals.
 Only a node of a twist that touches another twist has a control point: on the outline between two nodes.
-When a stitch is morphed into another shape (as shown on the right) the nodes and control points stay on the outline view.
+When a stitch is morphed into another shape (an example shown on the right) the nodes and control points stay on the outline view.
 Obviously the outline view needs similar 
 [NewStitches#Pair_traversal_patterns adjustments] 
 as applied for tiles.
@@ -47,7 +47,7 @@ The change in shape is probably acceptable.
 The last step in the drawing process: 
 create gaps in lines that go behind others.
 The tiled templates use small circles in the background color 
-between the thread segments in the background and foreground.
+between two thread segments.
 The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-LivePathEffects-Knot.html Knot effect]
 looks a good alternative at first sight.
 But even if it wouldn't have been [http://wiki.dibl.googlecode.com/git/knot.svg buggy],
@@ -69,7 +69,7 @@ Make sure to duplicate complex strokes with the option
 [http://wiki.dibl.googlecode.com/git/RelinkDuplicatedClones.png relink duplicated clones] 
 switched on, available since release 0.47, by default it is switched off. 
 Without relinking the paths are not independent. 
-Reshaping the original would reshape the duplicate.
+Reshaping the original would reshape the duplicate too.
 
 == Geometric shapes ==
 
@@ -89,7 +89,7 @@ Let's assume ctc=clrc, l meaning twist left pair and r meaning twist right pair.
 That gives us four letters for the string: t,c,l,r. 
 The string is in fact a 
 [http://mathworld.wolfram.com/BraidWord.html braid word] 
-written in a lace makers language.
+written in a lace makers language. Other attributes might be stroke properties.
 
 Two special buttons could switch selected stitches to thread or pair view. 
 A toggle is not applicable as individual stitches could be in different states.
@@ -128,5 +128,5 @@ The position of these control points mirror the center of the corresponding cros
 
 From the Bobbinwork [http://code.google.com/p/bobbinwork/wiki/TwistMarkMath twist marks]
 becomes clear that _n_ can't simply become _t_ in the Casteljau's algorithm.
-That simplified educated guess solution won't do in this case.
+The simple educated guess solution won't do in this case.
 This [http://pomax.github.io/bezierinfo/#tracing code example] with look up tables seems to have the answer.
