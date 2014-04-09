@@ -128,4 +128,5 @@ The position of these control points mirror the center of the corresponding cros
 
 From the Bobbinwork [http://code.google.com/p/bobbinwork/wiki/TwistMarkMath twist marks]
 becomes clear that _n_ can't simply become _t_ in the Casteljau's algorithm.
-The required correction is probably somehow a function of _n_ and properties of the control lines.
+That simplified educated guess solution won't do in this case.
+This [http://pomax.github.io/bezierinfo/#tracing code example] with look up tables seems to have the answer.
