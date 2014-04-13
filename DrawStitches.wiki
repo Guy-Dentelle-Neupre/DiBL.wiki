@@ -1,46 +1,95 @@
 #summary Draw thread diagrams of stitches.
 
-The context of drawing a stitch might be a generator of tiles for templates,
-or an interactive application that lets you control the shape of a stitch with two simple curves 
-and some identification for the type of stitch.
-The context should not matter much in how the thread view is generated.
+Lace makers use both thread diagrams and pair diagrams 
+for instructions to reproduce a piece of lace.
+Pair diagrams are much easier to draw.
+Automated functions could take over the tedious tasks 
+involved in drawing thread diagrams.
 
+This article concentrates on technical aspects (math, algorithms) 
+to generate a thread drawing for a basic stitch by some vector drawing tool.
+In this article a stitch is limited to a (short) plait or braid of two pairs,
+but allows more variations than these common 
+[http://gwydir.demon.co.uk/jo/lace/stitches.htm examples].
+The transition from pairs to threads has its use 
+both in batch processing (as for example to generate a
+[https://code.google.com/p/dibl/wiki/NewStitches palette of stitches] 
+for tiled templates)
+as interactive drawing with a vector editor.
+ 
 <wiki:toc>
 = Draw thread diagrams of stitches =
 
-It looked quite complex to deduce an elegant algorithm form [http://wiki.dibl.googlecode.com/git/DisectZip.png this initial sketch].
+It looked quite complex to deduce an elegant algorithm form 
+[http://wiki.dibl.googlecode.com/git/DisectZip.png this initial sketch].
 Explanation of the image below seems to makes things relatively straight forward.
-The views show different presentations of about the most complex stitch with two pairs. 
-The stitch is typical for Milanese lace and freehand lace.
-Most common stitches can be obtained from this stitch by omitting crosses and/or twists at the top and/or bottom.
-A turning stitch is created by dropping the second cross.
+A complete diagram won't give an impression of the texture as it ignores tension,
+but it allows to follow how a thread runs through the lace
+as for example shown by the screenshot at the bottom of [EditDiagrams this page].
+
+The views show different presentations,
+which are more or less on scale, 
+of about the most complex stitch of pairs. 
+Ignoring the additional twists, 
+the depicted stitch is used for example in Milanese lace 
+when a passive becomes a second weaver.
+The stitch is frequently called a turning stitch but also a lock stitch,
+because you can control the position of the stitch 
+by gently pulling the proper thread.
+
+This stitch is chosen as an example because 
+most common stitches can be obtained from this stitch by 
+omitting crosses and/or twists at the top and/or bottom.
+Another [http://www.lokk.nl/techniek/omkeerslag.php turning stitch], 
+for other purposes, is created by dropping the second cross.
+Plaits are just repeating more twist-cross sequences.
 
 http://wiki.dibl.googlecode.com/git/ComplexStroke.svg
 
+The thread view is composed of more or less S-shaped Bezier curves.
+You can play with the blue dot's in the figures of 
+[http://pomax.github.io/bezierinfo/#tracing this article]
+to get a feeling of these type of curves.
+Each thread in the stitch is drawn with another color.
+The alternating shades reveals the individual curves and their 
+[https://en.wikipedia.org/wiki/Z-order Z-order].
+
 The outline view is not familiar to lace makers, 
-the view is introduced to illustrate mathematical (Bezier) properties.
-Think the straight outline view as an imaginary layer on top of the thread view. 
-All nodes and control points of the thread view are located on the outline view at regular intervals.
-Only a node of a twist that touches another twist has a control point: on the outline between two nodes.
-When a stitch is morphed into another shape (an example shown on the right) the nodes and control points stay on the outline view.
-Obviously the outline view needs similar 
-[NewStitches#Pair_traversal_patterns adjustments] 
-as applied for tiles.
+the imaginary view is introduced to illustrate mathematical (Bezier) properties.
+The two black shapes are convex hulls of the two columns of twists.
+
+The main strokes of the pair view are chosen as wide as a twist in the thread view.
+Annotations like the cross marks to indicate additional twists are ignored in further discussions.
+The wide lines for pairs illustrate the similarity and difference with the outline view. 
+When we consider the outline view as outlines of another two wide curves,
+both views have more or less the same end nodes and control points, 
+they are just combined otherwise to get different curves.
+More or less: The combined view shows that the end nodes of the pair view are shifted
+in relation to the outline/thread-view.
+Otherwise the sections with crosses would get stretched too much.
+The same principle is [NewStitches#Pair_traversal_patterns explained] for tiles. 
+
 
 = Exploring Inkscape tools =
 
-Other vector drawing tools and Bezier libraries might have similar tools that help to implement various subtasks of the drawing process.
+Various sub-tasks of the drawing process might already be available
+in vector drawing tools and Bezier libraries,
+allowing to reuse the required code when implementing the edsired function(s).
+This section examines Inkscape to get an impression.
+
+<img src="http://wiki.dibl.googlecode.com/git/MultipleStitches.png" align="right">
 
 == Stroke to path ==
 
 The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Creating.html#Stroke-To-Path Stroke To Path] 
-function could create the outline view which is the basis for the node positions of the line segments.
-The tool however creates too many nodes. 
-The simplify tool, may even 
-[https://bugs.launchpad.net/inkscape/+bug/170152 increase] 
-the number of nodes.
-In our case we should simply remove the smooth nodes.
-The change in shape is probably acceptable.
+function creates an outline of wide lines.
+Exchanging the endpoints of the pair views creates more or less 
+the wide lines that serve as s skeleton for the outline view,
+but there are a few complications.
+
+* As shown by the combined view in the first image, a thread and pair view of a complete diagram might match, but the individual stitches have different boundaries. 
+* As shown in the figure one the right, the outlines overlap. A [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Stroke.html#Attributes-Stroke-Cap stroke cap] could fix that if only we could set the size of the cap.
+* The tool creates more than just corner nodes. The simplify tool, may even [https://bugs.launchpad.net/inkscape/+bug/170152 increase] the number of nodes. In our case we should simply remove the smooth nodes. The change in shape is probably acceptable.
 
 == Create Gaps / Complex strokes ==
 
@@ -50,26 +99,30 @@ The tiled templates use small circles in the background color
 between two thread segments.
 The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-LivePathEffects-Knot.html Knot effect]
 looks a good alternative at first sight.
-But even if it wouldn't have been [http://wiki.dibl.googlecode.com/git/knot.svg buggy],
-there is only a 50% chance it creates the proper gaps.
+It would require to have [http://wiki.dibl.googlecode.com/git/knot.svg bugs]fixed and an option to switch all crossings at once 
+or rather follow hints by the z-order.
+Would have to check behavior with the latest nightly build before 
+[https://bugs.launchpad.net/inkscape/+bugs?field.searchtext=knot reporting].
 
 The image below illustrates 
 [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Stroke.html complex strokes]. 
 An original object defines the shape of the path.
 Two clones define the color and width.
+A changes in shape of the original will be applied to both clones.
 
 http://wiki.dibl.googlecode.com/git/ComplexStroke.png
 
-As long as groups are not in the way,
-the shapes can be normally adjusted with the node tool
-by selecting all objects: F2, CTRL-A.
-The bounding boxes however may cause some clutter.
+* As long as groups are not in the way, the shapes can be normally adjusted with the node tool by selecting all objects: F2, CTRL-A. The bounding boxes however may cause some clutter.
+* Make sure to duplicate complex strokes with the option [http://wiki.dibl.googlecode.com/git/RelinkDuplicatedClones.png relink duplicated clones] switched on, available since release 0.47, by default it is switched off. Without relinking the paths are not independent. Reshaping the original would reshape the duplicate too.
+* When copy-pasting complex strokes, group before copy and ungroup after paste, thus you get rid of transformations and keep the clones on top of the originals.
+* The [EditDiagrams#Apply_color_to_the_threads thread style] plugin would need enhancement to deal with the clones.
 
-Make sure to duplicate complex strokes with the option 
-[http://wiki.dibl.googlecode.com/git/RelinkDuplicatedClones.png relink duplicated clones] 
-switched on, available since release 0.47, by default it is switched off. 
-Without relinking the paths are not independent. 
-Reshaping the original would reshape the duplicate too.
+Knots and complex strokes require the same base algoritm to assemble stitches. 
+Complex strokes just require to split nodes and add duplicates.
+Draw-the-sections-you-see would require another algorithm or reimplementing knots.
+Manual adjustments are also more complicated: 
+You would have to concentrate on three segments for a proper gap,
+with complex strokes you can concentrate on a nice bend of a single thread.
 
 == Geometric shapes ==
 
@@ -85,17 +138,20 @@ The 3D boxes however are groups of paths, that allows stitches with complex stro
 
 The group would require at least one special attribute: 
 A text field for the lace makers abbreviation of the performed actions, for example "tct". 
-Let's assume ctc=clrc, l meaning twist left pair and r meaning twist right pair. 
+Let's assume ctc=clrc, l meaning twist left pair and r meaning twist right pair and c meaning twist both pairs. 
 That gives us four letters for the string: t,c,l,r. 
-The string is in fact a 
+As we restricted a stitch to a two pair-braid, the string is in fact a 
 [http://mathworld.wolfram.com/BraidWord.html braid word] 
-written in a lace makers language. Other attributes might be stroke properties.
+written in lace makers shorthand. Other attributes might be stroke properties.
 
 Two special buttons could switch selected stitches to thread or pair view. 
 A toggle is not applicable as individual stitches could be in different states.
 Keeping track of the states would be too complex, both to implement as to explain.
 Switching to pair view means making the clones 100% transparent and the paths without clones 0% transparent. 
 The other way around might be trickier as one might want a little transparency for the wider clone.
+These buttons would allow to create a pair view for some publication
+and crop out (or check) difficult sections with a thread view,
+without having to redraw anything and prevent inconsistencies between the two.
 
 Even if we don't define a proper braid word for a rare stitch like this 
 [http://kantelier.wordpress.com/2011/06/15/three-pair-star-2/ three-pair stitch]
@@ -106,27 +162,55 @@ but still have the buttons to switch between pair and thread view.
 == Release frequency ==
 
 The [https://launchpad.net/inkscape/+series timeline] 
-shows about three release a year up to 2012 and none since. 
-[https://bugs.launchpad.net/inkscape/+bugs?field.searchtext=&search=Search&field.status%3Alist=FIXCOMMITTED&assignee_option=any&field.assignee=&field.bug_reporter=&field.bug_commenter=&field.subscriber=&field.structural_subscriber=&field.tag=&field.tags_combinator=ANY&field.has_cve.used=&field.omit_dupes.used=&field.omit_dupes=on&field.affects_me.used=&field.has_patch.used=&field.has_branches.used=&field.has_branches=on&field.has_no_branches.used=&field.has_no_branches=on&field.has_blueprints.used=&field.has_blueprints=on&field.has_no_blueprints.used=&field.has_no_blueprints=on&orderby=-date_last_updated&start=0 Fixes] are still committed, but how significant are the fixes? In other words, is the development community still active?
+shows about three release a year up to 2012 and none since 
+might suggest a decline in development. 
+A [http://inkscape.13.x6.nabble.com/Chill-for-0-91-td4969138.html code chill] 
+on the brink of 2013 seems to announce a next release, 
+these [http://www.ohloh.net/p/inkscape statistics] 
+might be also reassuring.
+
+
 
 <img src="http://wiki.dibl.googlecode.com/git/NodesOnOutlineView.png" align="right">
 
 = Bezier math =
 
-The image on the right zooms in on a tctc variant of the image above.
+The image on the right zooms in on a tctc variant of the first image.
+The grid lines illustrate the ratios of the overall stitch and each twist and cross.
+
+== Positions in a straight stitch ==
+
+The nodes and control points of the curves are all placed 
+on intersections of the outline view and horizontal grid lines. 
+A twist between twists has its nodes on the corners of a rectangle.
+Only a node of a twist that touches another twist has a control point.
+These control points are placed on the outline view 
+two grid lines above respective below the corresponding nodes.
+A node of a twist that touches a cross is moved up respective down by one grid line.
+Bumps in the blue and orange thread show we might need control points for these moved nodes after all. 
+The position of these control points should mirror the center of the corresponding cross.
+
+== Positions in a bent stitch ==
+
+When a stitch is morphed into another shape 
+(an example shown with the comined  view in the first image) 
+the nodes stay on the outline view. 
+Keeping the control points also at a bent outline view would create bumps,
+but to simplify things it might do for a prototype.
 To calculate the positions of nodes and control points, 
-the long edges of the outline views 
-need to be divided in _n_ sections of more or less equal length. 
+we can divide the long edges of the outline view 
+in _n_ sections of more or less equal length and count sections.
 The horizontal grid lines in the image on the right learns 
 we need five sections per twist plus one overall to get _n_.
 
-A twist between twists would have its nodes on the corners of a rectangle.
-We can position the control points of the twists two grid lines above respective below the corresponding nodes.
-A node of a twist that touches a cross is moved up respective down by one grid line.
-Bumps in the blue and orange thread show we might need control points for these moved nodes after all. 
-The position of these control points mirror the center of the corresponding cross.
+== Splitting a curve ==
 
-From the Bobbinwork [http://code.google.com/p/bobbinwork/wiki/TwistMarkMath twist marks]
-becomes clear that _n_ can't simply become _t_ in the Casteljau's algorithm.
+The Casteljau's algorithm can be used to split a curve into sections.
+From the Bobbinwork 
+[http://code.google.com/p/bobbinwork/wiki/TwistMarkMath twist marks]
+becomes clear that it is not trivial to get sections with equal lengths.
 The simple educated guess solution won't do in this case.
-This [http://pomax.github.io/bezierinfo/#tracing code example] with look up tables seems to have the answer.
+This [http://pomax.github.io/bezierinfo/#tracing code example] 
+with look up tables seems to have an answer.
+The number of intervals in the look-up table 
+would be some multitude of _n_.
