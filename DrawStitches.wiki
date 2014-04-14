@@ -77,9 +77,10 @@ in vector drawing tools and Bezier libraries,
 allowing to reuse the required code when implementing the edsired function(s).
 This section examines Inkscape to get an impression.
 
-<img src="http://wiki.dibl.googlecode.com/git/MultipleStitches.png" align="right">
 
 == Stroke to path ==
+
+<img src="http://wiki.dibl.googlecode.com/git/MultipleStitches.png" align="right">
 
 The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Creating.html#Stroke-To-Path Stroke To Path] 
 function creates an outline of wide lines.
@@ -87,9 +88,9 @@ Exchanging the endpoints of the pair views creates more or less
 the wide lines that serve as s skeleton for the outline view,
 but there are a few complications.
 
-* As shown by the combined view in the first image, a thread and pair view of a complete diagram might match, but the individual stitches have different boundaries. 
-* As shown in the figure one the right, the outlines overlap. A [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Stroke.html#Attributes-Stroke-Cap stroke cap] could fix that if only we could set the size of the cap.
-* The tool creates more than just corner nodes. The simplify tool, may even [https://bugs.launchpad.net/inkscape/+bug/170152 increase] the number of nodes. In our case we should simply remove the smooth nodes. The change in shape is probably acceptable.
+  * As shown by the combined view in the first image, a thread and pair view of a complete diagram might match, but the individual stitches have different boundaries. 
+  * As shown in the figure one the right, the outlines overlap. A [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Stroke.html#Attributes-Stroke-Cap stroke cap] could fix that if only we could set the size of the cap.
+  * The tool creates more than just corner nodes. The simplify tool, may even [https://bugs.launchpad.net/inkscape/+bug/170152 increase] the number of nodes. In our case we should simply remove the smooth nodes. The change in shape is probably acceptable.
 
 == Create Gaps / Complex strokes ==
 
@@ -112,10 +113,10 @@ A changes in shape of the original will be applied to both clones.
 
 http://wiki.dibl.googlecode.com/git/ComplexStroke.png
 
-* As long as groups are not in the way, the shapes can be normally adjusted with the node tool by selecting all objects: F2, CTRL-A. The bounding boxes however may cause some clutter.
-* Make sure to duplicate complex strokes with the option [http://wiki.dibl.googlecode.com/git/RelinkDuplicatedClones.png relink duplicated clones] switched on, available since release 0.47, by default it is switched off. Without relinking the paths are not independent. Reshaping the original would reshape the duplicate too.
-* When copy-pasting complex strokes, group before copy and ungroup after paste, thus you get rid of transformations and keep the clones on top of the originals.
-* The [EditDiagrams#Apply_color_to_the_threads thread style] plugin would need enhancement to deal with the clones.
+  * As long as groups are not in the way, the shapes can be normally adjusted with the node tool by selecting all objects: F2, CTRL-A. The bounding boxes however may cause some clutter.
+  * Make sure to duplicate complex strokes with the option [http://wiki.dibl.googlecode.com/git/RelinkDuplicatedClones.png relink duplicated clones] switched on, available since release 0.47, by default it is switched off. Without relinking the paths are not independent. Reshaping the original would reshape the duplicate too.
+  * When copy-pasting complex strokes, group before copy and ungroup after paste, thus you get rid of transformations and keep the clones on top of the originals.
+  * The [EditDiagrams#Apply_color_to_the_threads thread style] plugin would need enhancement to deal with the clones.
 
 Knots and complex strokes require the same base algoritm to assemble stitches. 
 Complex strokes just require to split nodes and add duplicates.
@@ -193,7 +194,7 @@ The position of these control points should mirror the center of the correspondi
 == Positions in a bent stitch ==
 
 When a stitch is morphed into another shape 
-(an example shown with the comined  view in the first image) 
+(an example shown with the combined  view in the first image) 
 the nodes stay on the outline view. 
 Keeping the control points also at a bent outline view would create bumps,
 but to simplify things it might do for a prototype.
