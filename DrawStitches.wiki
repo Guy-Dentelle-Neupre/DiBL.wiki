@@ -107,26 +107,31 @@ Would have to check behavior with the latest nightly build before
 
 Below an example of 
 [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Stroke.html complex strokes] customized to our needs. 
-In short: An original object defines the shape of the path.
-Two clones define the color and width.
-A changes in shape of the original will be applied to both clones.
+
 
 http://wiki.dibl.googlecode.com/git/ComplexStroke.png
 
+Keep a few things in mind to manually edit diagrams generated with complex strokes:
   * As long as groups are not in the way, the shapes can be normally adjusted with the node tool by selecting all objects: F2, CTRL-A. The bounding boxes however may cause some clutter.
+  * Without grouping you can't select a thread segment by clicking on it. You would at lest miss the invisible one of the the objects that compose the segment. You should select the area. 
   * Make sure to duplicate a segment (the original plus two clones of a complex stroke) with the option [http://wiki.dibl.googlecode.com/git/RelinkDuplicatedClones.png relink duplicated clones] switched on, available since release 0.47, by default it is switched off. Without relinking the paths are not independent. Reshaping the first segment would reshape the duplicated segment too.
   * When copy-pasting complex strokes, group before copy and ungroup after paste, thus you get rid of transformations and keep the clones in segments on top of the corresponding originals.
   * The [EditDiagrams#Apply_color_to_the_threads thread style] plugin would need enhancement to deal with the clones.
 
 Knots and complex strokes require the same base algorithm to assemble stitches. 
-Complex strokes just require to split paths at nodes and add duplicates to the segments.
+Complex strokes just require to split paths at nodes and add duplicates to the segments for the stroke properties.
 Enhancing the thread style might be less error prone than fixing the knot tool.
 Both might serve a larger community than just lace makers 
 and they might have different performance consequences for larger diagrams.
-Draw-the-sections-you-see would require another algorithm or reimplementing knots.
-Manual adjustments are also more complicated: 
-You would have to concentrate on three segments for a proper gap,
-with complex strokes you can concentrate on a nice bend of a single thread.
+
+Another alternative, draw-the-sections-you-see requires another algorithm.
+The approach forgets lace makers [concepts]
+that should somehow be reflected in software designed for lace makers.
+As a consequence manual adjustments are more complicated: 
+A user would have to concentrate on three segments for a proper gap.
+With complex strokes or knots a user can concentrate on a nice bend of a single thread,
+the software takes care of the complex maintenance of the looks of each cross and twist.
+
 
 == Geometric shapes ==
 
