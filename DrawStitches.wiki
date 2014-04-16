@@ -105,8 +105,8 @@ fixed and an option to switch all crossings at once or rather follow hints by th
 Would have to check behavior with the latest nightly build before 
 [https://bugs.launchpad.net/inkscape/+bugs?field.searchtext=knot reporting].
 
-The image below illustrates 
-[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Stroke.html complex strokes]. 
+Below an example of 
+[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Stroke.html complex strokes] customized to our needs. 
 In short: An original object defines the shape of the path.
 Two clones define the color and width.
 A changes in shape of the original will be applied to both clones.
