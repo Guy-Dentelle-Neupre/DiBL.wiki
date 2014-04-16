@@ -222,6 +222,7 @@ From the Bobbinwork
 becomes clear that it is not trivial to get sections with equal lengths.
 The simple educated guess solution won't do in this case.
 This [http://pomax.github.io/bezierinfo/#tracing code example] 
-with look up tables seems to have an answer.
+with look up tables seems to have an answer, though the code contains comment about an expensive operation, so it might not perform well for a large diagram.
 The number of intervals in the look-up table 
 would be some multitude of _n_.
+Inkscape delivers a [http://bazaar.launchpad.net/~inkscape.dev/inkscape/trunk/view/head:/share/extensions/bezmisc.py bezmisc.py]. At first sight it does not contain a look-up-table. 
