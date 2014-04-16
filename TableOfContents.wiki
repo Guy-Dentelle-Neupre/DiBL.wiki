@@ -16,6 +16,6 @@
     * [NewTemplates Create new templates].
     * [Annotations Conventions and Annotations].
     * [InputFiles Tiles and the matrix in input files].
-  * InstallInkscapeExtensions
+  * [InstallInkscapeExtensions Install Inkscape Extensions]
     * [PolarGrids polar grids]
     * [EditDiagrams#Apply_color_to_the_threads thread style]
