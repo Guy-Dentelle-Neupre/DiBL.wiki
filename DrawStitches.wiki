@@ -105,17 +105,18 @@ fixed and an option to switch all crossings at once or rather follow hints by th
 Would have to check behavior with the latest nightly build before 
 [https://bugs.launchpad.net/inkscape/+bugs?field.searchtext=knot reporting].
 
-Below an example of 
-[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Stroke.html complex strokes] customized to our needs. 
-
+This manual describes 
+[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Stroke.html complex strokes] 
+at the bottom of the page. 
+Below an example customized to our needs. 
 
 http://wiki.dibl.googlecode.com/git/ComplexStroke.png
 
 Keep a few things in mind to manually edit diagrams generated with complex strokes:
   * As long as groups are not in the way, the shapes can be normally adjusted with the node tool by selecting all objects: F2, CTRL-A. The bounding boxes however may cause some clutter.
-  * Without grouping you can't select a thread segment by clicking on it. You would at lest miss the invisible one of the the objects that compose the segment. You should select the area. 
-  * Make sure to duplicate a segment (the original plus two clones of a complex stroke) with the option [http://wiki.dibl.googlecode.com/git/RelinkDuplicatedClones.png relink duplicated clones] switched on, available since release 0.47, by default it is switched off. Without relinking the paths are not independent. Reshaping the first segment would reshape the duplicated segment too.
-  * When copy-pasting complex strokes, group before copy and ungroup after paste, thus you get rid of transformations and keep the clones in segments on top of the corresponding originals.
+  * Without grouping you can't select a thread segment by clicking on it. You would at lest miss the invisible one of the the objects that compose the segment. You should select the area containing the segment. 
+  * Make sure to duplicate a segment (the original plus two clones of a complex stroke) with the option [http://wiki.dibl.googlecode.com/git/RelinkDuplicatedClones.png relink duplicated clones] switched on, available since release 0.47, by default it is switched off. Without relinking the segments are not independent. Reshaping the first segment would reshape the duplicated segment too.
+  * When copy-pasting complex strokes, group before copy and ungroup after paste, thus you get rid of transformations and keep the clones in the segments on top of the corresponding originals.
   * The [EditDiagrams#Apply_color_to_the_threads thread style] plugin would need enhancement to deal with the clones.
 
 Knots and complex strokes require the same base algorithm to assemble stitches. 
