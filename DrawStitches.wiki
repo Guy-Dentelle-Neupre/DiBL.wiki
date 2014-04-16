@@ -22,7 +22,7 @@ as interactive drawing with a vector editor.
 
 It looked quite complex to deduce an elegant algorithm form 
 [http://wiki.dibl.googlecode.com/git/DisectZip.png this initial sketch].
-Explanation of the image below seems to make things relatively straight forward.
+Analyzing the image below seems to make things relatively straight forward.
 A complete diagram won't give an impression of the texture as it ignores tension,
 but it allows to follow how a thread runs through the lace
 as for example shown by the screenshot at the bottom of [EditDiagrams this page].
