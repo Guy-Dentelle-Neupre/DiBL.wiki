@@ -124,6 +124,7 @@ Complex strokes just require to split paths at nodes and add duplicates to the s
 Enhancing the thread style might be less error prone than fixing the knot tool.
 Both might serve a larger community than just lace makers 
 and they might have different performance consequences for larger diagrams.
+Using the complex strokes makes editing of generated diagrams more complex.
 
 Another alternative, draw-the-sections-you-see requires another algorithm.
 The approach forgets lace makers [concepts]
