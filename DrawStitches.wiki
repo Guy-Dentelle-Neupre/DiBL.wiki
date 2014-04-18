@@ -209,6 +209,7 @@ When a stitch is morphed into another shape
 the nodes stay on the outline view. 
 Keeping the control points also at a bent outline view would create bumps,
 but to simplify things it might do for a prototype.
+The tool "make selected nodes smooth" or some variant for split paths can fix it.
 To calculate the positions of nodes and control points, 
 we can divide the long edges of the outline view 
 in _n_ sections of more or less equal length and count sections.
