@@ -8,4 +8,4 @@
     * [PolarGrids polar grids]
     * [http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html rectangular grids]
     * grounds from [http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html pair traversal patterns]
-  * An old [http://dibl.googlecode.com/git/web/flanders/original.html online generator] for flanders grounds (no installation required, implementation based on gif / javascript, kept for historical reasons)
+  * An old [http://wiki.dibl.googlecode.com/git/web/flanders/original.html online generator] for flanders grounds (no installation required, implementation based on gif / javascript, kept for historical reasons)
