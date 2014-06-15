@@ -1,0 +1,104 @@
+#summary hints and guidelines for developers
+#labels Phase-Implementation
+<wiki:toc/>
+
+= Requirements =
+
+A development environment requires a Git client and a Maven client, standalone and/or integrated in an IDE. Some subprojects require Java-6^+^, the inkscape sub project requires an installed Inkscape instance.
+
+DiBL uses the [http://git-scm.com/book/ch5-1.html#Integration-Manager-Workflow integration manager workflow] for version control, you can create your public clone [http://code.google.com/p/dibl/source/clones here] or [http://code.google.com/p/dibl/source/checkout somewhere else].
+
+
+= Eclipse =
+
+Eclipse is just one of the IDE's you can use. 
+
+Recommended plugin:
+  * [http://www.objectaid.com/ ObjectAid] to keep the [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/doc/classes.png class diagram] up to date and use it for navigation.
+
+The following scenarios are intended for Eclipse users new to Git and/or Maven.
+
+
+== Git ==
+
+  * Right click in the "git repositories" view and [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Repository_using_Copy_and_Paste paste] the URL of your public clone
+  * It will show up as the "origin" repository
+  * [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration Add] the primary project with remote name "blessed" and URL http://code.google.com/p/dibl/
+  * You might want to add a password to the repositories
+  * The [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration staging view] is your friend to manage your commits.
+
+[http://code.google.com/p/dibl/feeds Stay posted] on changes in the project, fetch/pull/merge these changes from "blessed/master" before issuing a request to pull your changes back into the project.
+
+
+== Maven ==
+
+The git scenario describes how to obtain a local folder `dibl` containing the folders `.git` and `src` and the files `.gitignore` and `pom.xml`. The dibl project should not yet be in the project explorer. If it got there as a side effect of another cloning scenario, you might have to remove from the project explorer it and import it properly:
+
+  * File menu - maven - [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project] - browse to the local dibl folder 
+  * Check the projects you are interested in
+  * Build the projects with the master build (its starts with the sub projects that create zip/tar.gz files to install) or build each project one by one. Anyway:  right click an imported project - run as - [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-menu.png maven build...] -  fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install". Or use the command "`mvn clean install`".
+
+
+== Desired results ==
+
+The screenshot below shows the desired result. 
+
+http://wiki.dibl.googlecode.com/git/git-repo-view.png
+
+
+= JUnit tests =
+
+Many test are not much more than smoke tests if just executed. Visually examine the diagrams produced in the target folders. If they are different from the template, look like a diagram and don't have internal loose ends, they are usually OK.
+
+= Directory structure (assembly) =
+
+The directory structure of the subprojects look like but don't yet exactly match the suggested 
+[http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html standard structure]. 
+
+Note that some of the projects have a folder src/main/assembly.
+These folder have a dist.xml file that packages compilation results and the rest of the assembly folder in a zip respective a tar.gz.
+This xml file may put the version number of the pom file in some of the files.
+So far, the created packages are neither installers nor executables.
+So a wiki page and/or readme file in te package should explain installation and execution.
+
+
+= Inkscape extensions =
+
+See http://wiki.inkscape.org/wiki/index.php/Script_extensions
+
+You might not want to copy the .inx and .py files between the Inkscape extension folder (the execution environment) and the local git repository of DiBL (the IDE environment). In a unix/OS-X environment you can create links from inkscpae files to git files with the command 
+{{{
+ln -s <git-file> <inkscape-file>
+}}}
+A change in a .inx file requires a restart of Inkscape, to test a change in a .py file, you can even keep the dialog open.
+
+Suggestion for files related to a specific extension: repeat the extension name in the assembly/dist tree. 
+
+= Publish deliverables =
+
+  * remove -SNAPSHOT from the project version in the pom file
+  * build the project
+  * copy the zip / tar.gz to the git repository`*` of code.google.com/p/dibl.download/, move previous versions into the older-versions folder
+  * increase the version number in the pom file and restore the -SNAPSHOT suffix
+  * push the changes to the dibl and dibl.download repositories
+
+`*`: Sadly both github and googlecode terminated their download facilities and the source forge download turned into an ad-trap
+
+= API for dibl-tiles =
+
+The API is the heart of the main class in the sub project dibl-tiles. It is also demonstrated with 
+[http://code.google.com/p/dibl/source/browse/standalone/tiles/dibl-tiles/src/test/java/dibl/ApiTest.java tests]. 
+The idea in short is:
+{{{
+new TemplateDoc(inputStream).replaceBoth(stitches, tuples).write(outputStream);
+}}}
+But you can also replace just the stitches, replacing just  
+[InputFiles#Nodes_/_Tuples tuples]
+is not implemented.
+A node in a diagram is only 
+[http://code.google.com/p/dibl/wiki/Annotations?ts=1383847690&updated=Annotations#Replacing replaced] 
+if the resulting stitch/tuple combination exists as a 
+[http://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#955 label]
+in the 
+[http://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#947 pile] 
+of stitches. This pile is more or less a stack of tiles as illustrated by the logo of the project.

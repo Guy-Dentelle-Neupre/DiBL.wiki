@@ -1,0 +1,63 @@
+#summary Install Inkscape extensions
+
+<h1>Install DiBL's Inkscape extensions</h1>
+
+The home page of the project lists a few Inkscape extension. 
+This page explains how to install them. 
+
+<wiki:toc/>
+
+= Install Inkscape =
+
+Inkscape is a free, open source drawing tool that runs on Windows, Mac OS X and Linux. 
+It is very similar to Adobe Illustrator. 
+You can download Inkscape from the following website: 
+[http://www.inkscape.org/en/download/ www.inkscape.org]
+
+Note: If you are using Mac OS X Mountain Lion (10.8) or higher, you will need to take some 
+[http://wiki.inkscape.org/wiki/index.php/Installing_Inkscape#Installing_on_a_Mac extra steps] 
+in order to make Inkscape work.
+
+
+= Download lace extensions =
+
+[http://download.dibl.googlecode.com/git/ Download]
+the latest dibl-inscape file that matches you system:
+
+|| windows || `.zip` ||
+|| other systems  || `.tar.gz` ||
+
+The download contains a folder with input files and pairs of the following types of files: 
+
+  * `lace_XXX.inx`
+  * `lace_XXX.py`
+
+
+= Install the extensions =
+
+Extract the files from the zip file, 
+put the input folder were you can easily reach them, 
+place the inx/py pairs of files in the Inkscape extensions folder. 
+You may need administrators rights for the latter.
+Location of the extension folder:
+
+|| Windows        || `C:\Program Files\Inkscape\share\extensions` ||
+|| Windows 64 bit || `C:\Program Files (x86)\Inkscape\share\extensions` ||
+|| Linux          || `/usr/share/inkscape/extensions` ||
+|| Mac OS X       || `/Applications/Inkscape.app/Contents/Resources/extensions` <br><br> With the Finder: <br> - applications <br> - right-click Inkscape <br> - show contents <br> - drill down to Resources/extensions ||
+
+For more information, consult the 
+[http://wiki.inkscape.org/wiki/index.php/Script_extensions#Installing Inkscape Extensions wiki page]. 
+For more extensions consult the [http://wiki.inkscape.org/wiki/index.php/Extension_repository repository page].
+
+
+= Launch the tools =
+
+When you start Inkscape, if the lace tool extensions are installed correctly 
+you should see a menu called "Bobbin Lace" under the main "Extensions" menu. 
+Under the "Bobbin Lace" menu you will see an option for each pair of the installed inx/py files.
+Consult the links below the screen shot for explanations per Inkscape extension.
+
+http://wiki.dibl.googlecode.com/git/LaunchInkscapeExtensions.png
+
+|| [AvailableTools comment] - _right-click on the links below to show them in another tab or window._ <wiki:gadget url="http://wiki.dibl.googlecode.com/git/AvailableTools.xml" height="280" width="625" border="0" /> ||
