@@ -4,6 +4,6 @@
 
 There seems to be no edit button for translated pages. You can preview your draft here, but save the content [https://code.google.com/p/dibl/source/browse/?repo=wiki#git%2Ffr%253Fstate%253Dclosed here].
 
+You don't need to make an accurate translation. Play around and explain in your own words.
+
 = Draft content below =
-
-
