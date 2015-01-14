@@ -1,14 +1,15 @@
 #summary Table Of Contents alias Sidebar of the wiki pages
 
   * [AvailableTools Available Tools]
-  * Guidelines for [Developers developers] 
-  * Ideas
-    * Bobbin Lace [concepts].
-    * [DrawStitches Draw] thread diagrams stitch by stitch.
-  * [HistoricalNotes Historical]
-    * An online ground [http://dibl.googlecode.com/git/web/flanders/original.html generator] for Flanders.
-    * Preliminary [http://wiki.dibl.googlecode.com/git/BobbinLaceDiagramTemplates.pdf design] thougths.
-    * Tiled templates [ComparedWithBobbinwork compared] with the abandoned Bobbinwork.
+    * Offline ground generators
+      * [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html Flanders]
+      * [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html diagonal]
+      * [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html interleaved]
+    * [InstallInkscapeExtensions Inkscape Extensions]
+      * [PolarGrids polar grids]
+      * [EditDiagrams#Apply_color_to_the_threads thread style]
+    * Online ground generator
+      * [http://dibl.googlecode.com/git/web/flanders/original.html Flanders] kept for historical reasons.
   * [TiledTemplates Tiled templates]
     * [Install Install and execute].
     * [EditDiagrams Edit a diagram].
@@ -17,6 +18,10 @@
     * [NewTemplates Create new templates].
     * [Annotations Conventions and Annotations].
     * [InputFiles Tiles and the matrix in input files].
-  * [InstallInkscapeExtensions Install Inkscape Extensions]
-    * [PolarGrids polar grids]
-    * [EditDiagrams#Apply_color_to_the_threads thread style]
+  * Guidelines for [Developers developers] 
+  * Ideas and concepts
+    * Bobbin Lace [concepts].
+    * [DrawStitches Draw] thread diagrams stitch by stitch.
+  * [HistoricalNotes Historical]
+    * Preliminary [http://wiki.dibl.googlecode.com/git/BobbinLaceDiagramTemplates.pdf design] thougths.
+    * Tiled templates [ComparedWithBobbinwork compared] with the abandoned Bobbinwork.
