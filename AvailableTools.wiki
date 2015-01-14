@@ -1,4 +1,5 @@
 #summary Overview of available tools
+#labels Featured
 
   * Offline generators of tiled templates alias working diagrams (implementation based on svg / java) of 
     * [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html Flanders grounds]
