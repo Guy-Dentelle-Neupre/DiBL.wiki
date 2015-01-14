@@ -1,0 +1,9 @@
+#summary translators sandbox.
+
+= Introduction =
+
+There seems to be no edit button for translated pages. You can preview your draft here, but save the content [https://code.google.com/p/dibl/source/browse/?repo=wiki#git%2Ffr%253Fstate%253Dclosed here].
+
+= Draft content below =
+
+
