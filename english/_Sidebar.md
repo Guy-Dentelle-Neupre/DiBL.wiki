@@ -5,7 +5,7 @@
     * [[interleaved | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html ]]
   * [[Inscape Extensions | Install Inkscape Extensions ]]
     * [[Polar Grids]]
-    * [[thread style | EditDiagrams#Apply_color_to_the_threads]]
+    * [[thread style | Edit Diagrams#Apply_color_to_the_threads]]
     * [[rectangular grids | http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html]]
     * grounds from [[pair traversal patterns | http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html]] 
   * Online ground generator
@@ -13,10 +13,10 @@
 * [[Tiled Templates]]
   * [[Edit Diagrams]].
   * [[Why no interleaved patterns? | No Interleaved]].
-  * [[Extend a palette of stitches | New Stitches ]].
-  * [[Create New Templates ]].
+  * [[Extend a palette of stitches | Create New Stitches ]].
+  * [[Create New Templates | New Templates]].
   * [[Conventions and Annotations | Annotations ]].
-  * [[Tiles and the matrix in input files | InputFiles ]].
+  * [[Tiles and the matrix in input files | Input Files ]].
 * Guidelines for [[Developers]]
 * Ideas and concepts
   * Bobbin Lace [[concepts]].
