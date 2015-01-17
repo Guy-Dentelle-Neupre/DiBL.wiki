@@ -1,9 +1,0 @@
-#summary translators sandbox.
-
-= Introduction for translators =
-
-There seems to be no edit button for translated pages. You can compose and preview your draft below, but save the content in the [https://code.google.com/p/dibl/source/browse/?repo=wiki folder] of your language.
-
-You don't need to make an accurate translation. Play around and explain in your own words. You may also want translated versions of these [https://code.google.com/p/dibl/source/browse/#git%2Fstandalone%2Ftiles%2Fdibl-tiles%2Fsrc%2Fmain%2Fassembly%2Fweb html] pages, follow the raw links to see what shows up to visitors. For now save the translated web pages between the translated wiki pages.
-
-= Draft content below =
