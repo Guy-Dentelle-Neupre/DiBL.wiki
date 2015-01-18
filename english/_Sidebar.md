@@ -1,3 +1,6 @@
+* Guidelines for 
+  * [[Developers]]
+  * [[wiki contributors | Guide lines for wiki contributors]]
 * [[Available Tools]]
   * Offline ground generators:
     * [[ Flanders | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html ]]
@@ -16,9 +19,6 @@
   * [[Create New Templates | New Templates]]
   * [[Conventions and Annotations | Annotations ]]
   * [[Matrix in input files | Input Files ]]
-* Guidelines for 
-  * [[Developers]]
-  * [[wiki contributors | Guide lines for wiki contributors]]
 * Ideas and concepts
   * Bobbin Lace [[concepts]]
   * [[Draw | Draw Stitches]] thread diagrams stitch by stitch
