@@ -1,5 +1,3 @@
-#summary Draw thread diagrams of stitches.
-
 Lace makers use both thread diagrams and pair diagrams 
 for instructions to reproduce a piece of lace.
 Pair diagrams are much easier to draw.
@@ -13,15 +11,14 @@ but allows more variations than these common
 [http://gwydir.demon.co.uk/jo/lace/stitches.htm examples].
 The transition from pairs to threads has its use 
 both in batch processing (as for example to generate a
-[https://code.google.com/p/dibl/wiki/NewStitches palette of stitches] 
+[[Create New Stitches | palette of stitches]] 
 for tiled templates)
 as interactive drawing with a vector editor.
  
-<wiki:toc>
 = Draw thread diagrams of stitches =
 
 It looked quite complex to deduce an elegant algorithm form 
-[http://wiki.dibl.googlecode.com/git/DisectZip.png this initial sketch].
+[https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/DisectZip.png this initial sketch].
 Analyzing the image below seems to make things relatively straight forward.
 A complete diagram won't give an impression of the texture as it ignores tension,
 but it allows to follow how a thread runs through the lace
@@ -44,7 +41,7 @@ Another [http://www.lokk.nl/techniek/omkeerslag.php turning stitch],
 for other purposes, is created by dropping the second cross.
 Plaits are just repeating more twist-cross sequences.
 
-http://wiki.dibl.googlecode.com/git/ComplexStroke.svg
+[[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ComplexStroke.svg]]
 
 The thread view is composed of more or less S-shaped Bezier curves.
 You can play with the blue dot's in the figures of 
@@ -67,7 +64,7 @@ they are just combined otherwise to get different curves.
 More or less: The combined view shows that the end nodes of the pair view are shifted
 in relation to the outline/thread-view.
 Otherwise the sections with crosses would get stretched too much.
-The same principle is [NewStitches#Pair_traversal_patterns explained] for tiles. 
+The same principle is [[Create-New-Stitches#Stitches_for_diagonal_pair_traversal_templates | explained ]] for tiles. 
 
 
 = Exploring Inkscape tools =
@@ -80,7 +77,7 @@ This section examines Inkscape to get an impression.
 
 == Stroke to path ==
 
-<img src="http://wiki.dibl.googlecode.com/git/MultipleStitches.png" align="right">
+<img src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/MultipleStitches.png" align="right">
 
 The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Creating.html#Stroke-To-Path Stroke To Path] 
 function creates an outline of wide lines.
@@ -88,9 +85,9 @@ Exchanging the endpoints of the pair views creates more or less
 the wide lines that serve as s skeleton for the outline view,
 but there are a few complications.
 
-  * As shown by the combined view in the first image, a thread and pair view of a complete diagram might match, but the individual stitches have different boundaries. 
-  * As shown in the figure one the right, the outlines overlap. A [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Stroke.html#Attributes-Stroke-Cap stroke cap] could fix that if only we could set the size of the cap.
-  * The tool creates more than just corner nodes. The simplify tool, may even [https://bugs.launchpad.net/inkscape/+bug/170152 increase] the number of nodes. In our case we should simply remove the smooth nodes. The change in shape is probably acceptable.
+* As shown by the combined view in the first image, a thread and pair view of a complete diagram might match, but the individual stitches have different boundaries. 
+* As shown in the figure one the right, the outlines overlap. A [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Stroke.html#Attributes-Stroke-Cap stroke cap] could fix that if only we could set the size of the cap.
+* The tool creates more than just corner nodes. The simplify tool, may even [https://bugs.launchpad.net/inkscape/+bug/170152 increase] the number of nodes. In our case we should simply remove the smooth nodes. The change in shape is probably acceptable.
 
 == Create Gaps / Complex strokes ==
 
@@ -110,14 +107,14 @@ This manual describes
 at the bottom of the page. 
 Below an example customized to our needs. 
 
-http://wiki.dibl.googlecode.com/git/ComplexStroke.png
+[[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ComplexStroke.png]]
 
 Keep a few things in mind to manually edit diagrams generated with complex strokes:
-  * As long as groups are not in the way, the shapes can be normally adjusted with the node tool by selecting all objects: F2, CTRL-A. The bounding boxes however may cause some clutter.
-  * Without grouping you can't select a thread segment by clicking on it. You would at lest miss the invisible one of the the objects that compose the segment. You should select the area containing the segment. 
-  * Make sure to duplicate a segment (the original plus two clones of a complex stroke) with the option [http://wiki.dibl.googlecode.com/git/RelinkDuplicatedClones.png relink duplicated clones] switched on, available since release 0.47, by default it is switched off. Without relinking the segments are not independent. Reshaping the first segment would reshape the duplicated segment too.
-  * When copy-pasting complex strokes, group before copy and ungroup after paste, thus you get rid of transformations and keep the clones in the segments on top of the corresponding originals.
-  * The [EditDiagrams#Apply_color_to_the_threads thread style] plugin would need enhancement to deal with the clones.
+* As long as groups are not in the way, the shapes can be normally adjusted with the node tool by selecting all objects: F2, CTRL-A. The bounding boxes however may cause some clutter.
+* Without grouping you can't select a thread segment by clicking on it. You would at lest miss the invisible one of the the objects that compose the segment. You should select the area containing the segment. 
+* Make sure to duplicate a segment (the original plus two clones of a complex stroke) with the option [http://wiki.dibl.googlecode.com/git/RelinkDuplicatedClones.png relink duplicated clones] switched on, available since release 0.47, by default it is switched off. Without relinking the segments are not independent. Reshaping the first segment would reshape the duplicated segment too.
+* When copy-pasting complex strokes, group before copy and ungroup after paste, thus you get rid of transformations and keep the clones in the segments on top of the corresponding originals.
+* The [EditDiagrams#Apply_color_to_the_threads thread style] plugin would need enhancement to deal with the clones.
 
 Knots and complex strokes require the same base algorithm to assemble stitches. 
 Complex strokes just require to split paths at nodes and add duplicates to the segments for the stroke properties.
@@ -212,9 +209,9 @@ but to simplify things it might do for a prototype.
 The tool "make selected nodes smooth" or some variant for split paths can fix it.
 To calculate the positions of nodes and control points, 
 we can divide the long edges of the outline view 
-in _n_ sections of more or less equal length and count sections.
+in ''n'' sections of more or less equal length and count sections.
 The horizontal grid lines in the image on the right learns 
-we need five sections per twist plus one overall to get _n_.
+we need five sections per twist plus one overall to get ''n''.
 
 == Splitting a curve ==
 
@@ -226,5 +223,5 @@ The simple educated guess solution won't do in this case.
 This [http://pomax.github.io/bezierinfo/#tracing code example] 
 with look up tables seems to have an answer, though the code contains comment about an expensive operation, so it might not perform well for a large diagram.
 The number of intervals in the look-up table 
-would be some multitude of _n_.
+would be some multitude of ''n''.
 Inkscape delivers a [http://bazaar.launchpad.net/~inkscape.dev/inkscape/trunk/view/head:/share/extensions/bezmisc.py bezmisc.py]. At first sight it does not contain a look-up-table. 
