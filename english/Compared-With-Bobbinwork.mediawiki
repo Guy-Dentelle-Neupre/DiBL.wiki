@@ -1,4 +1,4 @@
-= DiBL compared with BobbinWork =
+= Tiled Templates compared with BobbinWork =
 
 {| class="wikitable"
 |
