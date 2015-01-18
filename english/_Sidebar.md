@@ -22,4 +22,4 @@
   * [[Draw | Draw Stitches]] thread diagrams stitch by stitch
 * [[Historical Notes]]
   * Preliminary [[design | https://cdn.rawgit.com/wiki/jo-pol/DiBL/BobbinLaceDiagramTemplates.pdf ]] thougths
-  * Tiled templates [[Compared With Bobbinwork ]]
+  * [[Tiled templates Compared With Bobbinwork ]]

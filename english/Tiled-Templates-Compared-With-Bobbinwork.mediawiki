@@ -1,8 +1,6 @@
-= Tiled Templates compared with BobbinWork =
-
 {| class="wikitable"
 |
-| DiBL	 
+| DiBL's [[Tiled Templates]]	 
 | [http://bobbinwork.googlecode.com BobbinWork]	 
 |-
 | Draw new diagrams
