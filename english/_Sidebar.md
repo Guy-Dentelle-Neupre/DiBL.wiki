@@ -16,7 +16,9 @@
   * [[Create New Templates | New Templates]]
   * [[Conventions and Annotations | Annotations ]]
   * [[Matrix in input files | Input Files ]]
-* Guidelines for [[Developers]]
+* Guidelines for 
+  * [[Developers]]
+  * [[Guide lines for wiki contributors | wiki contributors]]
 * Ideas and concepts
   * Bobbin Lace [[concepts]]
   * [[Draw | Draw Stitches]] thread diagrams stitch by stitch
