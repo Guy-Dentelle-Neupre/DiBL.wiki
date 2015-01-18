@@ -97,7 +97,7 @@ The tiled templates use small circles in the background color
 between two thread segments.
 The [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-LivePathEffects-Knot.html Knot effect]
 looks a good alternative at first sight.
-It would require to have [http://wiki.dibl.googlecode.com/git/knot.svg bugs]
+It would require to have [https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/knot.svg bugs]
 fixed and an option to switch all crossings at once or rather follow hints by the z-order of the segments.
 Would have to check behavior with the latest nightly build before 
 [https://bugs.launchpad.net/inkscape/+bugs?field.searchtext=knot reporting].
@@ -112,7 +112,7 @@ Below an example customized to our needs.
 Keep a few things in mind to manually edit diagrams generated with complex strokes:
 * As long as groups are not in the way, the shapes can be normally adjusted with the node tool by selecting all objects: F2, CTRL-A. The bounding boxes however may cause some clutter.
 * Without grouping you can't select a thread segment by clicking on it. You would at lest miss the invisible one of the the objects that compose the segment. You should select the area containing the segment. 
-* Make sure to duplicate a segment (the original plus two clones of a complex stroke) with the option [http://wiki.dibl.googlecode.com/git/RelinkDuplicatedClones.png relink duplicated clones] switched on, available since release 0.47, by default it is switched off. Without relinking the segments are not independent. Reshaping the first segment would reshape the duplicated segment too.
+* Make sure to duplicate a segment (the original plus two clones of a complex stroke) with the option [https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/RelinkDuplicatedClones.png relink duplicated clones] switched on, available since release 0.47, by default it is switched off. Without relinking the segments are not independent. Reshaping the first segment would reshape the duplicated segment too.
 * When copy-pasting complex strokes, group before copy and ungroup after paste, thus you get rid of transformations and keep the clones in the segments on top of the corresponding originals.
 * The [EditDiagrams#Apply_color_to_the_threads thread style] plugin would need enhancement to deal with the clones.
 
