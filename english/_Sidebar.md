@@ -18,7 +18,7 @@
   * [[Matrix in input files | Input Files ]]
 * Guidelines for 
   * [[Developers]]
-  * [[wiki contributors | Guide lines for wiki contributors]]
+  * [[Guide lines for wiki contributors|wiki contributors ]]
 * Ideas and concepts
   * Bobbin Lace [[concepts]]
   * [[Draw | Draw Stitches]] thread diagrams stitch by stitch
