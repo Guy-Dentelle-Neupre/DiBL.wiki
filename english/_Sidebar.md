@@ -10,16 +10,16 @@
   * Online ground generator
     * [[Flanders | https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html]]
 * [[Tiled Templates]]
-  * [[Edit Diagrams]].
-  * [[Why no interleaved patterns? | No Interleaved]].
-  * [[Extend palette of stitches | Create New Stitches ]].
-  * [[Create New Templates | New Templates]].
-  * [[Conventions and Annotations | Annotations ]].
-  * [[Matrix in input files | Input Files ]].
+  * [[Edit Diagrams]]
+  * [[Why no interleaved patterns? | No Interleaved]]
+  * [[Extend palette of stitches | Create New Stitches ]]
+  * [[Create New Templates | New Templates]]
+  * [[Conventions and Annotations | Annotations ]]
+  * [[Matrix in input files | Input Files ]]
 * Guidelines for [[Developers]]
 * Ideas and concepts
-  * Bobbin Lace [[concepts]].
-  * [[Draw | Draw Stitches]] thread diagrams stitch by stitch.
+  * Bobbin Lace [[concepts]]
+  * [[Draw | Draw Stitches]] thread diagrams stitch by stitch
 * [[Historical Notes]]
-  * Preliminary [[design | https://cdn.rawgit.com/wiki/jo-pol/DiBL/BobbinLaceDiagramTemplates.pdf ]] thougths.
-  * Tiled templates [[Compared With Bobbinwork ]].
+  * Preliminary [[design | https://cdn.rawgit.com/wiki/jo-pol/DiBL/BobbinLaceDiagramTemplates.pdf ]] thougths
+  * Tiled templates [[Compared With Bobbinwork ]]
