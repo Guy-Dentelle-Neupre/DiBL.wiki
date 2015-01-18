@@ -1,15 +1,11 @@
 * [[Available Tools]]
-  * Offline ground generators
-    * [[Flanders | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html ]]
-    * [[diagonal | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html ]]
-    * [[interleaved | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html ]]
-  * [[Inscape Extensions | Install Inkscape Extensions ]]
+  * Offline ground generators: [[ Flanders | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html ]], [[diagonal | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html ]], [[interleaved | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html ]]
+  * [[ Install Inkscape Extensions ]]
     * [[Polar Grids]]
     * [[thread style | Edit Diagrams#Apply_color_to_the_threads]]
-    * [[rectangular grids | http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html]]
-    * grounds from [[pair traversal patterns | http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html]] 
+    * [[grounds and rectangular grids | http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html]]
   * Online ground generator
-    * [[Flanders | https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html]] kept for historical reasons.
+    * [[Flanders | https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html]]
 * [[Tiled Templates]]
   * [[Edit Diagrams]].
   * [[Why no interleaved patterns? | No Interleaved]].
