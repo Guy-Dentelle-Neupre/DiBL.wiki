@@ -1,5 +1,3 @@
-#summary Historical notes.
-
 = Historical notes =
 
 Everything started with a template for Flanders meshes published in the Kantbrief of 
