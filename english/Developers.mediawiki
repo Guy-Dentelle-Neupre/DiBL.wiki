@@ -1,3 +1,5 @@
+''Note that this guideline was written for googlecode, it needs adjustments for github.''
+
 = Requirements =
 
 A development environment requires a Git client and a Maven client, standalone and/or integrated in an IDE. Some subprojects require Java-6''+'', the inkscape sub project requires an installed Inkscape instance.
