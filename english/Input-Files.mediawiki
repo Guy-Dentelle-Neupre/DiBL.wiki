@@ -1,7 +1,3 @@
-#summary The content of the input files.
-#sidebar TableOfContents
-<wiki:toc/>
-
 <h1> Text version of pair traversal diagrams </h1>
 
 This article discusses some rather technical properties of pair traversal diagrams diagrams as well as thread diagrams.
@@ -11,15 +7,16 @@ The text input files are machine-friendly versions of the basic
 The first line in a text file specifies the dimensions of a matrix, the next lines are rows of a matrix. 
 Each matrix element represents a node in a pair traversal diagram.
 
-<img src="http://wiki.dibl.googlecode.com/git/tuple.png" align="right"></img>
 
 == Nodes / Tuples ==
+
+<img src="http://wiki.dibl.googlecode.com/git/tuple.png" align="right"></img>
 
 The code calls the matrix elements tuples. 
 Each element in a tuple corresponds with a neighboring node. 
 A positive number means something  incoming, a negative number something outgoing, a zero means no connection. 
 A one is just a pair, two a plait; see 
-[http://laceioli.ning.com/forum/topics/designing-new-bobbin-lace-stitches?groupUrl=contemporary-bobbin-lace&page=4#comments this discussion]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png. 
+[http://laceioli.ning.com/forum/topics/designing-new-bobbin-lace-stitches?groupUrl=contemporary-bobbin-lace&page=4#comments this discussion].
 The tuple for the red dot in the image is (1,0,0,1,0,0,-1,-1) 
 
 The templates for the basic pair traversals used to have shorter tuples: a3 and a7 were omitted. 
@@ -34,7 +31,7 @@ Tiles can have different shapes and arrangements, to name a few: diamonds, brick
 The content of a tile is not restricted by the boundaries of the tile as long as the content obeys certain rules. In a way a jigsaw piece could be considered as a rectangular tile with different boundaries for the content.
 
 The 2012 versions of pair traversals were diamond tiles. 
-The [http://web.uvic.ca/~vmi/papers/diagonalpatterns.html oct 2013]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png
+The [http://web.uvic.ca/~vmi/papers/diagonalpatterns.html oct 2013]
 version use brick tiles.
 
 == Matrix for a diamond tiles mapped on a checkerboard ==
@@ -45,14 +42,14 @@ The grey diamonds show other tiles that could be selected from a repeating patte
 The blue arrows show the working orders a lace maker can choose. 
 Flip the undistorted green tile along the X or Y axis, means flip the matrix along a diagonal.
 
-http://wiki.dibl.googlecode.com/git/TileOrientations.svg
+[[images/TileOrientations.svg]]
 
 == Flanders ==
 
 The [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/input/flanders.svg Flanders] 
 template is introduced as a custom diagram. 
 There is also a Flanders alias Torchon rose ground between the [NoInterleaved interleaved] patterns: 
-figure 8 of Veronika Irvine's [http://web.uvic.ca/~vmi/papers/veronika_bridges2012.pdf paper]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png 
+figure 8 of Veronika Irvine's [http://web.uvic.ca/~vmi/papers/veronika_bridges2012.pdf paper] 
 
 The green grid shows the checkerboard tiles as shown in the paper.
 The tile in the template has the same size. 
@@ -61,4 +58,4 @@ it is repeated twice in the tile of the template.
 The stitches in the red diamond are numbered in working order from A1 to B3, 
 mimicking but not really matching the cells of a matrix.
 
-http://wiki.dibl.googlecode.com/git/FlandersTiles.png
+[[images/FlandersTiles.png]]
