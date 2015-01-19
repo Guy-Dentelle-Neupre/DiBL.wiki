@@ -48,7 +48,7 @@ The clutter of bounding boxes shows that each dot and line segment is selected a
 
 = Apply color to the threads =
 
-<img align="right" src="http://wiki.dibl.googlecode.com/git/TilesUngrouped.png">
+<img align="right" src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/TilesUngrouped.png">
 
 The main purpose of the thread diagrams is to examine how individual threads run through the lace. 
 A different color and/or width for individual threads makes this research easier. 
@@ -65,19 +65,19 @@ a segment prepared to paint the rest of the thread green.
 The opened menu shows how to get the dialog. 
 You can keep the dialog open while selecting another segment.
 
-http://wiki.dibl.googlecode.com/git/ColorTiledThread.png
+https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ColorTiledThread.png
 
 
 = SVG editors and browser experience =
 
-General overview of [http://caniuse.com/#search=svg SVG support in browsers][http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png]. Some observations from tests:
+General overview of [http://caniuse.com/#search=svg SVG support in browsers]. Some observations from tests:
   * Safari 6.0.5 omits the interesting part of the diagram. It looks like it does not support clones of clones ('clone' is `InkScape` terminology for 'use' elements in SVG)
   * Occasionally not all stitches are rendered by `FireFox`, refresh the page to try again.
 
 Other editors might have slightly different procedures.
 
 || *Editor* || || *test results* ||
-|| [http://dia-installer.de/ DIA]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || - || shows rubbish ||
-|| [http://inkscape.org/ InkScape]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || X || ||
-|| [http://code.google.com/p/svg-edit/ SVG-edit]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png demo version 6 || - || too slow in `FireFox` 23.0.1  ||
-|| [http://en.wikipedia.org/wiki/Comparison_of_vector_graphics_editors#General_information others]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png || ? || please let us now ||
+|| [http://dia-installer.de/ DIA] || - || shows rubbish ||
+|| [http://inkscape.org/ InkScape] || X || ||
+|| [http://code.google.com/p/svg-edit/ SVG-edit] demo version 6 || - || too slow in `FireFox` 23.0.1  ||
+|| [http://en.wikipedia.org/wiki/Comparison_of_vector_graphics_editors#General_information others] || ? || please let us now ||

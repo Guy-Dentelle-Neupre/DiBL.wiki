@@ -63,5 +63,5 @@ Using regular tiles is no longer possible as the found start and end points may 
 
 In both formats the working order of the stitches is not obvious if available implicitly at all.
 
-[[https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/tuple.png]] 
+[[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/tuple.png]] 
 [[http://web.archive.org/web/20140302183334im_/http://web.uvic.ca/~vmi/laceTools/Inkscape1/template.png]]

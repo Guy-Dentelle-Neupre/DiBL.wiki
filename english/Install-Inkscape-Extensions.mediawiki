@@ -69,6 +69,6 @@ Consult the links below the screen shot for explanations per Inkscape extension.
 [[images/LaunchInkscapeExtensions.png]]
 
 Further details:
-* [[EditDiagrams | thread style]] a tool add color to the threads in generated [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html diagonal] / [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html interleaved] diagrams
+* [[EditDiagrams | thread style]] a tool add color to the threads in generated [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html diagonal] / [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html interleaved] diagrams
 * [[PolarGrids  | polar grids]]
 * Lace [http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html grids (rectangular) and grounds]

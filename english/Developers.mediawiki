@@ -41,7 +41,7 @@ The git scenario describes how to obtain a local folder `dibl` containing the fo
 
 The screenshot below shows the desired result. 
 
-[[https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/git-repo-view.png]]
+[[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/git-repo-view.png]]
 
 
 = JUnit tests =

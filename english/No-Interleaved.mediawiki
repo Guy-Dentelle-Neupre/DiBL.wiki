@@ -9,7 +9,7 @@ Interleaved patterns are based on the same principals as basic patterns, but has
 
 In the table an upper case I or O represents two pairs (plaits of zero length) coming in respective going out from the node, a lower case represents one pair. This increases the number of tuples from 70 to 163. See comments about 's Gravenmoers in this [http://laceioli.ning.com/forum/topics/designing-new-bobbin-lace-stitches?groupUrl=contemporary-bobbin-lace&page=4# discussion]. 
 
-<img src="http://wiki.dibl.googlecode.com/git/tuple.png" align="right"></img>
+<img src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/tuple.png" align="right"></img>
 || a1 || a2 || a3 || a4 || a5 || a6 || a7 || a8 || a1 ||
 || I || . || . || . || o || o || . || . || I ||
 || I || . || . || . || o || . || o || . || I ||

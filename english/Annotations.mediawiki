@@ -46,4 +46,4 @@ the other with stitch identifiers.
 == Screenshot ==
 
 In the following screenshot the blue elipses highlight the annotation conventions. The red elipses illustrate the replacement mechanism.
-http://wiki.dibl.googlecode.com/git/Annotations.png
+https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/Annotations.png

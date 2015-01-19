@@ -10,7 +10,7 @@ Each matrix element represents a node in a pair traversal diagram.
 
 == Nodes / Tuples ==
 
-<img src="http://wiki.dibl.googlecode.com/git/tuple.png" align="right"></img>
+<img src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/tuple.png" align="right"></img>
 
 The code calls the matrix elements tuples. 
 Each element in a tuple corresponds with a neighboring node. 
@@ -36,7 +36,7 @@ version use brick tiles.
 
 == Matrix for a diamond tiles mapped on a checkerboard ==
 
-The red rectangle below corresponds with the base tile of a [http://code.google.com/p/dibl/source/browse/standalone/tiles/dibl-tiles/src/main/assembly/input/PairTraversal/diamond/3x3.svg thread diagram]. 
+The red rectangle below corresponds with the base tile of a [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/input/PairTraversal/diamond/3x3.svg thread diagram]. 
 The green diamond corresponds with the tile of a pair traversal pattern alias the matrix of a text file, the green square is a distorted version making the matrix clearer.
 The grey diamonds show other tiles that could be selected from a repeating pattern. 
 The blue arrows show the working orders a lace maker can choose. 
@@ -46,7 +46,7 @@ Flip the undistorted green tile along the X or Y axis, means flip the matrix alo
 
 == Flanders ==
 
-The [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/input/flanders.svg Flanders] 
+The [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/input/flanders.svg Flanders] 
 template is introduced as a custom diagram. 
 There is also a Flanders alias Torchon rose ground between the [NoInterleaved interleaved] patterns: 
 figure 8 of Veronika Irvine's [http://web.uvic.ca/~vmi/papers/veronika_bridges2012.pdf paper] 

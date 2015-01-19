@@ -19,7 +19,7 @@ To proof the concept, the tiles are created manually for a limited set of stitch
 Each cross and twist consists of three objects: two lines and a circle between them. The circle creates a gap in the line that lies in the background. These three objects are grouped. The groups give logical folding opportunities in the XML tree view, it might become a technical requirement in the future.
 
 To adjust the lines you can use the 
-[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Anatomy.html tool]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png 
+[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Anatomy.html tool]
 "edit path by nodes (F2)". 
 To move a dot to a new intersection select it with "edit path by nodes (F2)" but move it with "Select and transform objects (F1)". 
 "Snap to cusp nodes" is useful to to make ends meet,
@@ -32,12 +32,12 @@ You can set the annotation with the XML-editor:
 add or change the attribute `inkscape:label`, the annotation will appear in the tree.
 
 
-<img align="right" src="http://wiki.dibl.googlecode.com/git/FlandersBackground.png"/>
+<img align="right" src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/FlandersBackground.png"/>
 
 = Types of patterns =
 
-  * custom: [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/input/flanders.svg Flanders]
-  * Pair traversal patterns (Delivered with the download and also available [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/src/main/assembly/input/PairTraversal here])
+  * custom: [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/input/flanders.svg Flanders]
+  * Pair traversal patterns (Delivered with the download and also available [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/input/PairTraversal here])
     * diamond style tiles with short [InputFiles#Nodes_/_Tuples tuples]. 
     * brick style tiles with long tuples 
       * diagonal patterns (flipping, rotating and color coded tiles are buggy)
@@ -51,7 +51,7 @@ The nodes of the shapes provide snapping points for the thread versions of the s
 The shapes also reveal the dots that create the gaps in the threads that go behind other threads. 
 
 
-<img align="right" src="http://wiki.dibl.googlecode.com/git/stitch.png"/>
+<img align="right" src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/stitch.png"/>
 
 == Pair traversal patterns ==
 
@@ -76,7 +76,7 @@ For thread diagrams currently less stitches are available than for color coded d
 Note that the stitches are annotated with long tuples,
 for example: (1,1,*0,*0,-1,-1,*0,*0) used to be (1,1,0,-1,-1,0)
 
-http://wiki.dibl.googlecode.com/git/NewStitches.svg
+https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/NewStitches.svg
 == Add stitches to a template`*` ==
   * copy the new stitches without their background (don't clone)
   * right-click on the pile and enter the group
@@ -92,7 +92,7 @@ eight positions in stead of six. That increases the number of required tiles exp
 Creating the stitches manually proofed to be quite error prone. 
 So let us try to generate them.
 
-<a href="http://wiki.dibl.googlecode.com/git/automated.svg"><img align="right" src="http://wiki.dibl.googlecode.com/git/automated.png"/></a>
+<a href="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/automated.svg"><img align="right" src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/automated.png"/></a>
 
 Thoughts on generating tiled stitches for thread diagrams are explored [DrawStitches here]
 
@@ -112,15 +112,15 @@ The additional node sits on a circle around the pin
 on a line through the pin perpendicular to the line through the endpoints (fig D).
 
 The pragmatic approach to generate the stitches with the classes
-[http://dibl.googlecode.com/git/standalone/tiles/dibl-tools/src/main/java/dibl/tools/DiagonalColorCodedTile.java DiagonalColorCodedTile] and 
-[http://dibl.googlecode.com/git/standalone/tiles/dibl-tools/src/main/java/dibl/tools/InterleavedColorCodedTile.java InterleavedColorCodedTile] 
+[https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tools/src/main/java/dibl/tools/DiagonalColorCodedTile.java DiagonalColorCodedTile] and 
+[https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tools/src/main/java/dibl/tools/InterleavedColorCodedTile.java InterleavedColorCodedTile] 
 is sketched below, you can examine the control points with the specified coordinates with the 
-[http://wiki.dibl.googlecode.com/git/automated.svg svg variant] 
+[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/automated.svg svg variant] 
 in an appropriate editor. 
 The algorithm has some sloppy results for torchon stitches: threads along the wrong side of the pin, threads going through the pin respectively too much crossings. All 
 [http://dibl.googlecode.com/git-history/88da7f94e98da1b4f2e767d9a949d9860d389d21/dibl-tools/src/test/resources/tiles.svg examples here].
 
-http://wiki.dibl.googlecode.com/git/automated-skecth.png
+https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/automated-skecth.png
 
 
 == Add generated stitches to a template ==

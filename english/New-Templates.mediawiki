@@ -10,7 +10,7 @@ The Flanders diagram is just an example.
 
 == Structure of the template ==
 
-<img align="right" src="http://wiki.dibl.googlecode.com/git/TiledClones.png"/>
+<img align="right" src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/TiledClones.png"/>
 The blue circle in the screeanshot contains clones of stitches from the pile, 
 as explained on [Annotations Conventions and Annotations].
 These clones are cloned again in the three groups at the bottom.
@@ -24,7 +24,7 @@ special stitches to control how colored threads re-enter the ground.
 == Tiled clones for the main diagram ==
 
 This  
-[http://verysimpledesigns.com/vectors/inkscape-tutorial-seamless-patterns.html tiling procedure]http://wiki.dibl.googlecode.com/git-history/master/icon_external_link_blue.png 
+[http://verysimpledesigns.com/vectors/inkscape-tutorial-seamless-patterns.html tiling procedure] 
 up to and including step 4: "decorate the tile" is applied three times  
 to construct the main diagram from the groups at the bottom of the screenshot.
 The faint backgrounds in the bottom groups serve as prototiles in the linked article. 

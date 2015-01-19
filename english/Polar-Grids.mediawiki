@@ -1,12 +1,6 @@
-#summary Math of the polar grids
-
-<h1> Polar Grids </h1>
-
 Polar grids generate patterns of dots that are more dense near the middle of the circle and less dense near the outer edge. Usually the diameter of the concentric circles increases at a constant rate. With these grids, the diameter increases in proportion to the distance between dots along each circle.
 
-<wiki:toc />
-
-[http://code.google.com/p/dibl/wiki/InstallInkscapeExtensions installation instructions] 
+[[Install Inkscape Extensions]]
 
 = Usage Example =
 
@@ -23,14 +17,14 @@ is used as outer diameter
 (annotated with a red circle at the left of the screen shot) 
 for the green grid with less dots per circle.
 The ratio of dots between the green and red grid in the example is 2:3 that difference could for example be bridged with 
-[http://wiki.dibl.googlecode.com/git/asym-spider.svg asymmetrical spiders]: 
+[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/asym-spider.svg asymmetrical spiders]: 
 four legs on the inside, six on the outside. 
 
 Think of reports to calculate the desired number of dots. 
 For example: if the desired design has fans along the outside,
 the number of pins for the grid needs to be a multiple of the number of footside spaces required for that fan.
 
-http://wiki.dibl.googlecode.com/git/polar-example.png
+https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/polar-example.png
 
  
 
