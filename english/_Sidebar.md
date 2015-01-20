@@ -2,7 +2,7 @@
   * [[Developers]]
   * [[wiki contributors | Guide lines for wiki contributors]]
 * [[Available Tools]]
-  * Offline ground generators:
+  * Offline ground generators (java/svg):
     * [Flanders]
     * [diagonal]
     * [interleaved]
@@ -11,7 +11,7 @@
     * [[thread style | Edit Diagrams#Apply_color_to_the_threads]]
     * [grounds] and rectangular grids
   * Online ground generator
-    * [Flanders (js)]
+    * [Flanders (js/gif)]
 * [[Tiled Templates]]
   * [[Edit Diagrams]]
   * [[Why no interleaved patterns? | No Interleaved]]
@@ -34,6 +34,6 @@
 
 [design]: https://cdn.rawgit.com/wiki/jo-pol/DiBL/BobbinLaceDiagramTemplates.pdf
 
-[Flanders (js)]: https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html
+[Flanders (js/gif)]: https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html
 
 [grounds]: http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html
