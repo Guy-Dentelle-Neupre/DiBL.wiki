@@ -3,15 +3,15 @@
   * [[wiki contributors | Guide lines for wiki contributors]]
 * [[Available Tools]]
   * Offline ground generators:
-    * [[ Flanders | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html ]]
-    * [[diagonal | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html ]]
-    * [[interleaved | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html ]]
+    * [Flanders]
+    * [diagonal]
+    * [interleaved]
   * [[ Inkscape Extensions | Install Inkscape Extensions ]]
     * [[Polar Grids]]
     * [[thread style | Edit Diagrams#Apply_color_to_the_threads]]
-    * [[grounds and rectangular grids | http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html]]
+    * [grounds] and rectangular grids
   * Online ground generator
-    * [[Flanders | https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html]]
+    * [Flanders (js)]
 * [[Tiled Templates]]
   * [[Edit Diagrams]]
   * [[Why no interleaved patterns? | No Interleaved]]
@@ -23,5 +23,17 @@
   * Bobbin Lace [[concepts]]
   * [[Draw | Draw Stitches]] thread diagrams stitch by stitch
 * [[Historical Notes]]
-  * Preliminary [[design | https://cdn.rawgit.com/wiki/jo-pol/DiBL/BobbinLaceDiagramTemplates.pdf ]] thougths
-  * [[Tiled templates Compared With Bobbinwork ]]
+  * Preliminary [design] thougths
+  * [[Tiled templates Compared With Bobbinwork]]
+
+[Flanders]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html
+
+[diagonal]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html
+
+[interleaved]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html
+
+[design]: https://cdn.rawgit.com/wiki/jo-pol/DiBL/BobbinLaceDiagramTemplates.pdf
+
+[Flanders (js)]: https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html
+
+[grounds]: http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html
