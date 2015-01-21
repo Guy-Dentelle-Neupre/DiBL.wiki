@@ -46,11 +46,10 @@ The clutter of bounding boxes shows that each dot and line segment is selected a
 The main purpose of the thread diagrams is to examine how individual threads run through the lace. 
 A different color and/or width for individual threads makes this research easier. 
 
-Applying thread styles is made easier with an Inkscape plugin, 
-[InstallInkscapeExtensions installation instructions].
+Applying thread styles is made easier with an Inkscape plugin, see [[Install Inkscape Extensions | Installation]].
 
 The tiled templates make heavy use of clones and groups, 
-we should [#Get_rid_of_the_clones_and_groups get rid] of them before we can use the tool. 
+we should [[Edit-Diagrams#Get_rid_of_the_clones_and_groups | get rid]] of them before we can use the tool. 
 In the crowded diagram, selecting a segment of a thread is easier with the node tool (F2), 
 it briefly highlights the segment under the mouse.
 The screenshot below shows two changed threads and 
