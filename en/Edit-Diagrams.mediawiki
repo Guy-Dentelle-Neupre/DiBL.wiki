@@ -15,8 +15,8 @@ To change the angle of the grid, just squeeze the diagram.
 
 Without the background is is easier to select other objects.
 To get rid of the background, first right click the "base tile", enter the group, click the background again.
-The status line should now should say "_rectangle_ in layer _base tile_". Delete it.
-In the status line, open the spinner to return to _layer 1_, or click some object outside the base tile.
+The status line should now should say "<em>rectangle</em> in layer <em>base tile</em>". Delete it.
+In the status line, open the spinner to return to <em>layer 1<em>, or click some object outside the base tile.
 
 
 = Apply tension to the threads =
@@ -70,9 +70,9 @@ General overview of [http://caniuse.com/#search=svg SVG support in browsers]. So
 Other editors might have slightly different procedures.
 
 {| class="wikitable"
-| Editor 
+| <strong>Editor</strong> 
 |
-| test results 
+| <strong>test results</strong>
 |-
 | [http://dia-installer.de/ DIA] 
 | - 
