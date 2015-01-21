@@ -1,8 +1,3 @@
-#summary Editing a generated diagram.
-#sidebar TableOfContents
-
-<h1> Edit the tiled templates </h1>
-
 The tiled templates are designed in SVG format. 
 You can view this format with most modern browsers and many vector editors support the format. 
 The templates may have some [http://inkscape.org/ Inkscape] specific properties.
@@ -10,8 +5,6 @@ An excellent resource for using Inkscape is the [http://tavmjong.free.fr/INKSCAP
 This page concentrates on specific properties of the tiled templates.
 Most of the instructions rely on the result of the previous one.
 Changing the angle can be don any time.
-
-<wiki:toc max_depth="2" />
 
 = Change the grid angle =
 
@@ -33,9 +26,9 @@ That was the price to pay for the technique of composing a diagram as a jigsaw p
 The ends need to meet at fixed points at the edge of the tiles. 
 
 You can correct the lines for the whole diagram by just adjusting the base tile at the bottom of the page.
-  * Unlink the cloned stitches in base tile: right-click the base tile to enter the group, select all with CTRL-A, unlink with ALT-SHIFT-D.
-  * Make the background shape darker to reveal the dots that create the gaps in the lines in the background.
-  * Adjust the lines and move the dots to keep them at the shifted intersections. You can do most with the [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Anatomy.html tool] 'edit path by nodes (F2)'. Just to move the dots switch to 'Select and transform objects (F1)'. Snap to cusp nodes helps to make ends meet, otherwise snapping is contra-productive during this procedure.
+* Unlink the cloned stitches in base tile: right-click the base tile to enter the group, select all with CTRL-A, unlink with ALT-SHIFT-D.
+* Make the background shape darker to reveal the dots that create the gaps in the lines in the background.
+* Adjust the lines and move the dots to keep them at the shifted intersections. You can do most with the [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Anatomy.html tool] 'edit path by nodes (F2)'. Just to move the dots switch to 'Select and transform objects (F1)'. Snap to cusp nodes helps to make ends meet, otherwise snapping is contra-productive during this procedure.
 
 
 =  Get rid of the clones and groups =
@@ -65,19 +58,35 @@ a segment prepared to paint the rest of the thread green.
 The opened menu shows how to get the dialog. 
 You can keep the dialog open while selecting another segment.
 
-https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ColorTiledThread.png
+[[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ColorTiledThread.png]]
 
 
 = SVG editors and browser experience =
 
 General overview of [http://caniuse.com/#search=svg SVG support in browsers]. Some observations from tests:
-  * Safari 6.0.5 omits the interesting part of the diagram. It looks like it does not support clones of clones ('clone' is `InkScape` terminology for 'use' elements in SVG)
-  * Occasionally not all stitches are rendered by `FireFox`, refresh the page to try again.
+* Safari 6.0.5 omits the interesting part of the diagram. It looks like it does not support clones of clones ('clone' is `InkScape` terminology for 'use' elements in SVG)
+* Occasionally not all stitches are rendered by `FireFox`, refresh the page to try again.
 
 Other editors might have slightly different procedures.
 
-|| *Editor* || || *test results* ||
-|| [http://dia-installer.de/ DIA] || - || shows rubbish ||
-|| [http://inkscape.org/ InkScape] || X || ||
-|| [http://code.google.com/p/svg-edit/ SVG-edit] demo version 6 || - || too slow in `FireFox` 23.0.1  ||
-|| [http://en.wikipedia.org/wiki/Comparison_of_vector_graphics_editors#General_information others] || ? || please let us now ||
+{| class="wikitable"
+| Editor 
+|
+| test results 
+|-
+| [http://dia-installer.de/ DIA] 
+| - 
+| shows rubbish
+|-
+| [http://inkscape.org/ InkScape]
+| X 
+|
+|-
+| [http://code.google.com/p/svg-edit/ SVG-edit] demo version 6
+| - 
+| too slow in `FireFox` 23.0.1
+|-
+| [http://en.wikipedia.org/wiki/Comparison_of_vector_graphics_editors#General_information others]
+| ? 
+| please let us now
+|}
