@@ -1,6 +1,3 @@
-#summary Add new stitches to a template.
-#sidebar TableOfContents
-
 <h1>Extend the palette of stitches for a template.</h1>
 
 The project logo illustrates how templates create diagrams from tiles. 
@@ -10,8 +7,6 @@ The application uses the text files of pair traversal patterns
 to put a proper set of tiles together.
 
 To proof the concept, the tiles are created manually for a limited set of stitches. 
-
-<wiki:toc max_depth="2" />
 
 `*`: detailed instructions are written for `InkScape` users, other SVG editors might have similar functionality.
 
@@ -36,12 +31,12 @@ add or change the attribute `inkscape:label`, the annotation will appear in the 
 
 = Types of patterns =
 
-  * custom: [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/input/flanders.svg Flanders]
-  * Pair traversal patterns (Delivered with the download and also available [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/input/PairTraversal here])
-    * diamond style tiles with short [InputFiles#Nodes_/_Tuples tuples]. 
-    * brick style tiles with long tuples 
-      * diagonal patterns (flipping, rotating and color coded tiles are buggy)
-      * interleaved patterns (currently only composed with color coded tiles)
+* custom: [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/input/flanders.svg Flanders]
+* Pair traversal patterns (Delivered with the download and also available [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/input/PairTraversal here])
+** diamond style tiles with short [InputFiles#Nodes_/_Tuples tuples]. 
+** brick style tiles with long tuples 
+*** diagonal patterns (flipping, rotating and color coded tiles are buggy)
+*** interleaved patterns (currently only composed with color coded tiles)
 
 == Custom diagrams ==
 
@@ -78,12 +73,12 @@ for example: (1,1,*0,*0,-1,-1,*0,*0) used to be (1,1,0,-1,-1,0)
 
 https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/NewStitches.svg
 == Add stitches to a template`*` ==
-  * copy the new stitches without their background (don't clone)
-  * right-click on the pile and enter the group
-  * paste the new stitches
-  * make sure snap to cusp nodes is switched on
-  * move the stitches exactly in place
-  * Save the new template and run the generator with just the new stitch. Some old stitches remain unchanged? You might have made a typo in the annotations. None of the the stitches changed? Maybe you put the new stitches in a subgroup of the "pile", ungroup the subgroup.
+* copy the new stitches without their background (don't clone)
+* right-click on the pile and enter the group
+* paste the new stitches
+* make sure snap to cusp nodes is switched on
+* move the stitches exactly in place
+* Save the new template and run the generator with just the new stitch. Some old stitches remain unchanged? You might have made a typo in the annotations. None of the the stitches changed? Maybe you put the new stitches in a subgroup of the "pile", ungroup the subgroup.
 
 = Stitches for interleaved pair traversal patterns =
 
@@ -120,25 +115,26 @@ in an appropriate editor.
 The algorithm has some sloppy results for torchon stitches: threads along the wrong side of the pin, threads going through the pin respectively too much crossings. All 
 [http://dibl.googlecode.com/git-history/88da7f94e98da1b4f2e767d9a949d9860d389d21/dibl-tools/src/test/resources/tiles.svg examples here].
 
-https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/automated-skecth.png
+[[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/automated-skecth.png]]
 
 
 == Add generated stitches to a template ==
 
 First verify how the new versions look like.
-  * open an empty svg file with a plain text editor
-  * paste the generated HTML code just before "`</g></svg>`" at the end of the document.
-  * save, close, reopen with `InkScape`
-  * select all objects
-  * menu: object - rows and columns... - button: arrange
+* open an empty svg file with a plain text editor
+* paste the generated HTML code just before "`</g></svg>`" at the end of the document.
+* save, close, reopen with `InkScape`
+* select all objects
+* menu: object - rows and columns... - button: arrange
+
 Everything ok?
-  * undo to get everything on the generated position
-  * copy
-  * open the template with `InkScape`
-  * right click the the group with the stitches to enter it
-  * remove the old versions
-    * menu: edit - select all
-    * unselect the grey background square (shift click)
-    * note that the number of selected objects in the status line now becomes one less
-    * delete the remaining selection
-  * paste the generated stitches into the cleared group
+* undo to get everything on the generated position
+* copy
+* open the template with `InkScape`
+* right click the the group with the stitches to enter it
+* remove the old versions
+** menu: edit - select all
+** unselect the grey background square (shift click)
+** note that the number of selected objects in the status line now becomes one less
+** delete the remaining selection
+* paste the generated stitches into the cleared group
