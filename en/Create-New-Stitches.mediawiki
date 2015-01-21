@@ -8,9 +8,9 @@ to put a proper set of tiles together.
 
 To proof the concept, the tiles are created manually for a limited set of stitches. 
 
-`*`: detailed instructions are written for `InkScape` users, other SVG editors might have similar functionality.
+<nowiki>*</nowiki>: detailed instructions are written for InkScape users, other SVG editors might have similar functionality.
 
-= Anatomy of stitches`*` =
+= Anatomy of stitches<nowiki>*</nowiki> =
 Each cross and twist consists of three objects: two lines and a circle between them. The circle creates a gap in the line that lies in the background. These three objects are grouped. The groups give logical folding opportunities in the XML tree view, it might become a technical requirement in the future.
 
 To adjust the lines you can use the 
@@ -20,20 +20,18 @@ To move a dot to a new intersection select it with "edit path by nodes (F2)" but
 "Snap to cusp nodes" is useful to to make ends meet,
 otherwise snapping is contra-productive: hold down the shift key while dragging to temporarily disable snapping.
 
-Stitches are annotated with the type of stitch, for example tcptc for "twist cross pin twist cross" 
-and with a tuple [InputFiles#Nodes_/_Tuples tuple],
+Stitches are annotated with the type of stitch, for example <code>tcptc</code> for "twist cross pin twist cross" and with a [https://github.com/jo-pol/DiBL/wiki/Input-Files#Nodes__Tuples tuple],
 for example (1,1,0,0,-1,-1,0,0). together that makes "tcptc (1,1,0,0,-1,-1,0,0)"
 You can set the annotation with the XML-editor: 
-add or change the attribute `inkscape:label`, the annotation will appear in the tree.
+add or change the attribute <code>inkscape:label</code>, the annotation will appear in the tree.
 
-
-<img align="right" src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/FlandersBackground.png"/>
 
 = Types of patterns =
+<img align="right" src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/FlandersBackground.png"/>
 
 * custom: [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/input/flanders.svg Flanders]
-* Pair traversal patterns (Delivered with the download and also available [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/input/PairTraversal here])
-** diamond style tiles with short [InputFiles#Nodes_/_Tuples tuples]. 
+* Pair traversal patterns (Delivered with the download and also available [https://github.com/jo-pol/DiBL/tree/master/standalone/tiles/dibl-tiles/src/main/assembly/input/PairTraversal here])
+** diamond style tiles with short [https://github.com/jo-pol/DiBL/wiki/Input-Files#Nodes__Tuples tuples]. 
 ** brick style tiles with long tuples 
 *** diagonal patterns (flipping, rotating and color coded tiles are buggy)
 *** interleaved patterns (currently only composed with color coded tiles)
@@ -69,10 +67,12 @@ Stitches for diagonal patterns are designed in a separate SVG file, shown below 
 For thread diagrams currently less stitches are available than for color coded diagrams.
 
 Note that the stitches are annotated with long tuples,
-for example: (1,1,*0,*0,-1,-1,*0,*0) used to be (1,1,0,-1,-1,0)
+for example: (1,1,<strong>0</strong>,0,-1,-1,<strong>0</strong>,0) used to be (1,1,0,-1,-1,0)
 
-https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/NewStitches.svg
-== Add stitches to a template`*` ==
+[[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/NewStitches.svg]]
+
+== Add stitches to a template<nowiki>*</nowiki> ==
+
 * copy the new stitches without their background (don't clone)
 * right-click on the pile and enter the group
 * paste the new stitches
@@ -97,7 +97,7 @@ Generating tiles for tc, tct and tctc are quite simple:
 draw two lines starting at grid nodes a1-a5 and ending at nodes a5-a1,
 the black star provides snapping points for the control points of the bezier curves. (fig A)
 
-For torchon grounds like tcptc it becomes more complicated, the lines should go around the pin.
+For Torchon grounds like tcptc it becomes more complicated, the lines should go around the pin.
 On way would be to just move the existing control point slightly beyond the pin (fig B).
 The individual tiles may look nice but it causes sharp bends at the edges of the tiles.
 It looks better to add a node in the middle of the line and move it beyond the pin.
@@ -107,13 +107,13 @@ The additional node sits on a circle around the pin
 on a line through the pin perpendicular to the line through the endpoints (fig D).
 
 The pragmatic approach to generate the stitches with the classes
-[https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tools/src/main/java/dibl/tools/DiagonalColorCodedTile.java DiagonalColorCodedTile] and 
-[https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tools/src/main/java/dibl/tools/InterleavedColorCodedTile.java InterleavedColorCodedTile] 
+[https://github.com/jo-pol/DiBL/blob/master/standalone/tiles/dibl-tools/src/main/java/dibl/tools/DiagonalColorCodedTile.java DiagonalColorCodedTile] and 
+[https://github.com/jo-pol/DiBL/blob/master/standalone/tiles/dibl-tools/src/main/java/dibl/tools/InterleavedColorCodedTile.java InterleavedColorCodedTile] 
 is sketched below, you can examine the control points with the specified coordinates with the 
 [https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/automated.svg svg variant] 
 in an appropriate editor. 
 The algorithm has some sloppy results for torchon stitches: threads along the wrong side of the pin, threads going through the pin respectively too much crossings. All 
-[http://dibl.googlecode.com/git-history/88da7f94e98da1b4f2e767d9a949d9860d389d21/dibl-tools/src/test/resources/tiles.svg examples here].
+[https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tools/src/test/resources/tiles.svg examples here].
 
 [[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/automated-skecth.png]]
 
@@ -122,15 +122,15 @@ The algorithm has some sloppy results for torchon stitches: threads along the wr
 
 First verify how the new versions look like.
 * open an empty svg file with a plain text editor
-* paste the generated HTML code just before "`</g></svg>`" at the end of the document.
-* save, close, reopen with `InkScape`
+* paste the generated HTML code just before "<code></g></svg></code>" at the end of the document.
+* save, close, reopen with InkScape
 * select all objects
 * menu: object - rows and columns... - button: arrange
 
 Everything ok?
 * undo to get everything on the generated position
 * copy
-* open the template with `InkScape`
+* open the template with InkScape
 * right click the the group with the stitches to enter it
 * remove the old versions
 ** menu: edit - select all
