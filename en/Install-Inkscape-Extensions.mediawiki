@@ -28,8 +28,8 @@ the latest dibl-inkscape file that matches you system:
 
 The download contains a folder with input files and pairs of the following types of files: 
 
-* `lace_XXX.inx`
-* `lace_XXX.py`
+* lace_XXX.inx
+* lace_XXX.py
 
 
 = Install the extensions =
@@ -66,9 +66,9 @@ you should see a menu called "Bobbin Lace" under the main "Extensions" menu.
 Under the "Bobbin Lace" menu you will see an option for each pair of the installed inx/py files.
 Consult the links below the screen shot for explanations per Inkscape extension.
 
-[[images/LaunchInkscapeExtensions.png]]
+[[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/LaunchInkscapeExtensions.png]]
 
 Further details:
-* [[EditDiagrams | thread style]] a tool add color to the threads in generated [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html diagonal] / [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html interleaved] diagrams
-* [[PolarGrids  | polar grids]]
+* [[Edit-Diagrams#Apply_color_to_the_threads | thread style]] a tool add color to the threads in generated [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html diagonal] / [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html interleaved] diagrams
+* [[Polar Grids]]
 * Lace [http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html grids (rectangular) and grounds]
