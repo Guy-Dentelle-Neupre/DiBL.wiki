@@ -20,9 +20,20 @@ It is possible but not wise to create two pages with identical names. It would c
 ## Side bar and footer confusion
 
 The pages are organized into a folder per language. The web interface does not work with folders. This has a few consequences:
-* Creating a new page, renaming a page or changing the edit mode of a page causes a page without a footer and sidebar. Do not create the sidebar or footer. Contributors will receive notifications about your change. One who knows how to work with a desktop clone will move the page into the proper folder.
-* You might get the wrong sidebar when trying to edit one. In that case you can download the proper content with the links below. Save it with your changes as a new page, again someone else will finish the job.
-  * https://cdn.rawgit.com/wiki/jo-pol/DiBL/fr/_Sidebar.md
-  * https://cdn.rawgit.com/wiki/jo-pol/DiBL/fr/_Footer.md
-  * https://cdn.rawgit.com/wiki/jo-pol/DiBL/en/_Sidebar.md  
-  * https://cdn.rawgit.com/wiki/jo-pol/DiBL/en/_Footer.md  
+* Creating a new page, renaming a page or changing the edit mode of a page causes a page without a footer and sidebar. Do not create the sidebar or footer. 
+* You might get the wrong sidebar when trying to edit one. In that case you can get the proper content with the URL's below. Save it with your changes as a new page.
+  * https://raw.githubusercontent.com/wiki/jo-pol/DiBL/fr/_Sidebar.md
+  * https://raw.githubusercontent.com/wiki/jo-pol/DiBL/fr/_Footer.md
+  * https://raw.githubusercontent.com/wiki/jo-pol/DiBL/en/_Sidebar.md
+  * https://raw.githubusercontent.com/wiki/jo-pol/DiBL/en/_Footer.md
+
+In both cases contributors will receive notifications about your change. They know how to work with a desktop clone and move the changed/new page into the proper folder.
+
+# Cached images
+
+Images are used via a permanent cache. A new version of an images requires a new link. 
+
+This is not a even ready recipe for techies, but a reminder. Replace `master` in the https://rawgit.com/ URL by the SHA of the commit, or something like that.
+
+Images from the wiki use the path: `wiki/jo-pol/DiBL/images/`  
+Images from the code use the path: `jo-pol/DiBL/master/`
