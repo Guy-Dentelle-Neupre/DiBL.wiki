@@ -1,7 +1,7 @@
 Guidelines for [[Developers]] and [[wiki contributors | Guide lines for wiki contributors]]
 
 [[Available Tools]]
-* Offline ground generators (java/svg):
+* Offline tiled template generators (java/svg):
   * [Flanders]
   * [diagonal]
   * [interleaved]
