@@ -14,7 +14,6 @@ Guidelines for [[Developers]] and [[wiki contributors | Guide lines for wiki con
 
 [[Tiled Templates]]
 * [[Edit Diagrams]]
-* [[Why no interleaved patterns? | No Interleaved]]
 * [[Extend palette of stitches | Create New Stitches ]]
 * [[Create New Templates | New Templates]]
 * [[Conventions and Annotations | Annotations ]]
@@ -25,6 +24,7 @@ Guidelines for [[Developers]] and [[wiki contributors | Guide lines for wiki con
 * [[Draw | Draw Stitches]] thread diagrams stitch by stitch
 * Preliminary [design] thougths
 * [[Tiled templates Compared With Bobbinwork]]
+* [[Why no interleaved patterns? | No Interleaved]]
 
 [Flanders]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html
 
