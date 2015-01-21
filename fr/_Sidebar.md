@@ -1,33 +1,8 @@
-Please translate into French
+Please add translated French pages here.
 
-Guidelines for [[Developers]] and [[wiki contributors | Guide lines for wiki contributors]]
 
-[[Available Tools]]
-* Offline ground generators (java/svg):
-  * [Flanders]
-  * [diagonal]
-  * [interleaved]
-* [[ Inkscape Extensions | Install Inkscape Extensions ]]
-  * [[Polar Grids]]
-  * [[thread style | Edit Diagrams#Apply_color_to_the_threads]]
-  * [grounds] and rectangular grids
-* Online ground generator
-  * [Flanders (js/gif)]
 
-[[Tiled Templates]]
-* [[Install Generators | Install Template Generators]]
-* [[Edit Diagrams]]
-* [[Extend palette of stitches | Create New Stitches ]]
-* [[Create New Templates | New Templates]]
-* [[Conventions and Annotations | Annotations ]]
-* [[Matrix in input files | Input Files ]]
 
-[[Background]]
-* Bobbin Lace [[concepts]]
-* [[Draw | Draw Stitches]] thread diagrams stitch by stitch
-* Preliminary [design] thougths
-* [[Tiled templates Compared With Bobbinwork]]
-* [[Why no interleaved patterns? | No Interleaved]]
 
 [Flanders]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html
 
