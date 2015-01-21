@@ -1,6 +1,4 @@
-Guidelines for 
-* [[Developers]]
-* [[wiki contributors | Guide lines for wiki contributors]]
+Guidelines for [[Developers]] and [[wiki contributors | Guide lines for wiki contributors]]
 
 [[Available Tools]]
 * Offline ground generators (java/svg):
@@ -22,11 +20,9 @@ Guidelines for
 * [[Conventions and Annotations | Annotations ]]
 * [[Matrix in input files | Input Files ]]
 
-Ideas and concepts
+[[Background]]
 * Bobbin Lace [[concepts]]
 * [[Draw | Draw Stitches]] thread diagrams stitch by stitch
-
-[[Historical Notes]]
 * Preliminary [design] thougths
 * [[Tiled templates Compared With Bobbinwork]]
 
