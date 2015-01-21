@@ -1,5 +1,3 @@
-#summary Conventions and Annotations.
-#sidebar TableOfContents
 = Conventions and annotations =
 
 DiBL relies on conventions and annotations in a diagram to replace stitches.
@@ -46,4 +44,4 @@ the other with stitch identifiers.
 == Screenshot ==
 
 In the following screenshot the blue elipses highlight the annotation conventions. The red elipses illustrate the replacement mechanism.
-https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/Annotations.png
+[[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/Annotations.png]]
