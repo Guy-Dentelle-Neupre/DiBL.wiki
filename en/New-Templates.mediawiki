@@ -1,9 +1,4 @@
-#summary Create new custm templates.
-#sidebar TableOfContents
-
 <h1>Create new custom templates.</h1>
-
-<wiki:toc max_depth="2" />
 
 Templates may take many shapes and also constructed in many ways. 
 The Flanders diagram is just an example. 
@@ -31,12 +26,12 @@ The faint backgrounds in the bottom groups serve as prototiles in the linked art
 These prototiles set the tile sizes. 
 
 A trial-and-error method:
-  * start with and educated guess for the size of the prototile
-  * decorate the tile with stitches
-  * cut the decoration from the group, save some backup in case it gets lost from the clip-board
-  * apply the tiling
-  * restore the decoration
-  * not Ok? cut again, re-size the prototile and repeat the cycle
+* start with and educated guess for the size of the prototile
+* decorate the tile with stitches
+* cut the decoration from the group, save some backup in case it gets lost from the clip-board
+* apply the tiling
+* restore the decoration
+* not Ok? cut again, re-size the prototile and repeat the cycle
 
 But you can also clone once, move the clone into a desired position, 
 then duplicate the clone multiple times and use snapping to position the duplicates.

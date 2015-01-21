@@ -42,7 +42,7 @@ The grey diamonds show other tiles that could be selected from a repeating patte
 The blue arrows show the working orders a lace maker can choose. 
 Flip the undistorted green tile along the X or Y axis, means flip the matrix along a diagonal.
 
-[[images/TileOrientations.svg]]
+[[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/TileOrientations.svg]]
 
 == Flanders ==
 
@@ -58,4 +58,4 @@ it is repeated twice in the tile of the template.
 The stitches in the red diamond are numbered in working order from A1 to B3, 
 mimicking but not really matching the cells of a matrix.
 
-[[images/FlandersTiles.png]]
+[[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/FlandersTiles.png]]
