@@ -15,7 +15,7 @@ Guidelines for [[Developers]] and [[wiki contributors | Guide lines for wiki con
   * [Flanders (js/gif)]
 
 [[Tiled Templates]]
-* [[Install Template Generators | Install Generators]]
+* [[Install Generators | Install Template Generators]]
 * [[Edit Diagrams]]
 * [[Extend palette of stitches | Create New Stitches ]]
 * [[Create New Templates | New Templates]]
