@@ -1,4 +1,4 @@
-''Note that this guideline was written for googlecode, it needs adjustments for github.''
+''Note that this guideline was written for [https://code.google.com/p/dibl GoogleCode], it needs adjustments for github.''
 
 = Requirements =
 
